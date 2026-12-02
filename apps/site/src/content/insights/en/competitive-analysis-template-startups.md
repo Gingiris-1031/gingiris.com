@@ -5,7 +5,7 @@ category: Competitive Research
 title: "Competitive Analysis Template for Startups: From Data to Decisions"
 description: "Use this startup competitive analysis template to choose relevant competitors, reconstruct their early decisions, and turn research into a 14-day action plan."
 publishedAt: 2026-11-10
-updatedAt: 2026-11-25
+updatedAt: 2026-12-02
 directAnswer: "A useful startup competitive analysis compares companies at the same stage, with a similar customer and business model, then converts evidence about positioning, pricing, channels, and product evolution into decisions your team can test."
 author: Iris Wei
 evidenceNote: "Evidence note: this article draws on Iris Wei's first-party competitor projects, original Chinese essay, and workshop on 2026-11-07. Workshop examples are teaching samples, not audited company histories or universal growth rules. Any company-specific conclusion must be independently checked against dated primary sources."
@@ -33,6 +33,12 @@ I searched them one by one. One of the websites returned a 404.
 That is the most common failure in startup competitive analysis: knowing a competitor's name is mistaken for understanding why it survives, how it acquired users, and why a customer would choose it over you. In a later workshop, the teams that produced the most useful work did not collect the most screenshots. They chose the most comparable company and ended with a decision.
 
 ## Copy this startup competitor analysis matrix
+
+<a href="/downloads/competitive-analysis-matrix.csv" download>Download the competitive analysis matrix (CSV)</a>
+
+Open the file in your spreadsheet tool and replace the illustrative row with a competitor or the customer's current workaround. Fill the source and date before writing your interpretation. Leave unknowns visible rather than asking AI to fill them with guesses.
+
+The download includes fields for an owner, a review date, an observable success signal and a reason to stop. It is a working template—not a completed analysis of your market.
 
 Create one row per competitor or alternative. Include the customer's current workaround when it competes with your product for the same job. Fill the evidence column before writing the conclusion.
 
