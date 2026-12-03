@@ -59,6 +59,8 @@ Use market research to establish who has the problem and how they solve it today
 
 ## What makes a competitor relevant to an early-stage startup?
 
+When reviews are part of your research, use the [competitor review evidence card](/en/insights/competitor-review-evidence-cards) to separate the user's task, the complaint, counterexamples and the decision to test.
+
 A relevant competitor is not simply the largest company in your category. It is a company whose earlier customer, business model, and problem are close enough to your current situation that its decisions can teach you something.
 
 Use three comparison roles:
