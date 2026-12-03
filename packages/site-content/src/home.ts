@@ -125,7 +125,7 @@ export const homeContentByLocale: Record<SiteLocale, HomeLocaleContent> = {
           },
           {
             title: "Openclaw 开源 Skills",
-            subtitle: "查看 3 个开源 Skills",
+            subtitle: "浏览开源 Skills",
             href: externalResourceHrefs.gingirisLaunchRepo,
             icon: "tool",
           },
@@ -316,7 +316,7 @@ export const homeContentByLocale: Record<SiteLocale, HomeLocaleContent> = {
           },
           {
             title: "Openclaw Open-Source Skills",
-            subtitle: "See the 3 public skills",
+            subtitle: "Explore open-source skills",
             href: externalResourceHrefs.gingirisLaunchRepo,
             icon: "tool",
           },

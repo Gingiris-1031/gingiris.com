@@ -6855,3 +6855,16 @@ h3 {
     max-width: 100%;
   }
 }
+
+/* Brand-aligned open-source action, shared by both locale footers. */
+.brand-skills-cta { padding:24px; margin:20px 0 32px; background:#f5f8ef; color:#171c15; border:1px solid #c0d696; border-radius:16px; }
+.brand-skills-cta p { font-size:clamp(22px,3vw,32px); margin:0 0 12px; }
+.brand-skills-cta span { display:block; line-height:1.7; }
+.brand-skills-cta div { display:flex; flex-wrap:wrap; gap:12px; margin-top:18px; }
+.brand-skills-cta a { max-width:100%; white-space:normal; }
+.site-footer .brand-skills-cta p,
+.site-footer .brand-skills-cta span,
+.site-footer .brand-skills-cta a,
+.site-footer .brand-skills-cta a:hover { color:#171c15; }
+.site-footer .brand-skills-cta .primary-button { background:#c0d696; border-color:#91ad64; }
+.site-footer .brand-skills-cta .ghost-button { background:#ffffff; border-color:#7f8b72; }

@@ -103,6 +103,13 @@ const directoryGroups = locale === "zh"
     <p class="site-footer-mission-text"><em>Help People Find People Mission Fit</em></p>
   </section>
 
+
+  <section class="brand-skills-cta" aria-label={locale === "zh" ? "开源技能" : "Open-source skills"}>
+    <p>{locale === "zh" ? "把正在做的事，往前推一步。" : "Make your next move."}</p>
+    <span>{locale === "zh" ? "先试一个免费 Skill。觉得有帮助，欢迎在 GitHub 点个 Star。" : "Try a free skill on a real task. If it helps, a GitHub star is always welcome."}</span>
+    <div><a class="primary-button" href="https://tools.gingiris.com/skills/">{locale === "zh" ? "浏览免费 Skills" : "Explore free skills"}</a><a class="ghost-button" href="https://github.com/Gingiris-1031/gingiris-skills">Star on GitHub</a></div>
+  </section>
+
   <nav class="site-footer-directory" aria-label={footerCopy.directory}>
     {directoryGroups.map((group) => (
       <section class="site-footer-directory-group">
