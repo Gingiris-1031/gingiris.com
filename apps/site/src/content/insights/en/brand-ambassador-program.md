@@ -64,6 +64,8 @@ The FTC's [Disclosures 101 for Social Media Influencers](https://www.ftc.gov/bus
 
 ## Run a 90-day pilot with a small cohort
 
+For a paid collaboration with defined deliverables, write down the scope, review process and what happens when the brief changes. Use the [statement of work template](/en/insights/statement-of-work-template) as an operational starting point, not legal advice.
+
 Start with five to ten people who already demonstrate the behavior you want to support. Do not begin with a public application and hundreds of inactive names.
 
 ### Days 1–30: define and onboard

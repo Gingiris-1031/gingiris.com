@@ -73,6 +73,8 @@ Interest is not the same as commitment. “That sounds useful” is weak evidenc
 
 ## What is the 30-minute customer interview script?
 
+Public competitor reviews can help you prepare hypotheses, but they cannot tell you what your own users need. Use a [competitor review evidence card](/en/insights/competitor-review-evidence-cards) to keep the original quote, context and uncertainty together, then test the hypothesis in an interview.
+
 ### 1. Set the boundary in the first minute
 
 Explain that you are learning, not selling. Ask permission to take notes or record. State how the material will be used and whether quotes will be anonymized. Never turn a private conversation into public marketing evidence without permission.

@@ -77,6 +77,8 @@ Each distribution asset should point to one useful next step. “Learn more” i
 
 ## Use cases without turning them into advertising
 
+If customers or community members will help distribute the content, define the relationship before asking them to post. The [brand ambassador program guide](/en/insights/brand-ambassador-program) covers the operating questions to work through; an ambassador program is not a substitute for useful content or product fit.
+
 A credible case contains the starting situation, constraint, decision, execution, observed result, and limitation. It does not need a heroic narrative.
 
 If a client result is self-reported, say so. If a metric covers a launch week, do not present it as annual growth. If the client cannot be named, preserve the buyer type, problem, date range, and evidence boundary without inventing identifying detail.
