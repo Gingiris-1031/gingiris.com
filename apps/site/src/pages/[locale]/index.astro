@@ -1,7 +1,8 @@
 ---
 import { Image } from "astro:assets";
 import irisProfile from "../../assets/images/iris-profile.webp";
-import wechatQr from "../../assets/qr/iris-wechat.png";
+import ConsultationContact from "../../components/ConsultationContact.astro";
+import ResourcePackContact from "../../components/ResourcePackContact.astro";
 import {
   homeContentByLocale,
   isSiteLocale,
@@ -313,20 +314,7 @@ const pageCopy =
       <h2>{pageCopy.invitationTitle}</h2>
       <p>{pageCopy.invitationBody}</p>
     </div>
-      <figure class="contact-qr-card">
-        <div class="contact-qr-copy">
-          <span>{pageCopy.contactCta}</span>
-          <strong>{locale === "zh" ? "微信扫码联系" : "Scan on WeChat"}</strong>
-          <p>{locale === "zh" ? "添加时请简单备注你的项目与咨询方向。" : "Please include a short note about your project and inquiry."}</p>
-        </div>
-        <Image
-          src={wechatQr}
-          alt={locale === "zh" ? "微信联系二维码" : "WeChat contact QR code"}
-          width={480}
-          loading="lazy"
-          decoding="async"
-        />
-      </figure>
+      <div><ResourcePackContact locale={locale} /><ConsultationContact locale={locale} /></div>
     </div>
   </section>
 

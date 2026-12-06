@@ -3,7 +3,7 @@ const { locale = "zh" } = Astro.props;
 const zh = locale === "zh";
 ---
 <div class="consultation-contact" data-consultation-contact data-locale={locale}>
-  <p class="consultation-id">{zh ? "预约咨询 · 微信" : "Book a consultation · WeChat"} <strong>15290810236</strong></p>
+  <p class="consultation-id">{zh ? "预约咨询找 Iris · 微信" : "Consultations with Iris · WeChat"} <strong>15290810236</strong></p>
   <button class="primary-button" type="button" data-copy-consultation>{zh ? "复制微信号，添加预约" : "Copy WeChat ID to book"}</button>
   <p class="consultation-help">{zh ? "在微信搜索添加，留言「单次咨询」及你的核心问题。添加好友不代表预约已确认。" : "Search this ID in WeChat. Mention “Single consultation” and your core question. Adding a contact does not confirm a booking."}</p>
   <p class="consultation-status" role="status" aria-live="polite" data-consultation-status></p>

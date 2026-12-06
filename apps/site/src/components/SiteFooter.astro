@@ -131,6 +131,8 @@ const directoryGroups = locale === "zh"
   <div class="site-footer-grid">
     <nav class="site-footer-column site-footer-shop" aria-label={footerCopy.shop}>
       <p class="site-footer-column-title">{footerCopy.shop}</p>
+      <a href={`/${locale}/learning#bundle`}>{locale === "zh" ? "¥599 全套资料包 · 找 Wild 购买" : "RMB 599 collection · Buy from Wild"}</a>
+      <p>{locale === "zh" ? "购买微信：staywildgrow（Wild）" : "Purchase WeChat: staywildgrow (Wild)"}</p>
       {shopLinks.map((item) => (
         <a href={item.href} target="_blank" rel="noreferrer">{item.label}</a>
       ))}

@@ -1,6 +1,4 @@
 ---
-import { Image } from "astro:assets";
-import wechatQr from "../../assets/qr/iris-wechat.png";
 import {
   isSiteLocale,
   servicesContentByLocale,
@@ -190,9 +188,7 @@ const serviceSchema = {
         <h2>{locale === "zh" ? "从一个明确问题开始" : "Start with one clear question"}</h2>
         <ConsultationContact locale={locale} />
       </div>
-      <figure class="contact-qr-card">
-        <Image src={wechatQr} alt={locale === "zh" ? "Iris 微信二维码" : "Iris WeChat QR code"} width={480} loading="lazy" decoding="async" />
-      </figure>
+      <p>{locale === "zh" ? "买 ¥599 资料包请找 Wild，微信 staywildgrow；预约单次咨询请找 Iris，微信 15290810236。" : "For the RMB 599 resources, contact Wild at staywildgrow. For consultations, contact Iris at 15290810236."}</p>
     </div>
   </section>
 </BaseLayout>

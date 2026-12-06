@@ -313,8 +313,8 @@ export const learningPageContentByLocale: Record<SiteLocale, LearningPageContent
     cta: {
       eyebrow: "GINGIRIS / LEARN & GROW",
       title: "想了解更多出海增长学习资源？",
-      description: "内容介绍、选购建议与购买咨询，欢迎添加微信：staywildgrow",
-      actionLabel: "添加微信咨询购买",
+      description: "购买 ¥599 全套资料包请添加 Wild 的微信：staywildgrow，留言「599资料包」。单次咨询请找 Iris：15290810236。",
+      actionLabel: "添加 Wild 微信购买资料包",
       footnote: "当前内容规模按本地版本提取统计，约 28.7 万字符，含中英文、模板与附录。内容持续更新。",
     },
     catalog: {
@@ -431,8 +431,8 @@ export const learningPageContentByLocale: Record<SiteLocale, LearningPageContent
     cta: {
       eyebrow: "GINGIRIS / LEARN & GROW",
       title: "Want to learn more about global growth?",
-      description: "For an introduction, recommendations, or purchasing questions, add us on WeChat: staywildgrow",
-      actionLabel: "Ask about the resources on WeChat",
+      description: "For the RMB 599 complete collection, add Wild on WeChat: staywildgrow. For a consultation, contact Iris separately at 15290810236.",
+      actionLabel: "Buy the collection from Wild on WeChat",
       footnote: "The current local edition contains approximately 287,000 characters across Chinese and English, including templates and appendices. Content is updated continuously.",
     },
     catalog: {
