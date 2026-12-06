@@ -70,6 +70,8 @@ const menuLabel = locale === "zh" ? "菜单" : "Menu";
         <div class="service-menu-links">
           <a href={`/${locale}/learning`}>{locale === "zh" ? "全部知识库资源" : "All learning resources"}</a>
           {learningTopics.map((topic) => <a href={`/${locale}/learning#${topic.id}`}>{topic[locale]}</a>)}
+          <a href="https://tools.gingiris.com/">{locale === "zh" ? "工具与实用资源" : "Tools & resources"}</a>
+          <a href="https://tools.gingiris.com/tools/">{locale === "zh" ? "免费在线工具" : "Free online tools"}</a>
         </div>
       </details>
       <a class="site-auth-link site-header-skills" href="https://tools.gingiris.com/skills/">Skills</a>
