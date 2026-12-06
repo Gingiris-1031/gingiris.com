@@ -9,7 +9,7 @@ updatedAt: 2026-12-06
 directAnswer: "A useful startup competitive analysis compares companies at the same stage, with a similar customer and business model, then converts evidence about positioning, pricing, channels, and product evolution into decisions your team can test."
 author: Iris Wei
 evidenceNote: "Evidence note: this article draws on Iris Wei's first-party competitor projects, original Chinese essay, and workshop on 2026-11-07. Workshop examples are teaching samples, not audited company histories or universal growth rules. Any company-specific conclusion must be independently checked against dated primary sources."
-ctaLabel: "Review your growth decision"
+ctaLabel: "Book a focused competitive analysis consultation"
 ctaHref: /en/services/competitive-analysis-consulting
 faq:
   - question: "What should a startup competitive analysis include?"
@@ -90,6 +90,26 @@ For each snapshot, record the exact date, headline, primary CTA, target user, us
 The goal is not to imitate the latest page. It is to identify the order in which the company narrowed its promise, proved demand, added commercial structure, and expanded distribution.
 
 ## What should go into the competitive analysis template?
+
+### How I would spend two hours on one competitor
+
+In my original Chinese essay, I described a familiar request: a founder sends a link and says, “I've been scrolling their Twitter for two days, but I still can't see the pattern.” More scrolling is not necessarily more research. I want to see three things: how the website changed, where traffic appears to come from, and how public attention spread.
+
+Use this as an adjustable first-pass schedule, not a promise to finish due diligence in two hours. The time allocations below are a working template, not measured research benchmarks.
+
+| Time box | Action | Keep as evidence |
+|---|---|---|
+| 0–15 minutes | Define one decision and select one relevant competitor | Selection reason and question to test |
+| 15–40 minutes | Compare available early, launch-period, and current pages | Dated positioning, CTA, and pricing changes; explicit gaps |
+| 40–65 minutes | Review channel estimates and pick one channel to investigate | Provider, geography, date range, and a hypothesis |
+| 65–95 minutes | Follow the original announcement through public replies and citations | Exact links, timestamps, and earliest observable amplification |
+| 95–120 minutes | Separate observation from interpretation and check counterexamples | One experiment with an owner, deadline, and stop condition |
+
+Public attention is not conversion attribution. A repost does not prove a signup, missing traffic estimates do not mean zero traffic, and an archived headline change does not prove product-market fit. Team, partner, creator, and user posts are useful categories—not a universal launch timeline.
+
+When the two hours are up, leave the gaps visible. Use the [customer interview evidence card](/en/insights/customer-interview-template-startups) to test the most important assumption before committing to more research or a product change.
+
+### Separate the evidence fields
 
 The template below separates observed evidence from interpretation. Copy it into a spreadsheet or working document.
 
