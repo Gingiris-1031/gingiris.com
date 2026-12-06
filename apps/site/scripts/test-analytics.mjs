@@ -1,0 +1,60 @@
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import vm from 'node:vm';
+const source = readFileSync(new URL('../public/scripts/site-analytics.js', import.meta.url), 'utf8');
+function setup({ saved, host = 'gingiris.com', privacy = false, storageFails = false } = {}) {
+  const handlers = {}, scripts = [], cookies = [];
+  const el = (dataset = {}) => ({ hidden: true, dataset, addEventListener(type, fn) { this[type] = fn; } });
+  const elements = { 'analytics-consent': el(), 'analytics-settings': el(), 'analytics-withdraw': el() };
+  const allow = el({analyticsChoice: 'granted'}), deny = el({analyticsChoice: 'denied'});
+  const location = { hostname: host, pathname: '/en/insights/test', origin: 'https://' + host, reloaded: false, reload() { this.reloaded = true; } };
+  const document = {
+    referrer: 'https://google.com/search?q=private@example.com',
+    getElementById: (id) => elements[id],
+    querySelectorAll: () => [allow, deny],
+    createElement: () => ({}),
+    head: { append: (s) => scripts.push(s) },
+    addEventListener: (type, fn) => { handlers[type] = fn; },
+    get cookie() { return 'gm_ga=1; other_cookie=2'; },
+    set cookie(v) { cookies.push(v); },
+  };
+  class Element {}
+  const window = { addEventListener: (t, f) => { handlers[t] = f; } };
+  const localStorage = { getItem: () => { if (storageFails) throw Error(); return saved ? JSON.stringify({value:saved,at:Date.now()}) : null; }, setItem() { if(storageFails) throw Error(); } };
+  const context = vm.createContext({ document, window, location, localStorage, navigator: { globalPrivacyControl: privacy }, Element, URL, Date });
+  vm.runInContext(source, context);
+  const events = () => (window.dataLayer || []).map((args) => Array.from(args));
+  const click = (href, attrs = {}, trusted = true) => {
+    const target = new Element();
+    Object.assign(target, {tagName:'A',href,matches: (s) => !!attrs[s], closest: () => null});
+    const origin = new Element(); origin.closest = () => target;
+    handlers.click({target:origin,isTrusted:trusted});
+  };
+  return {elements,allow,deny,scripts,window,location,events,click,cookies,context};
+}
+let t = setup();
+assert.equal(t.scripts.length,0); assert.equal(t.elements['analytics-consent'].hidden,false);
+t.click('https://gingiris.com/en/services'); assert.equal(t.events().length,0);
+t.allow.click(); assert.equal(t.scripts.length,1);
+assert.equal(t.events().filter(e=>e[1]==='page_view').length,1);
+t.allow.click(); assert.equal(t.scripts.length,1);
+t.click('https://gingiris.com/en/services?email=secret');
+assert.equal(t.events().filter(e=>e[1]==='seo_cta_click').length,1);
+assert.equal(JSON.stringify(t.events()).includes('private@'),false);
+assert.equal(JSON.stringify(t.events()).includes('secret'),false);
+assert.equal(t.events().find(e=>e[1]==='seo_cta_click')[2].page_referrer,'https://google.com/');
+t.click('https://other.com/en/services');
+t.click('https://gingiris.com/en/services',{},false);
+assert.equal(t.events().filter(e=>e[1]==='seo_cta_click').length,1);
+t.click('',{'[data-copy-wechat]':true});
+assert.equal(t.events().find(e=>e[1]==='contact_intent')[2].method,'copy_request');
+t.deny.click(); assert.equal(t.window['ga-disable-G-BNC6S289G2'],true); assert.equal(t.location.reloaded,true);
+assert.equal(t.cookies.length,1); assert.ok(t.cookies[0].startsWith('gm_'));
+const count=t.events().length;t.click('https://gingiris.com/en/services');assert.equal(t.events().length,count);
+for (const opts of [{saved:'denied'},{saved:'granted',privacy:true},{saved:'granted',host:'preview.vercel.app'}]) {
+  const x=setup(opts);assert.equal(x.scripts.length,0);
+}
+t=setup({saved:'granted'});assert.equal(t.scripts.length,1);
+vm.runInContext(source,t.context);assert.equal(t.scripts.length,1);
+t=setup({storageFails:true});t.allow.click();assert.equal(t.scripts.length,1);
+console.log('PASS: consent, privacy signals, preview isolation, URL redaction, CTA routing, no synthetic clicks, withdrawal, storage failure, duplicate initialization');

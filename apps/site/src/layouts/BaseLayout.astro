@@ -4,6 +4,7 @@ import { siteFrameByLocale } from "@yipei/site-content";
 import ScrollNarrative from "../components/ScrollNarrative.astro";
 import SiteFooter from "../components/SiteFooter.astro";
 import SiteHeader from "../components/SiteHeader.astro";
+import SiteAnalytics from "../components/SiteAnalytics.astro";
 import "../styles/global.css";
 
 interface Props {
@@ -108,6 +109,7 @@ const socialImageUrl = new URL("/og-image.png", siteOrigin).toString();
       </main>
       <SiteFooter locale={locale} frame={frame} />
     </div>
+    <SiteAnalytics locale={locale} />
     {enableScrollNarrative ? <ScrollNarrative /> : null}
     <script is:inline>
       (() => {
