@@ -9,7 +9,7 @@ updatedAt: 2026-12-06
 directAnswer: "训练 AI 学会品牌文风，需要先整理获准使用的第一方素材，定义可观察的文风维度与红线，提供同任务的正反例，用固定测试集评估，再把人工修改持续回写到带版本的指南中。"
 author: Iris Wei
 evidenceNote: "证据说明：本文流程来自 Iris Wei 在 2026-11-08 的第一方内容运营 workshop。课堂中的效果案例属于 self-reported，不作为结果保证。私人会议、客户材料和个人逐字稿必须先获得权限并脱敏，才能复用。"
-ctaLabel: "搭建你的 Founder 内容系统"
+ctaLabel: "讨论你的 AI 文风问题"
 ctaHref: /zh/services/ai-brand-voice-system
 faq:
   - question: "如何训练 AI 写出自己的品牌文风？"
@@ -170,4 +170,4 @@ AI 内容之所以容易千篇一律，通常不是模型不会写，而是系�
 
 实际落地可参考 [Gingiris 品牌文风校准 Skill](https://tools.gingiris.com/skills/gr-brand-voice-calibration/)和[内容蒸馏 Skill](https://tools.gingiris.com/skills/gr-social-distill/)。
 
-如果已经有大量素材，但每篇 AI 草稿仍要从头重写，可以[查看创始人文风与AI内容系统的合作方式](/zh/services/ai-brand-voice-system)。目标不是无人审核地自动发布，而是在不损失证据、判断与信任的前提下降低修改成本。
+如果已经有大量素材，但每篇 AI 草稿仍要从头重写，可以带着具体问题[预约一次AI文风咨询](/zh/services/ai-brand-voice-system)。会中可以对照片段讨论；不默认包含会前全量素材审阅、改稿或系统搭建。

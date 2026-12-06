@@ -1,5 +1,11 @@
 # Service landing pages
 
+## Current scope correction — 2026-12-06
+
+Iris explicitly confirmed all four scenarios are entry points for a single consultation, NOT project-delivery packages. The authoritative shared bilingual terms are `apps/site/src/data/consultation-policy.ts`, rendered on the hub and all eight scenario pages. Earlier prospective deliverable descriptions below are superseded by this correction. Only advance reading of 3–5 core questions, verbal advice during the paid session, full recording and Feishu automated notes are included. No default full materials review, dashboard analysis, product trial, competitor research, data analysis or extra written report. In-depth diagnosis is separately scoped and priced. Prices: 30 minutes RMB 800; 60 minutes RMB 1,500. Booking is confirmed after time agreement and WeChat payment. Preserve the exact rescheduling, cancellation, invoice and confidentiality terms in both languages.
+
+Scenario tables describe discussion topics, not promised documents. Do not restore execution briefs, voice-guide delivery or installation audits as included work. Header resource menus link existing Insights/Learning section anchors; no new category URLs. Dropdown links use 15px text with at least 44px target height. Validate `test-resource-navigation.mjs` in addition to the checks below.
+
 Four distinct advisory Page Owners, each in English and Chinese:
 
 - `/[locale]/services/competitive-analysis-consulting`: paid help with a competitive decision, not another competitor-analysis template.

@@ -108,7 +108,7 @@ export const servicesContentByLocale: Record<SiteLocale, ServiceLocaleContent> =
         checkoutPlanCode: "session-30",
         preferredChannel: "wechat",
         detail: "聚焦一个明确问题，适合快速校准方向、判断优先级或确认下一步动作。",
-        deliveryNote: "适合先明确问题边界、目标和决策选项，再进入正式沟通。",
+        deliveryNote: "会前阅读核心问题，会中口头分析与建议；会后提供录屏与飞书自动纪要，不含额外人工书面总结。",
       },
       {
         id: "session-60",
@@ -119,7 +119,7 @@ export const servicesContentByLocale: Record<SiteLocale, ServiceLocaleContent> =
         checkoutPlanCode: "session-60",
         preferredChannel: "wechat",
         detail: "适合需要更完整拆解增长、出海、开源运营、创始人叙事或服务结构的问题。",
-        deliveryNote: "适合在一次完整对话里把问题、优先级和下一步动作讲清楚。",
+        deliveryNote: "会前阅读核心问题，会中口头分析与建议；完整材料审阅、项目诊断和团队战略需另行沟通，不包含在单次咨询内。",
       },
       {
         id: "growth-pack",
@@ -145,7 +145,7 @@ export const servicesContentByLocale: Record<SiteLocale, ServiceLocaleContent> =
       },
     ],
     paymentHeading: "选择支付方式",
-    paymentIntro: "网站只做导流，任选微信店铺或小红书店铺。",
+    paymentIntro: "单次咨询先私信确认时间和时长，再通过微信付款；付款完成后预约正式生效。资料包按对应购买入口办理。",
     paymentSteps: [
       {
         title: "1. 选择入口",
@@ -153,11 +153,11 @@ export const servicesContentByLocale: Record<SiteLocale, ServiceLocaleContent> =
       },
       {
         title: "2. 选择渠道",
-        body: "进入微信店铺或小红书店铺，自行选择支付方式。",
+        body: "单次咨询通过微信沟通双方方便的时间与咨询时长；资料包按对应入口办理。",
       },
       {
         title: "3. 支付后继续",
-        body: "支付后再继续获取资料、确认咨询或后续安排。",
+        body: "单次咨询在确认时间后通过微信付款，付款完成后正式锁定预约。资料包按购买说明获取。",
       },
     ],
     faq: [
@@ -167,7 +167,7 @@ export const servicesContentByLocale: Record<SiteLocale, ServiceLocaleContent> =
       },
       {
         question: "支持英文咨询吗？",
-        answer: "支持中英文沟通，交付语言也会根据你的市场和团队习惯调整。",
+        answer: "支持中英文沟通，请预约时说明偏好。单次咨询为口头分析与建议，会议录屏及飞书自动纪要以实际会议为准，不额外提供人工书面总结。",
       },
       {
         question: "是否可以先沟通再支付？",
@@ -231,7 +231,7 @@ export const servicesContentByLocale: Record<SiteLocale, ServiceLocaleContent> =
         checkoutPlanCode: "session-30",
         preferredChannel: "wechat",
         detail: "Best for one clear decision, launch question, or narrative calibration you want resolved fast.",
-        deliveryNote: "Best when you want to clarify scope, priorities, and the right next move before committing deeper.",
+        deliveryNote: "Includes advance reading of core questions, verbal advice, the recording, and Feishu's automated notes. No extra manually written summary.",
       },
       {
         id: "session-60",
@@ -242,7 +242,7 @@ export const servicesContentByLocale: Record<SiteLocale, ServiceLocaleContent> =
         checkoutPlanCode: "session-60",
         preferredChannel: "wechat",
         detail: "For a deeper review of launch rhythm, open-source growth, founder positioning, or service architecture.",
-        deliveryNote: "Best when one focused conversation needs enough room to unpack the problem and define concrete next steps.",
+        deliveryNote: "Includes core-question preparation and verbal advice. Full document review, project diagnosis, and team strategy are not included.",
       },
       {
         id: "growth-pack",
@@ -268,7 +268,7 @@ export const servicesContentByLocale: Record<SiteLocale, ServiceLocaleContent> =
       },
     ],
     paymentHeading: "Choose payment",
-    paymentIntro: "The site only routes traffic. Pick WeChat Store or Xiaohongshu Store.",
+    paymentIntro: "For a single consultation, agree on a time and length by message, then pay through WeChat to confirm. Resource packs follow their own purchase instructions.",
     paymentSteps: [
       {
         title: "1. Pick the right option",
@@ -276,11 +276,11 @@ export const servicesContentByLocale: Record<SiteLocale, ServiceLocaleContent> =
       },
       {
         title: "2. Pick a channel",
-        body: "Continue through WeChat Store or Xiaohongshu Store and choose how to pay there.",
+        body: "For a single consultation, agree on a mutually available time and session length through WeChat. Packs use their stated purchase route.",
       },
       {
         title: "3. Continue after payment",
-        body: "After payment, continue into delivery, scheduling, or the next step.",
+        body: "After agreeing on a time, complete WeChat payment to confirm the consultation booking. For packs, follow the purchase instructions.",
       },
     ],
     faq: [
@@ -290,7 +290,7 @@ export const servicesContentByLocale: Record<SiteLocale, ServiceLocaleContent> =
       },
       {
         question: "Do you support English sessions?",
-        answer: "Yes. Both communication and delivery can be bilingual depending on your market and team.",
+        answer: "Yes. State your language preference when booking. A single consultation provides verbal advice; the recording and Feishu's automated notes reflect the actual session. No extra manually written summary is included.",
       },
       {
         question: "Can we align on scope before payment?",

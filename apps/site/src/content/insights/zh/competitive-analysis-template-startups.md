@@ -184,4 +184,4 @@ G2、Capterra、Product Hunt 评论、App Store 评分、Reddit 帖子。
 
 竞品分析的最后一步不是多做一张表，而是明确它改变了什么决定。流量结构可以用 [Analook](https://www.analook.com) 或其他数据源交叉检查；历史页面、定价、产品和渠道判断仍要保留日期与来源。
 
-如果资料已经不少，却还没整理成下一步决策，可以先看[竞品分析咨询的交付与边界](/zh/services/competitive-analysis-consulting)，判断是否需要一起推进。
+如果资料已经不少，却还没整理成下一步决策，可以先看[竞品分析单次咨询的范围与边界](/zh/services/competitive-analysis-consulting)，判断是否需要一起推进。

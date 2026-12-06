@@ -150,4 +150,4 @@ AFFiNE 从 2022 年 8 月到 12 月，上了 28 次 GitHub Trending。43 天突�
 
 这篇文章讲的是开源发布第一周的核心框架——价值主张怎么定、四件必做的事、发布后一周怎么持续回应和复盘。真正执行时，还要把产品承接、团队分工、渠道规则和数据口径一起放进计划里。
 
-如果你正在准备发布，可以继续看[前 100 个用户不是用来增长的](/zh/insights/first-100-users-without-paid-ads)，先把第一批反馈当成产品研究；如果需要一起拆发布节奏和承接路径，可以[查看开源增长咨询的具体交付](/zh/services/open-source-growth-consulting)。
+如果你正在准备发布，可以继续看[前 100 个用户不是用来增长的](/zh/insights/first-100-users-without-paid-ads)，先把第一批反馈当成产品研究；如果需要一起拆发布节奏和承接路径，可以[查看开源增长单次咨询的范围](/zh/services/open-source-growth-consulting)。

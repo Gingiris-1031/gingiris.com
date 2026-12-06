@@ -143,4 +143,4 @@ Product Hunt、Hacker News、相关行业 newsletter 投稿。
 
 前 100 个用户不是一个必须在 14 天完成的数字目标，而是一段允许团队近距离观察、修产品和确认付费信号的阶段。需要把这段工作拆成实验，可以配合[用户访谈证据卡](/zh/insights/customer-interview-template-startups)和[付费获客准备度](/zh/insights/paid-acquisition-strategy)。
 
-如果你需要有人一起梳理首批客群、渠道顺序和这一轮实验，可以先看[AI / SaaS 出海咨询的具体交付](/zh/services/ai-saas-go-to-market-consulting)。
+如果你需要有人一起梳理首批客群、渠道顺序和这一轮实验，可以先看[AI / SaaS 出海单次咨询的范围](/zh/services/ai-saas-go-to-market-consulting)。

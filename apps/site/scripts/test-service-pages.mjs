@@ -17,7 +17,11 @@ for (const locale of ['en','zh']) for (const slug of slugs) {
   const graph = blocks.flatMap(b=>b['@graph']||[b]);
   for (const type of ['Service','BreadcrumbList','FAQPage']) assert.ok(graph.some(g=>g['@type']===type),type);
   const faq = graph.find(g=>g['@type']==='FAQPage'); assert.equal(faq.mainEntity.length,3);
-  assert.equal((html.match(/<details[\s>]/g)||[]).length,4); // navigation + 3 visible FAQs
+  assert.equal((html.match(/<details[\s>]/g)||[]).length,6); // three navigation menus + three FAQs
+  assert.ok(html.includes('id="consultation-process"'));
+  for (const text of locale === 'zh'
+    ? ['30分钟800元', '60分钟1500元', '至少提前24小时', '不再额外提供人工书面总结', '单次咨询默认不包含']
+    : ['RMB 800', 'RMB 1,500', "at least 24 hours", 'No additional manually written summary', 'What is not included by default']) assert.ok(html.includes(text),`${path}: ${text}`);
   assert.ok(html.includes('id="contact"')); assert.ok(html.includes('staywildgrow'));
   for (const [,href] of html.matchAll(/href="([^"?#]+)(?:[?#][^"]*)?"/g)) {
     if (!href.startsWith('/') || href.startsWith('//')) continue;

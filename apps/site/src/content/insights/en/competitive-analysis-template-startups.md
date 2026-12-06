@@ -160,4 +160,4 @@ Before sharing the analysis, run this final check:
 
 If the output cannot pass those five checks, it is still research notes—not a competitive strategy.
 
-If you need to turn a broad competitor report into a short list of decisions, [review the competitive analysis advisory scope](/en/services/competitive-analysis-consulting). The first deliverable should be a decision map, not another dashboard.
+If you have a specific question about what your competitor research means for the next decision, [book a single consultation](/en/services/competitive-analysis-consulting). We discuss your questions verbally; research, decision maps, and extra written reports are not included by default.

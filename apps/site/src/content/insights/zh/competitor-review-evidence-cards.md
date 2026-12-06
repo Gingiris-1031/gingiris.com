@@ -94,4 +94,4 @@ G2 的方法说明也提醒，评论反映的是用户主观体验，可能不�
 
 
 
-**先挑一个竞品、一种任务，做完第一张证据卡。** 如果你需要先建立产品与渠道的整体视图，可以[查看 Analook](https://www.analook.com/)；它不替代对原评论和当前产品事实的核验。需要把研究转成团队能执行的动作，可以[了解竞品分析咨询的具体交付](/zh/services/competitive-analysis-consulting)。
+**先挑一个竞品、一种任务，做完第一张证据卡。** 如果你需要先建立产品与渠道的整体视图，可以[查看 Analook](https://www.analook.com/)；它不替代对原评论和当前产品事实的核验。需要把研究转成团队能执行的动作，可以[了解竞品分析单次咨询的范围](/zh/services/competitive-analysis-consulting)。

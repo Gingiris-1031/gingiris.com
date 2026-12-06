@@ -164,4 +164,4 @@ agency 报 15,000 美金。自己做，1 万美金以内能下来。差的那 5,
 
 ---
 
-预算表不是为了给一个看起来精确的总数，而是为了让每一笔钱都对应一种受众、一份交付和一个可复核结果。开始谈 KOL 前，也可以先看[红人营销怎么谈价](/zh/insights/influencer-rate-card)；如果需要一起拆 launch 的渠道组合与预算边界，可以[了解出海 GTM 咨询的具体交付](/zh/services/ai-saas-go-to-market-consulting)。
+预算表不是为了给一个看起来精确的总数，而是为了让每一笔钱都对应一种受众、一份交付和一个可复核结果。开始谈 KOL 前，也可以先看[红人营销怎么谈价](/zh/insights/influencer-rate-card)；如果需要一起拆 launch 的渠道组合与预算边界，可以[了解出海 GTM 单次咨询的范围](/zh/services/ai-saas-go-to-market-consulting)。

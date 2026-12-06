@@ -156,4 +156,4 @@ AI 工具不会帮你做这个判断。它不知道你的用户是谁，也不�
 
 ---
 
-如果你已经有会议、案例和逐字稿，但 AI 写出来总不像你，可以继续看[如何训练 AI 保留品牌声音](/zh/insights/train-ai-brand-voice)；如果需要把素材库、搜索内容和咨询转化串成一条可执行流程，可以[查看AI内容系统咨询的交付与边界](/zh/services/ai-brand-voice-system)。
+如果你已经有会议、案例和逐字稿，但 AI 写出来总不像你，可以继续看[如何训练 AI 保留品牌声音](/zh/insights/train-ai-brand-voice)；如果有具体卡点想聊，可以[查看AI内容系统单次咨询的范围](/zh/services/ai-brand-voice-system)。这是一次围绕问题的口头讨论，不是系统搭建套餐。

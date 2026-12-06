@@ -1,0 +1,18 @@
+---
+import { consultationPolicy } from "../data/consultation-policy";
+import type { SiteLocale } from "@yipei/site-content";
+interface Props { locale: SiteLocale }
+const { locale } = Astro.props;
+const policy = consultationPolicy[locale];
+---
+<section class="scene scene-proof consultation-policy" id="consultation-process" aria-labelledby="consultation-policy-heading">
+  <div class="section-heading"><h2 id="consultation-policy-heading">{policy.heading}</h2></div>
+  <div class="policy-grid">{policy.sections.map(([heading, body]) => <article><h3>{heading}</h3><p>{body}</p></article>)}</div>
+  <a class="primary-button" href="#contact">{policy.booking}</a>
+</section>
+<style>
+  .policy-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem 2rem; margin-bottom: 2rem; }
+  .policy-grid p { line-height: 1.85; }
+  .policy-grid h3 { font-size: 1.15rem; }
+  @media (max-width: 640px) { .policy-grid { grid-template-columns: 1fr; } }
+</style>

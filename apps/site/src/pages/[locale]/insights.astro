@@ -1,4 +1,5 @@
 ---
+import { insightTopics } from "../../data/resource-navigation";
 import { getCollection } from "astro:content";
 import {
   editorialContentByLocale,
@@ -182,8 +183,8 @@ const collectionSchema = {
       <p>{locale === "zh" ? "每个主题簇只连接真实存在、内容完整的页面，不为扩大索引量创建薄页。" : "Each topic cluster links only to complete, live resources rather than creating thin pages for index coverage."}</p>
     </div>
     <div class="insight-topic-grid">
-      {topicGroups.map((group) => (
-        <nav class="insight-topic-card" aria-label={group.title} data-reveal>
+      {topicGroups.map((group, index) => (
+        <nav class="insight-topic-card" id={insightTopics[index].id} aria-label={group.title} data-reveal>
           <h3>{group.title}</h3>
           <p>{group.description}</p>
           <ul>

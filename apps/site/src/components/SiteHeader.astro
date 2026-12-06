@@ -1,6 +1,7 @@
 ---
 import brandLogo from "../assets/brand/gingiris-logo.svg";
 import { servicePages } from "../data/service-pages";
+import { insightTopics, learningTopics } from "../data/resource-navigation";
 import { supportedLocales, type SiteFrameContent, type SiteLocale } from "@yipei/site-content";
 
 interface Props {
@@ -50,15 +51,27 @@ const menuLabel = locale === "zh" ? "菜单" : "Menu";
       <span class="site-nav-toggle-icon" aria-hidden="true"></span>
     </button>
     <nav class="site-header-nav" id="site-header-nav" aria-label={navLabel}>
-      <details class="service-menu">
+      <details class="service-menu" name="main-navigation">
         <summary class="site-auth-link">{frame.nav.services} <span aria-hidden="true">⌄</span></summary>
         <div class="service-menu-links">
           <a href={`/${locale}/services`}>{locale === "zh" ? "全部合作方式" : "All engagements"}</a>
           {servicePages.map((page) => <a href={`/${locale}/services/${page.slug}`}>{page[locale].label}</a>)}
         </div>
       </details>
-      <a class="site-auth-link" href={`/${locale}/insights`}>{frame.nav.insights}</a>
-      <a class="site-auth-link" href={`/${locale}/learning`}>{frame.nav.learning}</a>
+      <details class="service-menu" name="main-navigation">
+        <summary class="site-auth-link">{frame.nav.insights} <span aria-hidden="true">⌄</span></summary>
+        <div class="service-menu-links">
+          <a href={`/${locale}/insights`}>{locale === "zh" ? "全部干货" : "All insights"}</a>
+          {insightTopics.map((topic) => <a href={`/${locale}/insights#${topic.id}`}>{topic[locale]}</a>)}
+        </div>
+      </details>
+      <details class="service-menu" name="main-navigation">
+        <summary class="site-auth-link">{frame.nav.learning} <span aria-hidden="true">⌄</span></summary>
+        <div class="service-menu-links">
+          <a href={`/${locale}/learning`}>{locale === "zh" ? "全部知识库资源" : "All learning resources"}</a>
+          {learningTopics.map((topic) => <a href={`/${locale}/learning#${topic.id}`}>{topic[locale]}</a>)}
+        </div>
+      </details>
       <a class="site-auth-link site-header-skills" href="https://tools.gingiris.com/skills/">Skills</a>
       <a class="site-header-nav-contact" href={contactHref}>{contactLabel}</a>
     </nav>
@@ -83,7 +96,7 @@ const menuLabel = locale === "zh" ? "菜单" : "Menu";
   .service-menu summary { cursor: pointer; list-style: none; display: flex; align-items: center; gap: .4rem; }
   .service-menu summary::-webkit-details-marker { display: none; }
   .service-menu-links { position: absolute; top: calc(100% + .6rem); left: 0; width: 300px; max-width: calc(100vw - 48px); background: #fff; color: #111; border: 1px solid #111; border-radius: var(--radius-lg); padding: .6rem; z-index: 60; box-shadow: 0 8px 24px #00000012; }
-  .service-menu-links a { display: block; padding: .75rem; line-height: 1.5; border-radius: var(--radius-sm); }
+  .service-menu-links a { display: flex; align-items: center; min-height: 44px; padding: .5rem .65rem; font-size: 15px; line-height: 1.5; border-radius: var(--radius-sm); }
   .service-menu-links a:hover, .service-menu-links a:focus-visible { background: var(--accent); }
   @media(max-width: 640px) { .service-menu summary { min-height: 58px; font-size: 20px; justify-content: space-between; border-bottom: 1px solid #11111118; } .service-menu-links { position: static; width: auto; max-width: none; box-shadow: none; margin-bottom: .5rem; } }
 </style>

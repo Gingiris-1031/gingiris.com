@@ -9,6 +9,7 @@ import {
 } from "@yipei/site-content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import { servicePages } from "../../data/service-pages";
+import ConsultationPolicy from "../../components/ConsultationPolicy.astro";
 
 export function getStaticPaths() {
   return supportedLocales.map((locale) => ({ params: { locale } }));
@@ -98,22 +99,22 @@ const serviceSchema = {
 
   <section class="scene scene-proof" data-chapter>
     <div class="section-heading"><p class="eyebrow">{locale === "zh" ? "按问题选服务" : "Choose by the decision"}</p><h2>{locale === "zh" ? "你现在卡在哪一步？" : "Where are you stuck?"}</h2></div>
-    <div class="service-pillar-grid">{servicePages.map((page) => <article class="service-pillar"><h3><a href={`/${locale}/services/${page.slug}`}>{page[locale].label}</a></h3><p>{page[locale].intro}</p><a class="ghost-button" href={`/${locale}/services/${page.slug}`}>{locale === "zh" ? "查看交付与合作边界" : "Review deliverables and scope"}</a></article>)}</div>
+    <div class="service-pillar-grid">{servicePages.map((page) => <article class="service-pillar"><h3><a href={`/${locale}/services/${page.slug}`}>{page[locale].label}</a></h3><p>{page[locale].intro}</p><a class="ghost-button" href={`/${locale}/services/${page.slug}`}>{locale === "zh" ? "查看咨询话题与边界" : "Review consultation topics and scope"}</a></article>)}</div>
   </section>
   <section class="scene scene-proof" data-chapter>
     <div class="section-heading" data-reveal>
       <p class="eyebrow">{locale === "zh" ? "直接答案" : "Direct answer"}</p>
-      <h2>{locale === "zh" ? "出海增长顾问具体交付什么？" : "What does a global growth advisor actually deliver?"}</h2>
+      <h2>{locale === "zh" ? "单次咨询可以讨论哪些问题？" : "What can we discuss in a single consultation?"}</h2>
       <p>{locale === "zh"
-        ? "不是替团队堆更多建议，而是把一个卡住的增长决定转成可执行的证据、优先级、实验和复盘标准。下面是当前最常见的四类问题与对应交付。"
-        : "The job is not to add more advice. It is to turn one blocked growth decision into evidence, priorities, an executable experiment, and a review standard. These are the four most common scopes."}</p>
+        ? "围绕你提前提交的核心问题，在约定时间内进行口头诊断、分析与建议。下面是可讨论的方向，不是默认包含的研究、文档制作或代执行套餐。"
+        : "We discuss your submitted core questions through verbal diagnosis, analysis, and advice within the agreed time. These are possible topics, not research, document-production, or execution packages."}</p>
     </div>
     <div class="table-shell" data-reveal>
       <table>
         <thead>
           <tr>
             <th>{locale === "zh" ? "团队问题" : "Team need"}</th>
-            <th>{locale === "zh" ? "典型交付" : "Typical deliverable"}</th>
+            <th>{locale === "zh" ? "可讨论方向" : "Possible discussion topics"}</th>
             <th>{locale === "zh" ? "先看证据" : "Review the method"}</th>
           </tr>
         </thead>
@@ -165,6 +166,7 @@ const serviceSchema = {
     </div>
   </section>
 
+  <ConsultationPolicy locale={locale} />
   <section class="scene scene-proof scene-faq faq-section" data-chapter>
     <div class="section-heading" data-reveal>
       <p class="eyebrow">FAQ</p>

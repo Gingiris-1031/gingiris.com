@@ -9,7 +9,7 @@ updatedAt: 2026-12-06
 directAnswer: "Train AI on your brand voice by curating approved first-party material, defining specific voice dimensions and red lines, supplying paired good and bad examples, testing the guide on a fixed prompt set, and feeding human edits back into a versioned system."
 author: Iris Wei
 evidenceNote: "Evidence note: this workflow comes from Iris Wei's first-party content-operations workshop on 2026-11-08. Any performance examples from the workshop are self-reported and are not used here as guaranteed outcomes. Private meetings, customer material, and personal transcripts require permission and redaction before reuse."
-ctaLabel: "Build your founder content system"
+ctaLabel: "Discuss your AI voice questions"
 ctaHref: /en/services/ai-brand-voice-system
 faq:
   - question: "How do I train AI to write in my brand voice?"
@@ -185,4 +185,4 @@ Performance can help prioritize topics and formats, but it cannot prove that a s
 
 For an operational implementation, the [Gingiris brand-voice calibration skill](https://tools.gingiris.com/skills/gr-brand-voice-calibration/) and [social distillation skill](https://tools.gingiris.com/skills/gr-social-distill/) provide reusable workflows.
 
-If you have a large source library but still rewrite every AI draft from scratch, [review the founder voice and AI content-system engagement](/en/services/ai-brand-voice-system). The goal is not fully autonomous publishing; it is lower editing cost without losing evidence, judgment, or trust.
+If your AI drafts still miss your voice, [bring a specific question to a single consultation](/en/services/ai-brand-voice-system). We can discuss an excerpt during the call; full archive review, rewritten drafts, and system implementation are not included by default.

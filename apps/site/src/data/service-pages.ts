@@ -1,183 +1,347 @@
-// Separate advisory intents, not duplicates of the template/how-to Page Owners.
-export const servicePages = [
+// Scenario topics only. Shared terms follow Iris's confirmed single-session process.
+import { consultationPolicy } from "./consultation-policy";
+
+const scenarios = [
   {
-    slug: "competitive-analysis-consulting",
-    publishedAt: "2026-12-06",
-    zh: {
-      label: "竞品分析与增长决策",
-      title: "竞品分析咨询｜把研究变成下一步决策 · Gingiris",
-      description: "面向创业团队的竞品分析与增长决策咨询。明确研究问题，核对竞争证据，交付竞争地图、决策清单与可执行实验；范围与报价在合作前确认。",
-      heading: "看过很多竞品，还是不知道下一步做什么？",
-      intro: "你可能已经攒了一堆截图、流量图和功能对照。真正难的不是再找到一家竞品，而是回答：这些信息，究竟会改变我的哪个决定？这项咨询从这个问题开始。",
-      answer: "竞品分析咨询是围绕一个具体业务决定，把公开资料、用户证据和你的资源放在一起，整理成可核查的竞争地图、取舍和下一项实验。它不是替你堆一份更长的行业报告，也不是替你决定所有战略。",
-      fit: "适合正在决定定位、优先客群、产品表达或渠道顺序的创业团队；也适合已经有调研资料，却很难把结论交给产品、内容或增长同事执行的负责人。",
-      notFit: "如果你只需要一张流量截图，可以先用工具自助研究。如果要的是竞品内部收入、非公开用户数据、投资尽调结论或保证有效的增长秘诀，这项服务不适合。",
-      prepare: ["你的产品网址、面向的客户，以及这次必须作出的一个决定。", "已有竞品列表、用户访谈或销售反馈；没有的部分直接标缺失。", "目标市场、可投入的人手、预算范围和已有数据权限。不要发送密码或未经允许的客户隐私。"],
-      deliverables: [
-        ["竞争地图", "说明谁是直接竞品、替代方案或只值得借鉴某个渠道的对象，避免拿成熟大公司的结果要求早期团队。"],
-        ["证据与判断表", "每条重要判断对应来源、采集时间和限制；把已知事实、估算、推断与待验证项分开。"],
-        ["决策与执行 brief", "把发现对应到已有页面、产品表达或渠道动作，写清取舍、负责人角色与验收方式。"],
-        ["下一项验证实验", "明确要验证的假设、输入、观察信号和停止条件；不把一份漂亮报告当成策略已经有效。"],
+    "slug": "competitive-analysis-consulting",
+    "publishedAt": "2026-12-06",
+    "zh": {
+      "label": "竞品分析与增长决策",
+      "title": "竞品分析咨询｜把研究变成下一步决策 · Gingiris",
+      "heading": "看过很多竞品，还是不知道下一步做什么？",
+      "description": "预约Iris单次咨询，讨论竞品分析与增长决策中的具体问题。30分钟800元，60分钟1500元；口头建议、录屏与自动纪要，不默认包含调研或额外书面报告。",
+      "intro": "你可以带着竞品分析与增长决策中的具体卡点来聊。先浏览相关公开内容，整理3～5个核心问题；我们在约定时间内逐项讨论，不需要一开始就购买完整项目服务。",
+      "answer": "这是单次咨询的一个场景入口。基于你提交的核心问题和会中提供的信息，进行口头诊断、分析与建议。下面是可讨论的话题，不是保证全部覆盖或制作成文档的交付清单。",
+      "fit": "已有具体问题，希望在一次线上对话中讨论判断依据、取舍和下一步的创始人或团队。",
+      "notFit": "完整项目诊断、会前系统材料审阅、团队战略或代执行不适合此形式。可以先说明需求，再另行沟通深度诊断的范围与费用。",
+      "deliverables": [
+        [
+          "比较对象",
+          "讨论哪些竞品与当前阶段真正相关。"
+        ],
+        [
+          "判断依据",
+          "讨论你提供的信息支持什么，还有哪些未知。"
+        ],
+        [
+          "下一步取舍",
+          "讨论优先验证什么，后续由你与团队执行。"
+        ]
       ],
-      steps: ["先确定问题：这次研究到底帮助你决定什么，不先从十几个工具开始。", "再对齐比较对象与资料范围，确认哪些信息能核验、哪些只能保留未知。", "把证据放进你的约束里讨论：哪些可借鉴，哪些现在不该做。", "交付可执行清单并按约定复盘；新增市场、对象或执行工作需另行确认范围。"],
-      example: "交付格式示例，不是客户业绩：看到对手有大量场景页面，不直接建议你批量复制。先核对这些场景是否对应你的买家，再挑一个已有页面补真实用例，约定观察咨询入口点击和有效询盘。没有需求证据时，结论也可以是暂时不做。",
-      evidence: "你可以先看我公开的竞品模板与访谈方法，判断这种工作方式是否适合你。它们来自第一方实践与分享材料，不是对所有团队都有效的实验结论；公开方法不代表已替你的项目做过研究。",
-      resources: [
-        ["competitive-analysis-template-startups", "先用竞品分析模板整理问题"],
-        ["customer-interview-template-startups", "用访谈证据检验竞争假设"],
-        ["competitor-review-evidence-cards", "把差评变成可核查的证据卡"],
-      ],
-      boundaries: "正式合作前确认研究对象、市场、资料权限、交付格式、修改轮次和时间安排。报价取决于范围，不在这里承诺统一完成天数。默认不包含广告代投、无限量竞品监测、开发或内容代发；工具/API额外费用事先说明。不承诺排名、获客或收入结果。",
-      faq: [
-        ["和自己用 Analook 有什么区别？", "工具适合先整理公开资料；咨询聚焦于你的具体决定、资料核验、取舍和团队执行。如果工具和模板已足够，就不必为了买咨询再做一次同样的事。"],
-        ["能不能直接交付下一步方案？", "可以围绕约定的问题交付执行brief与实验清单。团队资源、产品阶段或证据不足时，会明确待补项，不用竞品数据代替你的业务现状。"],
-        ["资料不完整可以开始吗？", "可以先说明已有信息与缺口。若缺失会影响结论，会先缩小范围或补证据，不把信息不足包装成确定建议。"],
-      ],
-      contact: "微信添加 staywildgrow，留言「竞品分析咨询」，附产品网址和你现在最难决定的一件事。先判断能否帮上忙，再确认合作范围。",
+      "example": "对手有很多场景页面，是否意味着你也该做？我们可以根据你提供的客群与现状讨论，而不是会前替你调研所有竞品。",
+      "evidence": "你可以先看我公开的竞品模板与访谈方法，判断这种工作方式是否适合你。它们来自第一方实践与分享材料，不是对所有团队都有效的实验结论；公开方法不代表已替你的项目做过研究。",
+      "resources": [
+        [
+          "competitive-analysis-template-startups",
+          "先用竞品分析模板整理问题"
+        ],
+        [
+          "customer-interview-template-startups",
+          "用访谈证据检验竞争假设"
+        ],
+        [
+          "competitor-review-evidence-cards",
+          "把差评变成可核查的证据卡"
+        ]
+      ]
     },
-    en: {
-      label: "Competitive analysis advisory",
-      title: "Competitive Analysis Consulting for Startups | Gingiris",
-      description: "Turn competitor research into a decision your startup can act on. Review evidence, map relevant competitors, and define a practical experiment with clear advisory scope.",
-      heading: "You have the competitor research. What should you do with it?",
-      intro: "Another spreadsheet rarely resolves the hard part. You may already have screenshots, traffic estimates, and feature comparisons. I start with a different question: which decision should this research change?",
-      answer: "Competitive analysis consulting connects public research, customer evidence, and your team's constraints to a specific business decision. The output is a traceable competitive map, a set of trade-offs, and a next experiment—not a longer report that leaves the same questions unanswered.",
-      fit: "For startup founders and operators choosing a position, customer segment, product message, or channel priority. It also fits teams with plenty of research but no clear brief for the people who must act on it.",
-      notFit: "If you only need a traffic snapshot, start with a self-service tool. This is not access to private competitor revenue or customer records, investment due diligence, or a promise of a winning growth tactic.",
-      prepare: ["Your product URL, intended customer, and the one decision this engagement needs to support.", "Your existing competitor list, interviews, or sales feedback. Mark missing evidence rather than filling it with assumptions.", "Target market, available team capacity, budget range, and permitted data access. Do not send passwords or customer information you cannot share."],
-      deliverables: [
-        ["Competitive map", "Separate direct competitors, substitutes, and useful channel references. A mature company's results are not a sensible operating target for every early-stage team."],
-        ["Evidence and decision table", "Connect important claims to dated sources and limitations; keep facts, estimates, interpretations, and unknowns distinct."],
-        ["Actionable brief", "Translate findings into changes to existing pages, positioning, or channel work, with trade-offs, responsible roles, and acceptance criteria."],
-        ["Next validation experiment", "Specify the hypothesis, required inputs, observable signals, and stop conditions. A finished report is not proof that the strategy works."],
+    "en": {
+      "label": "Competitive analysis advisory",
+      "title": "Competitive Analysis Consulting for Startups | Gingiris",
+      "heading": "You have the competitor research. What should you do with it?",
+      "description": "Book a single session with Iris to discuss competitive analysis advisory. RMB 800 for 30 minutes or RMB 1,500 for 60; verbal advice, recording and automated notes, not research or extra reports.",
+      "intro": "Bring a specific question about competitive analysis advisory. Browse the relevant public work, prepare 3–5 core questions, and we can work through them within the agreed session time. You do not need to start with a full project engagement.",
+      "answer": "This is a topic for a single consultation. I offer verbal diagnosis, analysis, and advice based on your submitted questions and the information shared during the call. The topics below are possibilities, not a promise to cover everything or produce a document for each.",
+      "fit": "Founders or teams with specific questions who want to discuss reasoning, trade-offs, and next steps in one online conversation.",
+      "notFit": "Complete project diagnosis, systematic advance document review, team strategy, or execution is outside this format. Describe the need first so we can discuss a separate scope and fee if appropriate.",
+      "deliverables": [
+        [
+          "Comparison choices",
+          "Discuss which competitors are relevant to your stage."
+        ],
+        [
+          "Evidence limits",
+          "Consider what the information you bring supports and what remains unknown."
+        ],
+        [
+          "Next decisions",
+          "Discuss what to validate first; execution stays with your team."
+        ]
       ],
-      steps: ["Agree on the decision before choosing tools or collecting more material.", "Select comparable competitors and define which evidence can actually be verified.", "Review the evidence against your constraints: what is useful, and what should not be copied?", "Hand over an execution brief and review it as agreed. Additional markets, competitors, or execution work require a scope update."],
-      example: "Illustrative deliverable, not a customer result: a competitor has many use-case pages. Rather than recommending a copy of the whole directory, check whether those use cases match your buyers. Improve one existing page with a real example and observe qualified inquiries separately from contact clicks. Without demand evidence, the right recommendation may be not to build the page yet.",
-      evidence: "Read my public research template and interview methods before deciding whether this approach fits. They draw on first-party practice and workshop material, not controlled proof that every team will get the same result. They are not research already completed for your project.",
-      resources: [["competitive-analysis-template-startups", "Start with the competitive analysis template"], ["customer-interview-template-startups", "Test assumptions with customer evidence"], ["competitor-review-evidence-cards", "Turn reviews into traceable evidence cards"]],
-      boundaries: "We agree on competitors, market, access, deliverables, revision rounds, and timing before starting. Pricing follows the scope; there is no universal turnaround promise. Ad buying, unlimited monitoring, development, and publishing are not included by default. Additional tool or API costs must be agreed in advance. Rankings, acquisition, and revenue are not guaranteed.",
-      faq: [["How is this different from using Analook myself?", "A tool can help organize public information. Advisory work focuses on your decision, evidence review, trade-offs, and execution. If a tool and template solve the problem, you do not need a consulting engagement to repeat it."], ["Will I get an execution plan?", "The agreed scope can include a decision brief and experiment checklist. Missing product context, resources, or evidence stay explicit; competitor data cannot stand in for your own business."], ["Can we start with incomplete information?", "Start by describing what you have and what is missing. If a gap changes the decision, we narrow the scope or collect evidence before making a confident recommendation."]],
-      contact: "Add staywildgrow on WeChat with “Competitive analysis”, your product URL, and the decision you are working through. We will check the fit before agreeing on scope.",
-    },
+      "example": "A competitor has many use-case pages. Should you build them too? We can discuss the decision using your context, without implying advance competitor research.",
+      "evidence": "Read my public research template and interview methods before deciding whether this approach fits. They draw on first-party practice and workshop material, not controlled proof that every team will get the same result. They are not research already completed for your project.",
+      "resources": [
+        [
+          "competitive-analysis-template-startups",
+          "Start with the competitive analysis template"
+        ],
+        [
+          "customer-interview-template-startups",
+          "Test assumptions with customer evidence"
+        ],
+        [
+          "competitor-review-evidence-cards",
+          "Turn reviews into traceable evidence cards"
+        ]
+      ]
+    }
   },
   {
-    slug: "ai-saas-go-to-market-consulting",
-    publishedAt: "2026-12-06",
-    zh: {
-      label: "AI / SaaS 出海与冷启动",
-      title: "AI / SaaS 出海 GTM 咨询｜定位、冷启动与渠道实验 · Gingiris",
-      description: "为准备出海或寻找早期用户的AI与SaaS团队，梳理定位、首批客群、渠道顺序和验证实验。明确交付与合作边界，不承诺用户数或发布排名。",
-      heading: "产品做出来了，第一批用户从哪里开始找？",
-      intro: "出海不是把国内的方法翻译成英文，也不是所有渠道一起上。资源有限时，先想清楚谁正在为哪个问题付出代价，再决定你该去哪里、带着什么和他们交流。",
-      answer: "这项 AI / SaaS 出海 GTM 咨询围绕首批客群、价值表达、获客入口和验证节奏展开。一起确定一个可启动的市场切口，把渠道选择落成团队能执行、能复盘的实验，而不是一张什么都要做的清单。",
-      fit: "适合已有可演示产品、准备进入一个海外市场，或已经尝试发布但还没有看清激活与付费信号的团队。你需要有人把定位、用户反馈、页面和渠道串起来，而不只是帮你写几篇宣传稿。",
-      notFit: "如果产品暂时不能让用户完成核心任务，应先解决可用性。这不是买流量、买投票或保日榜服务，也不替代当地法律、税务和合规意见。",
-      prepare: ["产品演示、目标用户和想先进入的市场；不确定的地方可以明确写出来。", "现有注册、核心动作、付费或访谈证据，注明时间窗口和统计口径；没有数据就从现状开始。", "团队能实际投入的时间、语言能力、渠道资产和预算，以及当前不准备承诺的产品能力。"],
-      deliverables: [["首批客群与表达", "明确优先找谁、帮助完成什么任务，以及一句不夸大能力的价值表达。"], ["渠道顺序与取舍", "结合客户集中在哪里、团队能持续做什么，决定先测哪个入口以及哪些渠道先不做。"], ["页面与沟通 brief", "明确入口页面要展示的演示、证据、限制和CTA，以及第一次交流要问什么，而不是只追曝光。"], ["实验与复盘表", "记录假设、负责人、投入上限、激活与付费意图信号、复盘时间和停止条件。"]],
-      steps: ["先体验核心任务，盘点现有用户反馈与漏斗，不用发布热度替代产品可用性。", "选择一类客户与一个优先切口，校准定位和首次使用路径。", "设计一轮有边界的渠道实验，准备必要的页面、演示与沟通材料。", "用真实使用和付费意图复盘，决定继续、调整还是暂停；后续陪跑范围另行约定。"],
-      example: "实验设计示例，不是结果承诺：用14天作为一轮观察窗口，先约定需要看到的合格对话、核心任务完成与试点意愿。若用户来了却无法完成任务，优先修入口与产品，而不是继续扩大分发。“前100个用户”可以是目标，不能写成14天保证交付。",
-      evidence: "可以先读我的前100用户、用户访谈与发布预算文章。它们展示的是如何拆问题、记录证据和安排实验。具体项目仍要根据产品、市场和团队条件重新判断，不能照搬会议里的样本数字。",
-      resources: [["first-100-users-without-paid-ads", "前100用户：从手动验证开始"], ["customer-interview-template-startups", "用户访谈：识别真实试点信号"], ["launch-budget-planning", "发布预算：先约定投入边界"]],
-      boundaries: "合作前明确目标市场、产品范围、参与人、会议与交付安排、修改次数和报价。默认交付策略与执行brief，不含代运营全渠道、KOL采购、广告支出或开发。需要代执行时单独讨论范围与费用。不保证Product Hunt排名、用户数量、融资、收入或SEO起量时间。",
-      faq: [["会帮忙做 Product Hunt 吗？", "如果目标用户和产品阶段适合，可以把发布准备纳入约定范围。但Product Hunt只是候选渠道，不买票、不承诺名次，也不把一次发布当成完整GTM。"], ["一定要14天拿到100个用户吗？", "不是。14天是可选的实验窗口，100用户是潜在目标；实际验收围绕约定交付、有效学习、真实使用和试点信号，不能承诺流量结果。"], ["产品还没有付费用户，能合作吗？", "可以先判断核心任务是否可用，以及能否接触目标客户。若现阶段更需要产品验证，会先缩小问题，而不是马上安排一套大规模推广。"]],
-      contact: "微信添加 staywildgrow，留言「出海GTM咨询」，附产品演示、目标市场和当前最大的卡点。我们先明确这一轮值得解决什么。",
+    "slug": "ai-saas-go-to-market-consulting",
+    "publishedAt": "2026-12-06",
+    "zh": {
+      "label": "AI / SaaS 出海与冷启动",
+      "title": "AI / SaaS 出海 GTM 咨询｜定位、冷启动与渠道实验 · Gingiris",
+      "heading": "产品做出来了，第一批用户从哪里开始找？",
+      "description": "预约Iris单次咨询，讨论AI / SaaS 出海与冷启动中的具体问题。30分钟800元，60分钟1500元；口头建议、录屏与自动纪要，不默认包含调研或额外书面报告。",
+      "intro": "你可以带着AI / SaaS 出海与冷启动中的具体卡点来聊。先浏览相关公开内容，整理3～5个核心问题；我们在约定时间内逐项讨论，不需要一开始就购买完整项目服务。",
+      "answer": "这是单次咨询的一个场景入口。基于你提交的核心问题和会中提供的信息，进行口头诊断、分析与建议。下面是可讨论的话题，不是保证全部覆盖或制作成文档的交付清单。",
+      "fit": "已有具体问题，希望在一次线上对话中讨论判断依据、取舍和下一步的创始人或团队。",
+      "notFit": "完整项目诊断、会前系统材料审阅、团队战略或代执行不适合此形式。可以先说明需求，再另行沟通深度诊断的范围与费用。",
+      "deliverables": [
+        [
+          "首批客户",
+          "讨论先服务谁，以及价值表达是否清楚。"
+        ],
+        [
+          "渠道顺序",
+          "根据你提供的情况，讨论先尝试哪个入口。"
+        ],
+        [
+          "验证信号",
+          "讨论下一步观察什么，不承诺用户数或实验结果。"
+        ]
+      ],
+      "example": "发布后有人访问却少有人使用，可以会中共享一个具体页面或现象，讨论可能的原因；不意味着会前登录后台或完整体验产品。",
+      "evidence": "可以先读我的前100用户、用户访谈与发布预算文章。它们展示的是如何拆问题、记录证据和安排实验。具体项目仍要根据产品、市场和团队条件重新判断，不能照搬会议里的样本数字。",
+      "resources": [
+        [
+          "first-100-users-without-paid-ads",
+          "前100用户：从手动验证开始"
+        ],
+        [
+          "customer-interview-template-startups",
+          "用户访谈：识别真实试点信号"
+        ],
+        [
+          "launch-budget-planning",
+          "发布预算：先约定投入边界"
+        ]
+      ]
     },
-    en: {
-      label: "AI / SaaS go-to-market advisory",
-      title: "AI & SaaS Go-to-Market Consulting | Gingiris",
-      description: "Plan a focused go-to-market experiment for your AI or SaaS product: first customers, positioning, channel priorities, and activation evidence, with clear advisory boundaries.",
-      heading: "The product is ready to show. Where do you find the first users?",
-      intro: "Going global is not a translation exercise, and it does not require launching every channel at once. I would rather help you choose one customer group and a useful first conversation than hand you a list your team cannot sustain.",
-      answer: "AI and SaaS go-to-market consulting connects your first customer segment, product promise, acquisition entry point, and learning cycle. We turn a market hypothesis into a bounded experiment your team can execute and review—not a promise of a particular number of users.",
-      fit: "For teams with a demonstrable product entering an overseas market, or teams that have launched but still cannot distinguish attention from activation and willingness to pay. The work connects positioning, customer feedback, landing pages, and channel decisions.",
-      notFit: "If users cannot complete the product's core task, usability comes first. This is not a traffic-buying service, a vote-buying scheme, or a guaranteed launch ranking. It does not replace local legal, tax, or regulatory advice.",
-      prepare: ["A product demo, intended customer, and initial target market. State uncertainties plainly.", "Existing signup, core-action, payment, or interview evidence with dates and definitions. If there is no data yet, we start from that reality.", "Available team time, language capacity, channel assets, budget, and product capabilities you are not ready to promise."],
-      deliverables: [["First customer and message", "Define whom to approach, the task they need to complete, and a value proposition grounded in what the product can do."], ["Channel priorities", "Choose an initial entry point based on customer concentration and team capacity, with explicit decisions about what not to pursue yet."], ["Landing-page and conversation brief", "Specify the demo, evidence, limitations, next action, and questions needed for a useful first conversation."], ["Experiment and review sheet", "Document the hypothesis, responsible role, spending boundary, activation and paid-intent signals, review date, and stop conditions."]],
-      steps: ["Experience the core product task and review existing feedback. Launch attention cannot substitute for usability.", "Choose one initial customer segment and refine the promise and first-use path.", "Prepare a bounded channel experiment with the page, demo, and conversation materials it actually needs.", "Review real use and paid intent, then continue, adjust, or stop. Ongoing execution support is scoped separately."],
-      example: "Illustrative experiment, not a result guarantee: use 14 days as an observation window and agree on signals for qualified conversations, core-task completion, and pilot interest. If visitors cannot use the product, fix the entry path before scaling distribution. “First 100 users” can be a goal; it is not a guaranteed 14-day deliverable.",
-      evidence: "The first-user, customer-interview, and launch-budget guides show how I structure questions, evidence, and experiments. They are first-party methods, not a substitute for assessing your product and market. Workshop sample numbers should not become your forecast.",
-      resources: [["first-100-users-without-paid-ads", "Start with a manual first-user experiment"], ["customer-interview-template-startups", "Look for real pilot signals in interviews"], ["launch-budget-planning", "Set launch budget boundaries"]],
-      boundaries: "Before work begins, agree on the market, product scope, participants, meetings, deliverables, revisions, timing, and price. Strategy and execution briefs do not automatically include full channel operations, creator procurement, ad spend, or development. Any hands-on execution is separately scoped. Product Hunt rankings, user counts, fundraising, revenue, and SEO timelines are not guaranteed.",
-      faq: [["Can Product Hunt be part of the engagement?", "Yes, when the audience and product stage fit and preparation is included in scope. It is one possible channel, not the whole go-to-market plan. No purchased votes or ranking promises."], ["Does this mean 100 users in 14 days?", "No. Fourteen days is an optional experiment window and 100 users is a possible goal. Acceptance is based on agreed deliverables and observable learning, usage, and pilot signals—not a guaranteed traffic outcome."], ["Can we work together before our first paying customer?", "We can first assess whether the core task works and whether target customers are reachable. If product validation is the immediate need, we narrow the problem rather than prescribe a large promotion plan."]],
-      contact: "Add staywildgrow on WeChat with “GTM advisory”, a demo, your target market, and the question holding you back. We will agree on the decision worth solving first.",
-    },
+    "en": {
+      "label": "AI / SaaS go-to-market advisory",
+      "title": "AI & SaaS Go-to-Market Consulting | Gingiris",
+      "heading": "The product is ready to show. Where do you find the first users?",
+      "description": "Book a single session with Iris to discuss ai / saas go-to-market advisory. RMB 800 for 30 minutes or RMB 1,500 for 60; verbal advice, recording and automated notes, not research or extra reports.",
+      "intro": "Bring a specific question about ai / saas go-to-market advisory. Browse the relevant public work, prepare 3–5 core questions, and we can work through them within the agreed session time. You do not need to start with a full project engagement.",
+      "answer": "This is a topic for a single consultation. I offer verbal diagnosis, analysis, and advice based on your submitted questions and the information shared during the call. The topics below are possibilities, not a promise to cover everything or produce a document for each.",
+      "fit": "Founders or teams with specific questions who want to discuss reasoning, trade-offs, and next steps in one online conversation.",
+      "notFit": "Complete project diagnosis, systematic advance document review, team strategy, or execution is outside this format. Describe the need first so we can discuss a separate scope and fee if appropriate.",
+      "deliverables": [
+        [
+          "First customers",
+          "Discuss whom to serve first and whether the message is clear."
+        ],
+        [
+          "Channel choices",
+          "Consider an initial channel using the context you provide."
+        ],
+        [
+          "Validation signals",
+          "Discuss what to observe next, without promising a user count or result."
+        ]
+      ],
+      "example": "Visitors arrive after a launch but few use the product. You can screen-share a page or describe the issue; this does not imply advance dashboard analysis or a complete product trial.",
+      "evidence": "The first-user, customer-interview, and launch-budget guides show how I structure questions, evidence, and experiments. They are first-party methods, not a substitute for assessing your product and market. Workshop sample numbers should not become your forecast.",
+      "resources": [
+        [
+          "first-100-users-without-paid-ads",
+          "Start with a manual first-user experiment"
+        ],
+        [
+          "customer-interview-template-startups",
+          "Look for real pilot signals in interviews"
+        ],
+        [
+          "launch-budget-planning",
+          "Set launch budget boundaries"
+        ]
+      ]
+    }
   },
   {
-    slug: "open-source-growth-consulting", publishedAt: "2026-12-06",
-    zh: {
-      label: "开源增长与社区运营", title: "开源增长咨询｜从 README 到真实采用 · Gingiris",
-      description: "面向开源团队的增长咨询：检查README、首次使用、发布分发和社区反馈，交付采用路径诊断与实验计划。不买Stars，不承诺榜单或增长数字。",
-      heading: "有人点了 Star，然后呢？",
-      intro: "把仓库公开、发一轮内容，确实可能换来关注。但陌生人能不能看懂、跑起来、留下一个有价值的问题，是另一回事。我更想和你一起理清这条路，而不是只把 Star 曲线画得好看。",
-      answer: "开源增长咨询围绕项目从被理解到被采用的路径：定位与README、第一次运行、发布材料、相关社区和反馈处理。交付是优先级明确的诊断与验证计划，不是购买关注，也不是承诺进入GitHub Trending。",
-      fit: "适合已有可运行仓库、准备发布或发布后采用不足的团队。维护者愿意处理反馈，也能提供公开安装路径、目标用户和现有使用证据，才有基础讨论如何放大。",
-      notFit: "不适合买Stars、自动骚扰开发者、向不相关仓库批量发Issue，或期待顾问代替维护者修复全部产品问题的项目。许可证与知识产权问题需要专业意见，不由增长咨询作法律判断。",
-      prepare: ["仓库、官网和可复现的安装步骤；注明当前已知限制，不要提供私人访问令牌。", "你希望谁完成什么核心任务，现有README、Demo和发布材料。", "可用的访问、安装、激活、Issue与贡献记录，保留时间和定义；没有就明确没有。"],
-      deliverables: [["采用路径诊断", "从读者第一次看到项目，到完成一个核心任务，逐步记录断点、复现条件和需要维护者确认的事项。"], ["README与演示 brief", "明确首屏说明、适用/不适用场景、最短可运行示例和下一步；不靠堆关键词包装尚未支持的功能。"], ["发布与社区清单", "选择相关渠道，准备可复用的源材料与回复边界；每个渠道有明确受众，不做批量灌水。"], ["指标与实验表", "把访问、Star、安装、有效反馈、贡献和商业咨询分开，约定一次改动要观察什么，以及何时停止。"]],
-      steps: ["先按公开文档体验一次核心任务，把无法复现的步骤和信息缺口记录下来。", "和维护者确认最重要的断点，再决定优先改README、Demo、安装说明还是发布材料。", "准备一轮相关渠道的分发与反馈流程，提前安排谁响应问题。", "对照实际使用与有效反馈复盘；关注增加但使用没增加时，回到采用路径，不继续堆分发量。"],
-      example: "诊断格式示例，不是客户结果：README能吸引点击，但第一次运行缺少一个必要配置。先把配置、预期输出和常见失败写清楚，再用同一任务验证是否跑通。只有确认这个环节后，才讨论下一轮发布；不会把新增Star直接算成新增用户。",
-      evidence: "我的开源发布首周复盘保留了AFFiNE时期的具体经历，数字属于第一方自述（self-reported），不是这项咨询的效果承诺。你可以先读复盘，判断我的工作方式是否适合自己的项目。",
-      resources: [["open-source-launch-first-week", "开源发布首周：我的实际复盘"], ["first-100-users-without-paid-ads", "先找到愿意完成核心任务的用户"], ["customer-support-knowledge-base", "把重复问题整理成可用的支持知识库"]],
-      boundaries: "合作前确认仓库、版本、要验证的核心任务、交付与复盘次数。默认不包含代码开发、全天社区值守、代发全渠道或付费推广；额外执行另行约定。不买票、不买Star、不承诺榜单、贡献者、用户数或收入。不能把其他项目的历史样本当作你的预测。",
-      faq: [["是不是帮我涨GitHub Stars？", "会关注项目是否获得相关人群的注意，但Star只是一个信号。先明确希望用户完成的任务，再分别观察安装、使用、反馈和贡献，不承诺Star数量。"], ["能帮忙改README和发布文案吗？", "可以在约定范围里提供诊断、结构和具体修改建议。若需要直接提交代码或内容，另行确认权限、分支与验收；不会擅自操作你的仓库。"], ["项目还没准备好发布怎么办？", "可以先做发布准备度与采用路径检查。如果核心任务不能跑通，先解决这些阻塞，不安排大规模分发来放大问题。"]],
-      contact: "微信添加 staywildgrow，留言「开源增长咨询」，附公开仓库、目标用户和目前最卡的一步。先判断要修的是产品入口、表达还是分发。",
+    "slug": "open-source-growth-consulting",
+    "publishedAt": "2026-12-06",
+    "zh": {
+      "label": "开源增长与社区运营",
+      "title": "开源增长咨询｜从 README 到真实采用 · Gingiris",
+      "heading": "有人点了 Star，然后呢？",
+      "description": "预约Iris单次咨询，讨论开源增长与社区运营中的具体问题。30分钟800元，60分钟1500元；口头建议、录屏与自动纪要，不默认包含调研或额外书面报告。",
+      "intro": "你可以带着开源增长与社区运营中的具体卡点来聊。先浏览相关公开内容，整理3～5个核心问题；我们在约定时间内逐项讨论，不需要一开始就购买完整项目服务。",
+      "answer": "这是单次咨询的一个场景入口。基于你提交的核心问题和会中提供的信息，进行口头诊断、分析与建议。下面是可讨论的话题，不是保证全部覆盖或制作成文档的交付清单。",
+      "fit": "已有具体问题，希望在一次线上对话中讨论判断依据、取舍和下一步的创始人或团队。",
+      "notFit": "完整项目诊断、会前系统材料审阅、团队战略或代执行不适合此形式。可以先说明需求，再另行沟通深度诊断的范围与费用。",
+      "deliverables": [
+        [
+          "项目表达",
+          "讨论README能否让读者理解项目适合谁。"
+        ],
+        [
+          "采用阻塞",
+          "根据会中展示的片段或现象，讨论可能的改进方向。"
+        ],
+        [
+          "发布与反馈",
+          "讨论渠道、社区响应边界和使用信号。"
+        ]
+      ],
+      "example": "安装说明某一步让用户困惑，可以会中共享这段说明讨论表达；不是承诺会前复现安装或会后提交README补丁。",
+      "evidence": "我的开源发布首周复盘保留了AFFiNE时期的具体经历，数字属于第一方自述（self-reported），不是这项咨询的效果承诺。你可以先读复盘，判断我的工作方式是否适合自己的项目。",
+      "resources": [
+        [
+          "open-source-launch-first-week",
+          "开源发布首周：我的实际复盘"
+        ],
+        [
+          "first-100-users-without-paid-ads",
+          "先找到愿意完成核心任务的用户"
+        ],
+        [
+          "customer-support-knowledge-base",
+          "把重复问题整理成可用的支持知识库"
+        ]
+      ]
     },
-    en: {
-      label: "Open-source growth advisory", title: "Open-Source Growth Consulting | Gingiris",
-      description: "Review your open-source adoption path: README, first run, launch materials, community feedback, and measurable experiments. No purchased stars or ranking guarantees.",
-      heading: "Someone starred the repo. What happens next?",
-      intro: "A public repository and a round of launch posts can attract attention. Helping a stranger understand the project, run it, and contribute useful feedback is a different job. That is the path I want to work through with you.",
-      answer: "Open-source growth consulting examines the route from discovery to adoption: positioning, README, first use, distribution, and community response. The output is a prioritized diagnosis and a bounded experiment—not purchased attention or a promise of GitHub Trending placement.",
-      fit: "For teams with a runnable repository preparing a launch or seeing attention without adoption. A maintainer who can respond to feedback, a public setup path, and a clear intended user are practical starting points.",
-      notFit: "Not for buying stars, automated developer spam, mass promotion in unrelated issues, or outsourcing every product fix to a growth advisor. License and intellectual-property questions need appropriate professional advice, not a growth opinion.",
-      prepare: ["The repository, website, reproducible setup instructions, and known limitations. Do not send private access tokens.", "The intended user and core task, plus current README, demo, and launch materials.", "Available traffic, installation, activation, issue, and contribution evidence with dates and definitions. Missing data stays missing."],
-      deliverables: [["Adoption-path diagnosis", "Trace discovery through one completed core task, documenting obstacles, reproduction conditions, and questions for maintainers."], ["README and demo brief", "Specify the opening explanation, fit and limitations, a minimal runnable example, and a useful next step. Do not advertise unsupported capabilities."], ["Launch and community checklist", "Select relevant channels, reusable source material, and response boundaries. Every channel needs an audience rationale; no bulk spam."], ["Measurement and experiment sheet", "Separate visits, stars, installs, useful feedback, contributions, and commercial inquiries. Define what one change should teach you and when to stop."]],
-      steps: ["Follow the public setup path through one core task and record failures or missing information.", "Confirm the most important obstacle with maintainers before choosing a README, demo, setup, or launch change.", "Prepare a bounded distribution and feedback cycle, with a named response owner.", "Review use and useful feedback. If attention grows without adoption, return to the adoption path before expanding distribution."],
-      example: "Illustrative diagnosis, not a customer outcome: the README attracts interest, but the first run is missing a required configuration step. Clarify the configuration, expected output, and common failure, then test the same task again. A new launch comes after that check. New stars are not counted as new users.",
-      evidence: "My open-source launch-week retrospective describes my AFFiNE experience. Its numbers are first-party and self-reported, not an outcome promise for this service. Read the account to assess the approach before deciding whether it fits your project.",
-      resources: [["open-source-launch-first-week", "Read my open-source launch-week retrospective"], ["first-100-users-without-paid-ads", "Find people who will complete the core task"], ["customer-support-knowledge-base", "Turn recurring questions into a usable knowledge base"]],
-      boundaries: "Agree on repository, version, core task, deliverables, and review rounds before starting. Code development, round-the-clock community support, publishing across every channel, and paid promotion are not included by default. No purchased votes or stars, and no guaranteed ranking, contributor count, acquisition, or revenue. Another project's history is not your forecast.",
-      faq: [["Is this a GitHub stars service?", "Relevant attention matters, but stars are only one signal. We define the user task first and observe installation, use, feedback, and contribution separately. There is no star-count promise."], ["Can you help with the README and launch copy?", "The agreed scope can include diagnosis, structure, and specific edits. Direct repository changes require separate access, branch, and acceptance arrangements; I do not operate your repository without permission."], ["What if the project is not ready to launch?", "Start with launch readiness and the adoption path. If the core task fails, address that obstacle before sending a larger audience into it."]],
-      contact: "Add staywildgrow on WeChat with “Open-source advisory”, your public repository, intended user, and current obstacle. We will first distinguish a product-entry problem from a messaging or distribution problem.",
-    },
+    "en": {
+      "label": "Open-source growth advisory",
+      "title": "Open-Source Growth Consulting | Gingiris",
+      "heading": "Someone starred the repo. What happens next?",
+      "description": "Book a single session with Iris to discuss open-source growth advisory. RMB 800 for 30 minutes or RMB 1,500 for 60; verbal advice, recording and automated notes, not research or extra reports.",
+      "intro": "Bring a specific question about open-source growth advisory. Browse the relevant public work, prepare 3–5 core questions, and we can work through them within the agreed session time. You do not need to start with a full project engagement.",
+      "answer": "This is a topic for a single consultation. I offer verbal diagnosis, analysis, and advice based on your submitted questions and the information shared during the call. The topics below are possibilities, not a promise to cover everything or produce a document for each.",
+      "fit": "Founders or teams with specific questions who want to discuss reasoning, trade-offs, and next steps in one online conversation.",
+      "notFit": "Complete project diagnosis, systematic advance document review, team strategy, or execution is outside this format. Describe the need first so we can discuss a separate scope and fee if appropriate.",
+      "deliverables": [
+        [
+          "Project messaging",
+          "Discuss whether the README explains who the project is for."
+        ],
+        [
+          "Adoption obstacles",
+          "Discuss possible improvements using excerpts or issues shown during the call."
+        ],
+        [
+          "Launch and feedback",
+          "Consider channels, response boundaries, and meaningful usage signals."
+        ]
+      ],
+      "example": "A setup instruction is confusing. We can discuss that excerpt on screen, without promising advance installation testing or a README patch afterwards.",
+      "evidence": "My open-source launch-week retrospective describes my AFFiNE experience. Its numbers are first-party and self-reported, not an outcome promise for this service. Read the account to assess the approach before deciding whether it fits your project.",
+      "resources": [
+        [
+          "open-source-launch-first-week",
+          "Read my open-source launch-week retrospective"
+        ],
+        [
+          "first-100-users-without-paid-ads",
+          "Find people who will complete the core task"
+        ],
+        [
+          "customer-support-knowledge-base",
+          "Turn recurring questions into a usable knowledge base"
+        ]
+      ]
+    }
   },
   {
-    slug: "ai-brand-voice-system", publishedAt: "2026-12-06",
-    zh: {
-      label: "创始人文风与AI内容系统", title: "AI 品牌文风与内容系统咨询｜保留你的表达 · Gingiris",
-      description: "把获准使用的文章、播客与会议材料整理为品牌语料、文风规则、对照样稿和审校流程。保留创始人表达，不承诺AI全自动替代或传播结果。",
-      heading: "AI写了很多，为什么还是不像你？",
-      intro: "我不想把你的文章都改成标准答案。你自己的判断、讲故事的顺序、会停下来提醒读者的那句话，往往才是内容有价值的地方。要做的是把这些保留下来，让AI有依据地帮忙，而不是替你换一个声音。",
-      answer: "AI品牌文风与内容系统咨询，把你有权使用的材料整理成可追溯语料、明确的表达规则、好坏对照和固定评估任务。默认通过上下文、提示与人工审校建立流程，不等同于训练模型权重，也不是无人审核的自动发文系统。",
-      fit: "适合已经有文章、公开分享或获准复用录音，却总要花大量时间把AI稿改回自己口吻的创始人和小团队。先解决一个稳定内容场景，再考虑多平台扩展。",
-      notFit: "不适合没有原创材料却希望批量生产专家观点，或希望模仿他人身份、使用未经许可客户录音、全自动发布的需求。事实和隐私责任不能交给模型。",
-      prepare: ["你愿意作为文风参考的原文，以及不喜欢的AI稿和人工修改版本。", "每份材料的来源、日期、作者和使用权限；公开证据、仅内部参考、不可使用的材料要分开。", "目标读者、内容渠道、必须保留的表达，以及不想承诺、不能公开的边界。"],
-      deliverables: [["语料与权限清单", "区分可公开引用、仅用于内部文风参考和禁止使用的内容；脱敏不等于自动获得发布许可。"], ["可执行文风指南", "记录语气、句子节奏、叙事顺序、用词和禁止模式，用原文示例说明，而不是只写真诚、专业几个形容词。"], ["对照样稿与测试集", "用同一批任务比较原文、AI初稿和审校稿，标注事实、文风、渠道适配与人工修改负担。"], ["审校与更新流程", "明确谁审核事实、隐私和发布，如何把一次改稿变成下一版规则；先稳定一个场景，再扩渠道。"]],
-      steps: ["先读你的原文和改稿，找出值得保留的判断与表达，不先套万能提示词。", "整理材料权限与事实边界，再提炼可观察的文风规则和反例。", "选一个真实内容任务做对照试写；逐段看哪里不像你、哪里偏离事实。", "将反馈更新到指南和审校清单，确认交接方式，再讨论后续渠道或工具接入。"],
-      example: "适配示例，不是客户业绩：公众号原文有一个完整故事，官网版保留叙事，只补一个帮助读者理解主题的标题、必要的背景和相关服务链接。英文版保留观点与说话节奏，不把每一段改成营销口号；没有来源的数字直接标待核验。",
-      evidence: "你可以先读我的AI文风指南和一人内容系统文章，看到材料、规则、测试和人工判断如何配合。这些是第一方方法与实践总结，不是减少固定比例工时、增加流量或提高模型引用率的保证。",
-      resources: [["train-ai-brand-voice", "如何让AI写得更像你"], ["solo-founder-ai-content-system", "一人团队如何组织内容系统"], ["b2b-content-marketing-strategy", "内容如何接到真实客户问题"]],
-      boundaries: "合作前明确材料量、语言、内容类型、样稿与修改轮次、工具环境和交付方式。默认不含模型微调、软件开发、全平台代运营或无人审校发布；需额外执行时单独确认。不把私密会议内容直接变成公开事实，不保证浏览量、排名、AI引用或收入。",
-      faq: [["这是不是帮我训练一个专属大模型？", "默认不是。先用获准的材料、文风指南、上下文和固定测试建立工作流，不需要先改模型权重。模型微调属于另一个需要评估数据与成本的范围。"], ["会不会把公众号原文改得很生硬？", "以原文为准，保留判断与叙事，只在需要时补背景、结构提示和明确的下一步。英文自然适配，不逐句硬翻，也不添加原文没有的经历或结果。"], ["可以把会议录音直接交给AI吗？", "先核对使用权和参与者许可，并剔除凭证、客户秘密和不应公开的信息。仅允许内部文风参考的材料不能成为公开内容证据；有疑问先不用。"]],
-      contact: "微信添加 staywildgrow，留言「AI内容系统」，附一篇你认可的原文、一个不满意的AI片段和想先解决的内容场景。私密材料先说明情况，不要直接发送未经许可的录音。",
+    "slug": "ai-brand-voice-system",
+    "publishedAt": "2026-12-06",
+    "zh": {
+      "label": "创始人文风与AI内容系统",
+      "title": "AI 品牌文风与内容系统咨询｜保留你的表达 · Gingiris",
+      "heading": "AI写了很多，为什么还是不像你？",
+      "description": "预约Iris单次咨询，讨论创始人文风与AI内容系统中的具体问题。30分钟800元，60分钟1500元；口头建议、录屏与自动纪要，不默认包含调研或额外书面报告。",
+      "intro": "你可以带着创始人文风与AI内容系统中的具体卡点来聊。先浏览相关公开内容，整理3～5个核心问题；我们在约定时间内逐项讨论，不需要一开始就购买完整项目服务。",
+      "answer": "这是单次咨询的一个场景入口。基于你提交的核心问题和会中提供的信息，进行口头诊断、分析与建议。下面是可讨论的话题，不是保证全部覆盖或制作成文档的交付清单。",
+      "fit": "已有具体问题，希望在一次线上对话中讨论判断依据、取舍和下一步的创始人或团队。",
+      "notFit": "完整项目诊断、会前系统材料审阅、团队战略或代执行不适合此形式。可以先说明需求，再另行沟通深度诊断的范围与费用。",
+      "deliverables": [
+        [
+          "文风问题",
+          "围绕会中展示的片段，讨论哪里偏离了原本表达。"
+        ],
+        [
+          "材料边界",
+          "讨论素材来源、使用权限与事实核验。"
+        ],
+        [
+          "审校方法",
+          "讨论可以继续尝试的检查方法，不交付完整工作流。"
+        ]
+      ],
+      "example": "会中对照一小段原文与AI稿，讨论叙事和语气哪里变了；不承诺会前通读文章库，或会后交付改稿、文风指南与系统。",
+      "evidence": "你可以先读我的AI文风指南和一人内容系统文章，看到材料、规则、测试和人工判断如何配合。这些是第一方方法与实践总结，不是减少固定比例工时、增加流量或提高模型引用率的保证。",
+      "resources": [
+        [
+          "train-ai-brand-voice",
+          "如何让AI写得更像你"
+        ],
+        [
+          "solo-founder-ai-content-system",
+          "一人团队如何组织内容系统"
+        ],
+        [
+          "b2b-content-marketing-strategy",
+          "内容如何接到真实客户问题"
+        ]
+      ]
     },
-    en: {
-      label: "Founder voice & AI content systems", title: "AI Brand Voice & Content System Consulting | Gingiris",
-      description: "Build an evidence-based founder voice system from approved writing and transcripts: source permissions, voice rules, paired drafts, and a human review workflow.",
-      heading: "AI wrote plenty. Why does none of it sound like you?",
-      intro: "I do not want to turn your writing into a standard answer. Your judgment, the order in which you tell a story, and the moment you pause to caution the reader are often the most useful parts. The job is to preserve those choices while giving AI enough context to help.",
-      answer: "AI brand voice and content-system consulting turns material you may legally reuse into a traceable source library, observable voice rules, contrasting examples, and fixed evaluation tasks. The default is a context-and-review workflow, not model-weight training or unattended publishing.",
-      fit: "For founders and small teams with existing writing, public talks, or approved recordings who spend too much time correcting generic AI drafts. We begin with one repeatable content task rather than every channel at once.",
-      notFit: "Not for manufacturing expert opinions without original material, impersonating another person, using unapproved customer recordings, or removing human accountability for facts and publication.",
-      prepare: ["Writing you want to preserve, AI drafts you dislike, and the human-edited versions where available.", "Source, date, author, and reuse permissions for each item. Separate public evidence, internal reference, and prohibited material.", "Intended readers, channels, expressions worth keeping, and claims or information you cannot publish."],
-      deliverables: [["Source and permission inventory", "Separate publishable evidence, internal voice reference, and restricted material. Redaction does not automatically grant publication rights."], ["Actionable voice guide", "Document tone, sentence rhythm, narrative order, vocabulary, and prohibited patterns with examples—not just adjectives such as authentic and professional."], ["Paired drafts and evaluation set", "Use the same tasks to compare source material, AI drafts, and reviewed outputs for facts, voice, channel fit, and editing burden."], ["Review and update workflow", "Assign factual, privacy, and publication review, and turn edits into versioned rules. Stabilize one use case before adding channels."]],
-      steps: ["Read your source writing and edits to identify the judgment and expression worth preserving.", "Establish permissions and factual boundaries, then extract observable rules and counterexamples.", "Try one real content task and review the draft against the source, paragraph by paragraph.", "Update the guide and checklist from the corrections, agree on handover, and only then consider more channels or integrations."],
-      example: "Illustrative adaptation, not a customer outcome: keep the story in a founder's Chinese essay when adapting it for the website. Add only useful framing, a clear title, and a relevant next step. The English version should retain the point of view and conversational rhythm, not replace every paragraph with a slogan. Unsupported figures stay unverified.",
-      evidence: "My public brand-voice and solo-founder content guides show how sources, rules, testing, and human judgment fit together. They are first-party methods, not a promise of a fixed time saving, traffic increase, or AI-citation rate.",
-      resources: [["train-ai-brand-voice", "Read the AI brand voice guide"], ["solo-founder-ai-content-system", "Organize a solo-founder content system"], ["b2b-content-marketing-strategy", "Connect content to real customer questions"]],
-      boundaries: "Agree on material volume, language, formats, sample drafts, revision rounds, tools, and handover before starting. Model fine-tuning, software development, full-channel operations, and unattended publishing are not included by default. Private conversations do not become public evidence by entering a model. No guaranteed views, rankings, AI citations, or revenue.",
-      faq: [["Are you training a custom language model for me?", "Not by default. We first use approved examples, a voice guide, context, and fixed evaluations. Fine-tuning is a separate scope requiring its own data and cost assessment."], ["Will you flatten my original writing into SEO copy?", "The source remains the starting point. Keep the judgment and story; add context, structure cues, or a next step only where useful. English is naturally adapted without inventing experiences or outcomes."], ["Can I send meeting recordings straight to an AI?", "Check reuse rights and participant permission first. Remove credentials, customer secrets, and material that should not be shared. Internal voice references cannot support public factual claims; leave uncertain material out."]],
-      contact: "Add staywildgrow on WeChat with “AI content system”, one piece of writing you like, an AI excerpt that misses the mark, and the content task you want to solve first. Describe sensitive material before sharing it; do not send recordings without permission.",
-    },
-  },
+    "en": {
+      "label": "Founder voice & AI content systems",
+      "title": "AI Brand Voice & Content System Consulting | Gingiris",
+      "heading": "AI wrote plenty. Why does none of it sound like you?",
+      "description": "Book a single session with Iris to discuss founder voice & ai content systems. RMB 800 for 30 minutes or RMB 1,500 for 60; verbal advice, recording and automated notes, not research or extra reports.",
+      "intro": "Bring a specific question about founder voice & ai content systems. Browse the relevant public work, prepare 3–5 core questions, and we can work through them within the agreed session time. You do not need to start with a full project engagement.",
+      "answer": "This is a topic for a single consultation. I offer verbal diagnosis, analysis, and advice based on your submitted questions and the information shared during the call. The topics below are possibilities, not a promise to cover everything or produce a document for each.",
+      "fit": "Founders or teams with specific questions who want to discuss reasoning, trade-offs, and next steps in one online conversation.",
+      "notFit": "Complete project diagnosis, systematic advance document review, team strategy, or execution is outside this format. Describe the need first so we can discuss a separate scope and fee if appropriate.",
+      "deliverables": [
+        [
+          "Voice questions",
+          "Discuss how an excerpt shown during the call differs from your original expression."
+        ],
+        [
+          "Source boundaries",
+          "Consider permissions, provenance, and factual checks."
+        ],
+        [
+          "Review methods",
+          "Discuss checks you can try next, rather than deliver a complete workflow."
+        ]
+      ],
+      "example": "Compare a short original passage and an AI draft during the call. This does not promise advance archive review, a rewritten draft, a voice guide, or an implemented system.",
+      "evidence": "My public brand-voice and solo-founder content guides show how sources, rules, testing, and human judgment fit together. They are first-party methods, not a promise of a fixed time saving, traffic increase, or AI-citation rate.",
+      "resources": [
+        [
+          "train-ai-brand-voice",
+          "Read the AI brand voice guide"
+        ],
+        [
+          "solo-founder-ai-content-system",
+          "Organize a solo-founder content system"
+        ],
+        [
+          "b2b-content-marketing-strategy",
+          "Connect content to real customer questions"
+        ]
+      ]
+    }
+  }
 ];
+
+export const servicePages = scenarios.map((page) => ({
+  ...page,
+  zh: { ...consultationPolicy.zh, ...page.zh },
+  en: { ...consultationPolicy.en, ...page.en },
+}));
