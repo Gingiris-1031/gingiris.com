@@ -5,12 +5,12 @@ category: Early-Stage Growth
 title: "How to Get Your First 100 Users Without Paid Ads: A 14-Day Plan"
 description: "A practical 14-day plan for finding your first 100 users without paid ads: define activation, build a qualified list, run manual outreach, and learn from real usage."
 publishedAt: 2026-11-10
-updatedAt: 2026-11-22
+updatedAt: 2026-12-06
 directAnswer: "To get your first 100 users without paid ads, choose one narrow customer and one urgent job, recruit manually from places where those people already gather, measure activation rather than signups, and use each conversation to improve the offer and product."
 author: Iris Wei
 evidenceNote: "Evidence note: this plan adapts a 2026-11-08 workshop exercise that asked teams to design a path toward 100 early users and 10 paid conversions. Those numbers are an exercise target, not an industry benchmark or promised result. The 1-3-7-14 follow-up cadence is Iris Wei's operating heuristic, not a platform rule."
 ctaLabel: "Review your 14-day experiment"
-ctaHref: /en/services
+ctaHref: /en/services/ai-saas-go-to-market-consulting
 faq:
   - question: "How do I get my first 100 users without paid ads?"
     answer: "Recruit manually from one concentrated customer community, lead with a specific job and useful artifact, observe real product use, and ask activated users for relevant introductions."
@@ -155,4 +155,4 @@ Continue when activation and paid intent improve as friction is removed. Change 
 
 For a broader operating system beyond this 14-day test, use the [Gingiris go-global skill](https://tools.gingiris.com/skills/go-global/) or review the [startup marketing guide for the first 1,000 users](https://tools.gingiris.com/blog/2026/04/01/startup-marketing-strategy-from-zero-to-first-1000-users/).
 
-If you need an external review of the segment, funnel, and stop conditions before running the experiment, [review the current advisory options](/en/services).
+If you need an external review of the segment, funnel, and stop conditions before running the experiment, [review the AI / SaaS go-to-market advisory scope](/en/services/ai-saas-go-to-market-consulting).

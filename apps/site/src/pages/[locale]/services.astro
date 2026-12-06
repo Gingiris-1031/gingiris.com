@@ -8,6 +8,7 @@ import {
   type SiteLocale,
 } from "@yipei/site-content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import { servicePages } from "../../data/service-pages";
 
 export function getStaticPaths() {
   return supportedLocales.map((locale) => ({ params: { locale } }));
@@ -95,6 +96,10 @@ const serviceSchema = {
     </div>
   </section>
 
+  <section class="scene scene-proof" data-chapter>
+    <div class="section-heading"><p class="eyebrow">{locale === "zh" ? "按问题选服务" : "Choose by the decision"}</p><h2>{locale === "zh" ? "你现在卡在哪一步？" : "Where are you stuck?"}</h2></div>
+    <div class="service-pillar-grid">{servicePages.map((page) => <article class="service-pillar"><h3><a href={`/${locale}/services/${page.slug}`}>{page[locale].label}</a></h3><p>{page[locale].intro}</p><a class="ghost-button" href={`/${locale}/services/${page.slug}`}>{locale === "zh" ? "查看交付与合作边界" : "Review deliverables and scope"}</a></article>)}</div>
+  </section>
   <section class="scene scene-proof" data-chapter>
     <div class="section-heading" data-reveal>
       <p class="eyebrow">{locale === "zh" ? "直接答案" : "Direct answer"}</p>

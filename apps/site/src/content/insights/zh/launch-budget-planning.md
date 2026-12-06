@@ -5,12 +5,12 @@ category: 产品发布
 title: "一场 Launch 花多少钱：KOL 预算与投放拆解"
 description: "如何估算一次产品发布的 KOL 预算？从长推、单条、引用、转发、bundle、地区和自然扩散分层拆解 launch 成本。"
 publishedAt: 2026-11-22
-updatedAt: 2026-11-22
+updatedAt: 2026-12-06
 directAnswer: "估算一场 launch 的预算，先按合作形式、账号量级、地区和时间窗拆开，再区分团队自传播、提前建联、付费 KOL 与用户自然传播。历史报价只能作为谈判样本，最终预算应由目标受众、内容质量、交付范围和可验证结果决定。"
 author: Iris Wei
 evidenceNote: "证据说明：文中报价为 Iris 在特定时期、项目和合作样本中的 first-party/self-reported 观察，不是当前平台统一价目表；实际价格会随地区、账号、交付、授权与时间变化。"
 ctaLabel: "讨论你的产品发布预算"
-ctaHref: /zh/services
+ctaHref: /zh/services/ai-saas-go-to-market-consulting
 faq:
   - question: "产品 Launch 预算应该怎么估算？"
     answer: "先列出内容形式、账号层级、地区、数量、发布时间和授权范围，再把团队传播、关系建联、付费合作和用户自传播分开估算。"
@@ -164,4 +164,4 @@ agency 报 15,000 美金。自己做，1 万美金以内能下来。差的那 5,
 
 ---
 
-预算表不是为了给一个看起来精确的总数，而是为了让每一笔钱都对应一种受众、一份交付和一个可复核结果。开始谈 KOL 前，也可以先看[红人营销怎么谈价](/zh/insights/influencer-rate-card)；如果需要一起拆 launch 的渠道组合与预算边界，可以[查看 Gingiris 服务](/zh/services)。
+预算表不是为了给一个看起来精确的总数，而是为了让每一笔钱都对应一种受众、一份交付和一个可复核结果。开始谈 KOL 前，也可以先看[红人营销怎么谈价](/zh/insights/influencer-rate-card)；如果需要一起拆 launch 的渠道组合与预算边界，可以[了解出海 GTM 咨询的具体交付](/zh/services/ai-saas-go-to-market-consulting)。

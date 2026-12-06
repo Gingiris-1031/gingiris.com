@@ -5,12 +5,12 @@ category: Competitive Research
 title: "Competitive Analysis Template for Startups: From Data to Decisions"
 description: "Use this startup competitive analysis template to choose relevant competitors, reconstruct their early decisions, and turn research into a 14-day action plan."
 publishedAt: 2026-11-10
-updatedAt: 2026-12-02
+updatedAt: 2026-12-06
 directAnswer: "A useful startup competitive analysis compares companies at the same stage, with a similar customer and business model, then converts evidence about positioning, pricing, channels, and product evolution into decisions your team can test."
 author: Iris Wei
 evidenceNote: "Evidence note: this article draws on Iris Wei's first-party competitor projects, original Chinese essay, and workshop on 2026-11-07. Workshop examples are teaching samples, not audited company histories or universal growth rules. Any company-specific conclusion must be independently checked against dated primary sources."
 ctaLabel: "Review your growth decision"
-ctaHref: /en/services
+ctaHref: /en/services/competitive-analysis-consulting
 faq:
   - question: "What should a startup competitive analysis include?"
     answer: "It should include competitor relevance, target customer, business model, stage, positioning, pricing, website evolution, acquisition channels, evidence dates, and a short list of decisions the research changes."
@@ -160,4 +160,4 @@ Before sharing the analysis, run this final check:
 
 If the output cannot pass those five checks, it is still research notes—not a competitive strategy.
 
-If you need to turn a broad competitor report into a short list of decisions, [review the current advisory options](/en/services). The first deliverable should be a decision map, not another dashboard.
+If you need to turn a broad competitor report into a short list of decisions, [review the competitive analysis advisory scope](/en/services/competitive-analysis-consulting). The first deliverable should be a decision map, not another dashboard.

@@ -5,12 +5,12 @@ category: 竞品研究
 title: "创业公司竞品分析模板：从资料收集到可执行决策"
 description: "一套面向出海创业公司的竞品分析模板：选对参照对象、复盘历史官网、拆解定价与渠道，并把结论转成 14 天实验。"
 publishedAt: 2026-11-10
-updatedAt: 2026-12-02
+updatedAt: 2026-12-06
 directAnswer: "真正可执行的创业公司竞品分析，不是罗列功能，而是选择阶段、客户和商业模式相近的参照对象，再用定位、定价、渠道和产品演进证据，推导出团队下一步可以验证的决定。"
 author: Iris Wei
 evidenceNote: "证据说明：本文主要来自 Iris 的一线竞品项目与原始公众号稿，并结合 2026-11-07 workshop 复盘。课堂案例属于教学样本，不是经审计的公司历史，也不是通用增长规律；任何具体公司结论都应回到带日期的一手来源独立核验。"
 ctaLabel: "梳理你的增长决定"
-ctaHref: /zh/services
+ctaHref: /zh/services/competitive-analysis-consulting
 faq:
   - question: "创业公司的竞品分析应该包括什么？"
     answer: "至少包括竞品相关性、目标客户、商业模式、发展阶段、定位、定价、官网演进、获客渠道、证据日期，以及研究最终改变了哪些决定。"
@@ -183,3 +183,5 @@ G2、Capterra、Product Hunt 评论、App Store 评分、Reddit 帖子。
 ---
 
 竞品分析的最后一步不是多做一张表，而是明确它改变了什么决定。流量结构可以用 [Analook](https://www.analook.com) 或其他数据源交叉检查；历史页面、定价、产品和渠道判断仍要保留日期与来源。
+
+如果资料已经不少，却还没整理成下一步决策，可以先看[竞品分析咨询的交付与边界](/zh/services/competitive-analysis-consulting)，判断是否需要一起推进。

@@ -5,12 +5,12 @@ category: Product Launch
 title: "Launch Budget Planning: How to Estimate KOL Costs"
 description: "Estimate a product launch budget by separating creator formats, audience tiers, regions, bundles, earned amplification, and measurable deliverables."
 publishedAt: 2026-11-22
-updatedAt: 2026-11-22
+updatedAt: 2026-12-06
 directAnswer: "To estimate a launch budget, classify each placement by format, creator tier, region, time window, usage rights, and deliverable. Then separate team amplification, relationship-based support, paid creator work, and genuine user sharing. Historical quotes are negotiation samples—not a universal rate card or a forecast of results."
 author: Iris Wei
 evidenceNote: "Evidence note: quoted ranges are first-party, self-reported observations from specific creator negotiations and periods. They are not a current universal rate card. Actual pricing changes by creator, market, scope, rights, timing, and audience quality."
 ctaLabel: "Discuss your launch budget"
-ctaHref: /en/services
+ctaHref: /en/services/ai-saas-go-to-market-consulting
 faq:
   - question: "How should a startup estimate a product launch budget?"
     answer: "List formats, creator tiers, regions, quantities, timing, rights, and expected deliverables, then separate paid distribution from team, partner, and user amplification."
@@ -95,4 +95,4 @@ To estimate a competitor's launch:
 
 For video, widen the window because production and publication often happen before or after the main launch day. Mark unknown sponsorship status as unknown.
 
-A useful budget sheet does not merely say “we need $20,000.” It shows which audience, deliverable, evidence, and next action each line is buying. If you want to design that mix around your actual product and launch constraints, [review Gingiris advisory services](/en/services).
+A useful budget sheet does not merely say “we need $20,000.” It shows which audience, deliverable, evidence, and next action each line is buying. If you want to design that mix around your actual product and launch constraints, [review Gingiris go-to-market advisory](/en/services/ai-saas-go-to-market-consulting).

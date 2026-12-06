@@ -1,0 +1,32 @@
+# Service landing pages
+
+Two distinct advisory Page Owners, each in English and Chinese:
+
+- `/[locale]/services/competitive-analysis-consulting`: paid help with a competitive decision, not another competitor-analysis template.
+- `/[locale]/services/ai-saas-go-to-market-consulting`: scoped early-market advisory, not a guaranteed user-acquisition outcome.
+
+Shared content lives in `apps/site/src/data/service-pages.ts`. Keep header/footer, service hub, sitemap and bilingual routes in sync with that registry. Existing Insights URLs and article title/meta remain unchanged in this release. Eight article CTAs now lead to the relevant service. Updated article dates reflect actual internal-link changes, not new source articles.
+
+## Brand and evidence gate
+
+Reuse BaseLayout, SiteHeader, SiteFooter and the current global typography/colors. Use the existing logo/QR assets without distortion. Preserve Josefin Slab and LXGW WenKai, pale green/blue brand accents, black/white, thin borders and pill CTAs. Do not import the separate Analook design proposal or override global fonts. This release uses repository brand assets; no new Figma library is claimed as verified.
+
+Keep Iris's direct first-person voice in both languages. Each page needs its own audience, deliverables, example, limits and contact route. Examples are explicitly illustrative, not customer results. Public first-party methods are not proof of guaranteed outcomes. No new client endorsements, financial claims, prices, or turnaround guarantees.
+
+## Measurement
+
+`seo_cta_click` covers links to the locale's service hub and child routes. `contact_intent` covers contact-anchor clicks. Both require opt-in and trusted interaction. `surface`, `placement`, `locale`, `method` and allowlisted `destination_path` support attribution; query strings and arbitrary destination paths are excluded. No synthetic production events for QA. A click is not a qualified inquiry or purchase. Real GA4 receipt and actual inquiries must be verified separately.
+
+## Release checks
+
+- `npm run check` and `npm run build` with Node 24.22.x.
+- `node apps/site/scripts/test-service-pages.mjs` after build.
+- `node apps/site/scripts/test-analytics.mjs`.
+- Desktop/mobile visual review, keyboard submenu/Escape, no horizontal overflow; retain visible FAQ matching schema.
+- Production readback: all four 200, unique self-canonical, reciprocal en/zh-CN/x-default, Service/Breadcrumb/FAQ, sitemap loc/lastmod, links and analytics script.
+
+## Follow-up and rollback
+
+Track 14/30-day final GSC page+query data, non-brand impressions/clicks, CTA events and separately confirmed inquiries. Service phrases are intent labels, not newly verified volume/KD claims. Do not infer indexing or rankings from sitemap presence. New-page title/meta freeze begins on actual deployment. Fix technical failures promptly; do not rewrite on one low-volume day.
+
+Rollback this release with a reviewed revert if it breaks navigation, introduces 404/canonical errors or enables analytics without consent. Do not force-push or reset unrelated work. If only copy needs correction, issue a narrow patch instead.

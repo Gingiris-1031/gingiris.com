@@ -5,12 +5,12 @@ category: "Competitive Research"
 title: "Competitor Review Analysis: Turn Complaints into Evidence Cards"
 description: "Turn competitor reviews into evidence cards. Record user tasks, obstacles and counterexamples, then choose what to validate before changing your product."
 publishedAt: "2026-12-03"
-updatedAt: "2026-12-03"
+updatedAt: 2026-12-06
 directAnswer: "Competitor review analysis should connect a user's task, a specific obstacle and the evidence behind it. Record the source and context, compare similar situations, then decide whether the next step is an interview, a product check, a content improvement or no action. A complaint is a research lead, not proof of a market opportunity."
 author: "Iris Wei"
 evidenceNote: "First-party editorial framework (Evidence C). The worked example is illustrative, not a customer result."
 ctaLabel: "Review your growth decision"
-ctaHref: "/en/services"
+ctaHref: /en/services/competitive-analysis-consulting
 faq: [{"question": "How many reviews should I analyze?", "answer": "There is no universal sample size. Define the audience and task, record the coverage and counterexamples, and keep conclusions proportionate. A small sample can produce interview hypotheses, not market-wide percentages."}, {"question": "Should I focus only on negative reviews?", "answer": "No. Positive reviews help explain why customers still choose the product. Counterexamples reveal where a complaint does and does not apply."}, {"question": "Can AI do the analysis for me?", "answer": "AI can help organize, deduplicate and propose categories. Keep the sources and check the original meaning. Claims about current features, willingness to pay or reviewer identity need evidence beyond an AI summary."}]
 ---
 
@@ -84,4 +84,4 @@ Sometimes the right output is an example inside an existing guide. You do not ne
 
 
 
-Choose one competitor and one task, then complete your first evidence card. For a broader starting point, [explore Analook](https://www.analook.com/); a competitor overview does not replace checking reviews and product facts. For help turning research into a practical team plan, [see Gingiris growth consulting](https://gingiris.com/en/services).
+Choose one competitor and one task, then complete your first evidence card. For a broader starting point, [explore Analook](https://www.analook.com/); a competitor overview does not replace checking reviews and product facts. For help turning research into a practical team plan, [see Gingiris competitive analysis consulting](/en/services/competitive-analysis-consulting).

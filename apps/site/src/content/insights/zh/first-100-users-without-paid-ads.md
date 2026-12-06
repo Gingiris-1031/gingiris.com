@@ -5,12 +5,12 @@ category: 早期增长
 title: "不投广告拿到前 100 个用户：一份 14 天冷启动计划"
 description: "一份不依赖付费广告的 14 天冷启动计划：定义激活、建立高质量名单、人工触达、观察真实使用，并用数据决定是否继续。"
 publishedAt: 2026-11-10
-updatedAt: 2026-11-22
+updatedAt: 2026-12-06
 directAnswer: "不投广告拿到前 100 个用户，核心不是批量发消息，而是只选一个明确客户和一个紧迫任务，去用户已经聚集的地方人工招募，用真实使用定义激活，再根据每次对话持续调整产品和 Offer。"
 author: Iris Wei
 evidenceNote: "证据说明：本文来自 Iris 在 AFFiNE 与 150 多家 AI 创业团队中的第一方观察，并结合 2026-11-08 工作坊练习；课堂目标是设计一条走向 100 名早期用户、10 名付费用户的路径。该数字是作业目标，不是行业基准或结果承诺；1-3-7-14 跟进节奏属于 Iris Wei 的运营经验，不是平台规则。"
 ctaLabel: "复核你的 14 天实验"
-ctaHref: /zh/services
+ctaHref: /zh/services/ai-saas-go-to-market-consulting
 faq:
   - question: "不投广告怎么拿到前 100 个用户？"
     answer: "在一个目标用户高度聚集的渠道里人工招募，用具体任务和有用资产建立联系，观察真实产品使用，再请已激活用户介绍相关人。"
@@ -142,3 +142,5 @@ Product Hunt、Hacker News、相关行业 newsletter 投稿。
 ---
 
 前 100 个用户不是一个必须在 14 天完成的数字目标，而是一段允许团队近距离观察、修产品和确认付费信号的阶段。需要把这段工作拆成实验，可以配合[用户访谈证据卡](/zh/insights/customer-interview-template-startups)和[付费获客准备度](/zh/insights/paid-acquisition-strategy)。
+
+如果你需要有人一起梳理首批客群、渠道顺序和这一轮实验，可以先看[AI / SaaS 出海咨询的具体交付](/zh/services/ai-saas-go-to-market-consulting)。

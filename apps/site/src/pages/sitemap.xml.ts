@@ -1,5 +1,6 @@
 import { getCollection } from "astro:content";
 import { supportedLocales } from "@yipei/site-content";
+import { servicePages } from "../data/service-pages";
 
 export const prerender = true;
 
@@ -33,6 +34,7 @@ export async function GET() {
   }
   const articleSlugs = [...articleDates.keys()].sort();
   const urls = [
+    ...servicePages.flatMap((page) => supportedLocales.map((locale) => urlEntry(`/${locale}/services/${page.slug}`, `/zh/services/${page.slug}`, `/en/services/${page.slug}`, "0.8", "monthly", page.publishedAt))),
     ...supportedLocales.map((locale) => urlEntry(`/${locale}`, "/zh", "/en", "1.0", "weekly")),
     ...supportedLocales.map((locale) => urlEntry(`/${locale}/services`, "/zh/services", "/en/services", "0.9", "monthly")),
     ...supportedLocales.map((locale) => urlEntry(`/${locale}/learning`, "/zh/learning", "/en/learning", "0.8", "monthly")),

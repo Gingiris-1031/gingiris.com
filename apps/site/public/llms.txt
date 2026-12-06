@@ -11,6 +11,13 @@
 - [Chinese growth insights](https://gingiris.com/zh/insights)
 - [English growth insights](https://gingiris.com/en/insights)
 
+## Advisory by need
+
+- [竞品分析与增长决策咨询](https://gingiris.com/zh/services/competitive-analysis-consulting)
+- [Competitive analysis consulting](https://gingiris.com/en/services/competitive-analysis-consulting)
+- [AI / SaaS 出海与冷启动咨询](https://gingiris.com/zh/services/ai-saas-go-to-market-consulting)
+- [AI / SaaS go-to-market consulting](https://gingiris.com/en/services/ai-saas-go-to-market-consulting)
+
 ## Featured first-party guides
 
 - [Competitive analysis template for startups](https://gingiris.com/en/insights/competitive-analysis-template-startups) — select comparable competitors, reconstruct dated evidence, and turn research into a 14-day decision.

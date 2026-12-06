@@ -57,4 +57,14 @@ for (const opts of [{saved:'denied'},{saved:'granted',privacy:true},{saved:'gran
 t=setup({saved:'granted'});assert.equal(t.scripts.length,1);
 vm.runInContext(source,t.context);assert.equal(t.scripts.length,1);
 t=setup({storageFails:true});t.allow.click();assert.equal(t.scripts.length,1);
+t=setup({saved:'granted'});
+t.click('https://gingiris.com/en/services/competitive-analysis-consulting?private=secret');
+assert.equal(t.events().find(e=>e[1]==='seo_cta_click')[2].destination_path,'/en/services/competitive-analysis-consulting');
+t.click('https://gingiris.com/en/services-other');
+t.click('https://other.com/en/services/competitive-analysis-consulting');
+assert.equal(t.events().filter(e=>e[1]==='seo_cta_click').length,1);
+t.location.pathname='/en/services/competitive-analysis-consulting';
+t.click('https://gingiris.com/en/services/competitive-analysis-consulting#contact');
+assert.equal(t.events().find(e=>e[1]==='contact_intent')[2].surface,'services');
+assert.equal(JSON.stringify(t.events()).includes('secret'),false);
 console.log('PASS: consent, privacy signals, preview isolation, URL redaction, CTA routing, no synthetic clicks, withdrawal, storage failure, duplicate initialization');

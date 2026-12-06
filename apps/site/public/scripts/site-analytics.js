@@ -73,21 +73,25 @@
     const target = event.target instanceof Element ? event.target.closest('a,button') : null;
     if (!target) return;
     const locale = location.pathname.split('/')[1];
-    const surface = location.pathname.includes('/insights/') ? 'insight' : location.pathname.endsWith('/services') ? 'services' : 'site';
+    const serviceRoot = '/' + locale + '/services';
+    const isServicePath = (path) => path === serviceRoot || path.startsWith(serviceRoot + '/');
+    const surface = location.pathname.includes('/insights/') ? 'insight' : isServicePath(location.pathname) ? 'services' : 'site';
     const placement = target.closest('footer') ? 'footer' : target.closest('header') ? 'header' : 'body';
-    let eventName, method;
+    let eventName, method, destinationPath;
     if (target.matches('[data-copy-wechat]')) { eventName = 'contact_intent'; method = 'copy_request'; }
     else if (target.matches('[data-open="contact"]')) { eventName = 'contact_intent'; method = 'open_contact'; }
     else if (target.tagName === 'A') {
       let url;
       try { url = new URL(target.href, location.origin); } catch { return; }
       if (url.origin !== location.origin) return;
-      if (url.pathname === '/' + locale + '/services' && url.pathname !== location.pathname) { eventName = 'seo_cta_click'; method = 'services_link'; }
+      if (isServicePath(url.pathname) && url.pathname !== location.pathname) { eventName = 'seo_cta_click'; method = 'services_link'; }
       else if (url.pathname === location.pathname && url.hash === '#contact') { eventName = 'contact_intent'; method = 'contact_anchor'; }
+      // Only public, known service routes; never arbitrary paths or query strings.
+      if ([serviceRoot, serviceRoot + '/competitive-analysis-consulting', serviceRoot + '/ai-saas-go-to-market-consulting'].includes(url.pathname)) destinationPath = url.pathname;
     }
     if (!eventName) return;
     // No text, user input, query strings, identifiers, or full referrer URLs.
-    command('event', eventName, { ...pageFields(), send_to: id, surface, placement, locale, method, transport_type: 'beacon' });
+    command('event', eventName, { ...pageFields(), send_to: id, surface, placement, locale, method, ...(destinationPath ? { destination_path: destinationPath } : {}), transport_type: 'beacon' });
   });
   render(); start();
 })();

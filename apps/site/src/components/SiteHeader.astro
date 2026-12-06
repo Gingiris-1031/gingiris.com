@@ -1,5 +1,6 @@
 ---
 import brandLogo from "../assets/brand/gingiris-logo.svg";
+import { servicePages } from "../data/service-pages";
 import { supportedLocales, type SiteFrameContent, type SiteLocale } from "@yipei/site-content";
 
 interface Props {
@@ -49,7 +50,13 @@ const menuLabel = locale === "zh" ? "菜单" : "Menu";
       <span class="site-nav-toggle-icon" aria-hidden="true"></span>
     </button>
     <nav class="site-header-nav" id="site-header-nav" aria-label={navLabel}>
-      <a class="site-auth-link" href={`/${locale}/services`}>{frame.nav.services}</a>
+      <details class="service-menu">
+        <summary class="site-auth-link">{frame.nav.services} <span aria-hidden="true">⌄</span></summary>
+        <div class="service-menu-links">
+          <a href={`/${locale}/services`}>{locale === "zh" ? "全部合作方式" : "All engagements"}</a>
+          {servicePages.map((page) => <a href={`/${locale}/services/${page.slug}`}>{page[locale].label}</a>)}
+        </div>
+      </details>
       <a class="site-auth-link" href={`/${locale}/insights`}>{frame.nav.insights}</a>
       <a class="site-auth-link" href={`/${locale}/learning`}>{frame.nav.learning}</a>
       <a class="site-auth-link site-header-skills" href="https://tools.gingiris.com/skills/">Skills</a>
@@ -70,6 +77,23 @@ const menuLabel = locale === "zh" ? "菜单" : "Menu";
   </div>
 </header>
 <div class="site-nav-scrim" aria-hidden="true"></div>
+
+<style>
+  .service-menu { position: relative; }
+  .service-menu summary { cursor: pointer; list-style: none; display: flex; align-items: center; gap: .4rem; }
+  .service-menu summary::-webkit-details-marker { display: none; }
+  .service-menu-links { position: absolute; top: calc(100% + .6rem); left: 0; width: 300px; max-width: calc(100vw - 48px); background: #fff; color: #111; border: 1px solid #111; border-radius: var(--radius-lg); padding: .6rem; z-index: 60; box-shadow: 0 8px 24px #00000012; }
+  .service-menu-links a { display: block; padding: .75rem; line-height: 1.5; border-radius: var(--radius-sm); }
+  .service-menu-links a:hover, .service-menu-links a:focus-visible { background: var(--accent); }
+  @media(max-width: 640px) { .service-menu summary { min-height: 58px; font-size: 20px; justify-content: space-between; border-bottom: 1px solid #11111118; } .service-menu-links { position: static; width: auto; max-width: none; box-shadow: none; margin-bottom: .5rem; } }
+</style>
+<script>
+  document.querySelectorAll<HTMLDetailsElement>('.service-menu').forEach((menu) => {
+    document.addEventListener('click', (event) => { if (event.target instanceof Node && !menu.contains(event.target)) menu.open = false; });
+    menu.addEventListener('keydown', (event) => { if (event.key === 'Escape' && menu.open) { menu.open = false; menu.querySelector('summary')?.focus(); event.stopPropagation(); } });
+    menu.querySelectorAll('a').forEach((link) => link.addEventListener('click', () => { menu.open = false; }));
+  });
+</script>
 
 <noscript>
   <style>

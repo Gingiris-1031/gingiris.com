@@ -1,5 +1,6 @@
 ---
 import jikeQr from "../assets/qr/iris-jike-white.svg";
+import { servicePages } from "../data/service-pages";
 import pmfAiEraQr from "../assets/qr/iris-pmf-ai-era-white.svg";
 import teamPeopleFitQr from "../assets/qr/iris-team-people-fit-latest.svg";
 import xiaohongshuQr from "../assets/qr/iris-xiaohongshu-white.svg";
@@ -111,6 +112,10 @@ const directoryGroups = locale === "zh"
   </section>
 
   <nav class="site-footer-directory" aria-label={footerCopy.directory}>
+    <section class="site-footer-directory-group">
+      <p class="site-footer-column-title">{locale === "zh" ? "服务场景" : "Advisory by need"}</p>
+      <div class="site-footer-directory-links">{servicePages.map((page) => <a href={`/${locale}/services/${page.slug}`}>{page[locale].label}</a>)}</div>
+    </section>
     {directoryGroups.map((group) => (
       <section class="site-footer-directory-group">
         <p class="site-footer-column-title">{group.title}</p>
