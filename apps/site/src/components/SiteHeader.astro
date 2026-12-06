@@ -96,7 +96,8 @@ const menuLabel = locale === "zh" ? "菜单" : "Menu";
   .service-menu summary { cursor: pointer; list-style: none; display: flex; align-items: center; gap: .4rem; }
   .service-menu summary::-webkit-details-marker { display: none; }
   .service-menu-links { position: absolute; top: calc(100% + .6rem); left: 0; width: 300px; max-width: calc(100vw - 48px); background: #fff; color: #111; border: 1px solid #111; border-radius: var(--radius-lg); padding: .6rem; z-index: 60; box-shadow: 0 8px 24px #00000012; }
-  .service-menu-links a { display: flex; align-items: center; min-height: 44px; padding: .5rem .65rem; font-size: 15px; line-height: 1.5; border-radius: var(--radius-sm); }
+  /* Keep the handwritten brand face consistent across Chinese and Latin submenu text. */
+  .service-menu-links a { display: flex; align-items: center; min-height: 44px; padding: .5rem .65rem; font-family: "LXGW WenKai", var(--font-cjk-fallback), serif; font-size: 15px; font-weight: 400; letter-spacing: .02em; line-height: 1.65; border-radius: var(--radius-sm); }
   .service-menu-links a:hover, .service-menu-links a:focus-visible { background: var(--accent); }
   @media(max-width: 640px) { .service-menu summary { min-height: 58px; font-size: 20px; justify-content: space-between; border-bottom: 1px solid #11111118; } .service-menu-links { position: static; width: auto; max-width: none; box-shadow: none; margin-bottom: .5rem; } }
 </style>
