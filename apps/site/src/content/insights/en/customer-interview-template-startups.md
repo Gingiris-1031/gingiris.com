@@ -5,12 +5,12 @@ category: Customer Research
 title: "Customer Interview Template for Startups: Evidence Card"
 description: "Run a focused 30-minute startup customer interview, capture behavior instead of compliments, and turn five conversations into a testable product decision."
 publishedAt: 2026-11-10
-updatedAt: 2026-11-25
+updatedAt: 2026-12-06
 directAnswer: "A useful startup customer interview asks about a real recent situation, observes the user's current workflow, tests the product through screen sharing, and records evidence, uncertainty, and the next decision in a consistent evidence card."
 author: Iris Wei
 evidenceNote: "Evidence note: this article draws on Iris Wei's first-party summary after more than 200 customer interviews and workshops on 2026-11-07 and 2026-11-08. Workshop examples and numbers are teaching samples or self-reported observations, not audited benchmarks. Teams should verify decisions with their own users and product data."
-ctaLabel: "Design your customer evidence loop"
-ctaHref: /en/services
+ctaLabel: "Book a focused customer research consultation"
+ctaHref: /en/services/ai-saas-go-to-market-consulting
 faq:
   - question: "What questions should a startup ask in a customer interview?"
     answer: "Ask about the user's last real attempt, current workflow, alternatives, trigger, desired outcome, friction, switching cost, and what they have already spent in time or money. Avoid asking whether they like an imagined feature."
@@ -38,6 +38,8 @@ The users were not deliberately lying. The team had asked about future intention
 | Evidence review | 5 min | Commitment, contradiction, next step | Evidence card |
 
 ## Copy the customer interview evidence card
+
+Prefer a spreadsheet? [Download the free customer interview evidence card (CSV)](/downloads/customer-interview-evidence-card-en.csv). No registration is required. Use one copy per interview, keep personal details out, and only link recordings or quotes with permission.
 
 Copy this block into your notes before the call. Fill in observations during the interview and record your interpretation separately afterward.
 
@@ -183,4 +185,4 @@ The workshop examples that motivated this template are first-party teaching mate
 
 For additional primary guidance, Y Combinator's startup library includes material on [talking to users and building product](https://www.ycombinator.com/library/dS-how-to-start-a-startup-building-product-talking-to-users-and-growing). For the full evidence-to-decision workflow, use the [Gingiris user-interview skill](https://tools.gingiris.com/skills/user-interview/).
 
-If your team has interview notes but no shared decision system, [review the current advisory options](/en/services). The useful deliverable is not a transcript archive; it is an evidence-backed next test.
+Not sure which assumption to test next? [Book a single consultation about your customer research or launch question](/en/services/ai-saas-go-to-market-consulting). Send 3–5 core questions beforehand. The session provides verbal diagnosis and advice within the agreed time; it does not include a full advance review of interview archives, original research, dashboard analysis, or an additional written report. A recording and Feishu's automatically generated meeting notes are provided afterward. Deeper material review is scoped and priced separately.
