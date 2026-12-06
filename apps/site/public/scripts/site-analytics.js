@@ -87,7 +87,7 @@
       if (isServicePath(url.pathname) && url.pathname !== location.pathname) { eventName = 'seo_cta_click'; method = 'services_link'; }
       else if (url.pathname === location.pathname && url.hash === '#contact') { eventName = 'contact_intent'; method = 'contact_anchor'; }
       // Only public, known service routes; never arbitrary paths or query strings.
-      if ([serviceRoot, serviceRoot + '/competitive-analysis-consulting', serviceRoot + '/ai-saas-go-to-market-consulting'].includes(url.pathname)) destinationPath = url.pathname;
+      if ([serviceRoot, serviceRoot + '/competitive-analysis-consulting', serviceRoot + '/ai-saas-go-to-market-consulting', serviceRoot + '/open-source-growth-consulting', serviceRoot + '/ai-brand-voice-system'].includes(url.pathname)) destinationPath = url.pathname;
     }
     if (!eventName) return;
     // No text, user input, query strings, identifiers, or full referrer URLs.

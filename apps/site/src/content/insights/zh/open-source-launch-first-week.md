@@ -5,12 +5,12 @@ category: 开源增长
 title: "开源产品发布第一周：从 0 到 6000 Star 的实战复盘"
 description: "开源产品发布第一周该做什么？从价值主张、README、核心文章、渠道覆盖到社区承接，复盘 AFFiNE 首周增长与后续顾问项目中的边界。"
 publishedAt: 2026-11-22
-updatedAt: 2026-11-22
+updatedAt: 2026-12-06
 directAnswer: "开源产品发布第一周不是把仓库设为 Public 后等流量，而是集中完成四件事：用一句话建立清晰定位、准备可被二次传播的核心内容、覆盖目标用户所在渠道、持续回复并记录反馈。Star 只能证明关注，能否承接用户和商业机会取决于产品、社区和后续路径。"
 author: Iris Wei
 evidenceNote: "证据说明：AFFiNE 的发布时间、Star 与运营过程来自 Iris 的第一方经历和历史记录，属于 self-reported 案例；不同项目、平台规则和时间窗口不可直接类推，GitHub Trending 也不存在公开且稳定的单一排名公式。"
 ctaLabel: "讨论你的开源发布计划"
-ctaHref: /zh/services
+ctaHref: /zh/services/open-source-growth-consulting
 faq:
   - question: "开源产品发布第一周最重要的事情是什么？"
     answer: "先让目标用户快速理解产品定位，再准备可传播内容、渠道清单、社区回复机制和发布后的承接路径。不要只把发布理解为公开仓库当天的一次宣传。"
@@ -150,4 +150,4 @@ AFFiNE 从 2022 年 8 月到 12 月，上了 28 次 GitHub Trending。43 天突�
 
 这篇文章讲的是开源发布第一周的核心框架——价值主张怎么定、四件必做的事、发布后一周怎么持续回应和复盘。真正执行时，还要把产品承接、团队分工、渠道规则和数据口径一起放进计划里。
 
-如果你正在准备发布，可以继续看[前 100 个用户不是用来增长的](/zh/insights/first-100-users-without-paid-ads)，先把第一批反馈当成产品研究；如果需要一起拆发布节奏和承接路径，可以[查看 Gingiris 服务](/zh/services)。
+如果你正在准备发布，可以继续看[前 100 个用户不是用来增长的](/zh/insights/first-100-users-without-paid-ads)，先把第一批反馈当成产品研究；如果需要一起拆发布节奏和承接路径，可以[查看开源增长咨询的具体交付](/zh/services/open-source-growth-consulting)。

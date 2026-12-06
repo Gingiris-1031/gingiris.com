@@ -68,3 +68,11 @@ t.click('https://gingiris.com/en/services/competitive-analysis-consulting#contac
 assert.equal(t.events().find(e=>e[1]==='contact_intent')[2].surface,'services');
 assert.equal(JSON.stringify(t.events()).includes('secret'),false);
 console.log('PASS: consent, privacy signals, preview isolation, URL redaction, CTA routing, no synthetic clicks, withdrawal, storage failure, duplicate initialization');
+for (const locale of ['zh','en']) for (const slug of ['open-source-growth-consulting','ai-brand-voice-system']) {
+  t=setup({saved:'granted'});t.location.pathname=`/${locale}/insights/test`;
+  const path=`/${locale}/services/${slug}`;
+  t.click(`https://gingiris.com${path}?private=secret`);
+  assert.equal(t.events().find(e=>e[1]==='seo_cta_click')[2].destination_path,path);
+  assert.equal(JSON.stringify(t.events()).includes('secret'),false);
+}
+console.log('PASS batch-two destination routing in both languages');

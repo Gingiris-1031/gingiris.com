@@ -5,12 +5,12 @@ category: Open-Source Growth
 title: "Open-Source Launch Week: From Zero to 6,000 Stars"
 description: "A first-person open-source launch checklist covering positioning, README, launch content, distribution, community response, and what GitHub stars cannot prove."
 publishedAt: 2026-11-22
-updatedAt: 2026-11-22
+updatedAt: 2026-12-06
 directAnswer: "An open-source launch week is not a single announcement. It is a coordinated sequence: make the positioning understandable in seconds, publish one reusable source story, reach the communities where relevant users already gather, respond to feedback, and measure adoption beyond GitHub stars. The launch only works if the product and team can absorb the attention."
 author: Iris Wei
 evidenceNote: "Evidence note: AFFiNE dates, star counts, and operating details are Iris Wei's first-party, self-reported account. Other projects, platform rules, and time periods may behave differently. GitHub does not publish a single stable formula for Trending."
 ctaLabel: "Discuss your open-source launch"
-ctaHref: /en/services
+ctaHref: /en/services/open-source-growth-consulting
 faq:
   - question: "What matters most in the first week of an open-source launch?"
     answer: "Clear positioning, a useful README, a source story others can reference, relevant distribution, fast community response, and a plan for converting attention into product learning."
@@ -80,4 +80,4 @@ Before launch, decide what open source is supposed to achieve: product learning,
 
 The first hundred users are especially valuable as evidence, not merely as a growth chart. The companion guide on [finding and learning from your first 100 users](/en/insights/first-100-users-without-paid-ads) explains how to preserve that signal.
 
-The first week can create momentum. It cannot substitute for a product people can use, a team that responds, or a business model that can absorb the attention. If you need to design the launch sequence and the path after it, [review Gingiris advisory services](/en/services).
+The first week can create momentum. It cannot substitute for a product people can use, a team that responds, or a business model that can absorb the attention. If you need to design the launch sequence and the path after it, [review the open-source growth advisory scope](/en/services/open-source-growth-consulting).

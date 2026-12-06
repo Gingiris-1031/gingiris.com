@@ -1,11 +1,13 @@
 # Service landing pages
 
-Two distinct advisory Page Owners, each in English and Chinese:
+Four distinct advisory Page Owners, each in English and Chinese:
 
 - `/[locale]/services/competitive-analysis-consulting`: paid help with a competitive decision, not another competitor-analysis template.
 - `/[locale]/services/ai-saas-go-to-market-consulting`: scoped early-market advisory, not a guaranteed user-acquisition outcome.
+- `/[locale]/services/open-source-growth-consulting`: project adoption and community advisory, not a duplicate Stars/README tutorial or purchased attention.
+- `/[locale]/services/ai-brand-voice-system`: a scoped founder voice workflow engagement, not a duplicate instructional voice guide or default model fine-tuning.
 
-Shared content lives in `apps/site/src/data/service-pages.ts`. Keep header/footer, service hub, sitemap and bilingual routes in sync with that registry. Existing Insights URLs and article title/meta remain unchanged in this release. Eight article CTAs now lead to the relevant service. Updated article dates reflect actual internal-link changes, not new source articles.
+Shared content lives in `apps/site/src/data/service-pages.ts`. Keep header/footer, service hub, sitemap and bilingual routes in sync with that registry. Existing Insights URLs and article title/meta remain unchanged. Fourteen article language-page CTAs now lead to the relevant service (eight in batch one, six in batch two). Updated article dates reflect actual internal-link changes, not new source articles.
 
 ## Brand and evidence gate
 
@@ -23,7 +25,14 @@ Keep Iris's direct first-person voice in both languages. Each page needs its own
 - `node apps/site/scripts/test-service-pages.mjs` after build.
 - `node apps/site/scripts/test-analytics.mjs`.
 - Desktop/mobile visual review, keyboard submenu/Escape, no horizontal overflow; retain visible FAQ matching schema.
-- Production readback: all four 200, unique self-canonical, reciprocal en/zh-CN/x-default, Service/Breadcrumb/FAQ, sitemap loc/lastmod, links and analytics script.
+- Production readback: all eight service pages 200, unique self-canonical, reciprocal en/zh-CN/x-default, Service/Breadcrumb/FAQ, sitemap loc/lastmod, links and analytics script.
+
+## Batch-two evidence map
+
+- Open source: the existing bilingual `open-source-launch-first-week` first-party retrospective, including its self-reported limitation; `customer-support-knowledge-base` for support handover. The service introduces no new numerical results or customer endorsements.
+- Founder voice: `train-ai-brand-voice` and `solo-founder-ai-content-system`, including explicit permission, privacy, evaluation and human-review rules. Preserve the source author's voice; no invented stories or guaranteed savings.
+- Service deliverables are prospective scope descriptions, not claims that those deliverables have already produced customer outcomes. Both examples are explicitly illustrative.
+- Services are conversion destinations. The existing tutorial Page Owners retain their URLs and informational intent.
 
 ## Follow-up and rollback
 

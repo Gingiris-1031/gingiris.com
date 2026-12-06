@@ -5,12 +5,12 @@ category: AI Content Operations
 title: "Solo Founder AI Content System: My Repeatable Workflow"
 description: "A first-person AI content workflow for turning meetings, transcripts, cases, long-form writing, video, and distribution into a system without losing founder voice."
 publishedAt: 2026-11-22
-updatedAt: 2026-11-22
+updatedAt: 2026-12-06
 directAnswer: "A solo-founder AI content system should follow one repeatable loop: preserve raw source material, choose a real audience question, use AI to organize and draft, verify evidence and voice by hand, adapt the reviewed parent asset for selected channels, and record what happened. AI reduces blank-page and formatting work; the founder still owns direction and judgment."
 author: Iris Wei
 evidenceNote: "Evidence note: the workflow, tools, and time estimates are Iris Wei's first-party, self-reported practice during a specific period. Tool capabilities, prices, and platform rules change and should be checked before reuse."
 ctaLabel: "Design your AI content system"
-ctaHref: /en/services
+ctaHref: /en/services/ai-brand-voice-system
 faq:
   - question: "Can one person run content across multiple platforms?"
     answer: "AI can reduce repeated work, but a solo operator should first prove one parent format and one primary channel, then adapt selectively instead of maintaining every platform."
@@ -96,4 +96,4 @@ Marketing still comes down to matching the right audience and channel with conte
 
 Start with one minimal loop: one source library, one parent format, one primary channel, one relevant CTA, and one review cadence. Expand only after the loop produces useful evidence.
 
-The tools will change. The durable advantage is the material only you have: real conversations, decisions, mistakes, and the judgment built from doing the work. If you want to turn that material into a measurable content-to-consulting system, [review Gingiris advisory services](/en/services).
+The tools will change. The durable advantage is the material only you have: real conversations, decisions, mistakes, and the judgment built from doing the work. If you want to turn that material into a measurable content-to-consulting system, [review the AI content-system advisory scope](/en/services/ai-brand-voice-system).

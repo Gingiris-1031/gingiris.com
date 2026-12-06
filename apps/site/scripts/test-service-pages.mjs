@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
 import { resolve } from 'node:path';
 const root = resolve(import.meta.dirname, '../dist');
-const slugs = ['competitive-analysis-consulting','ai-saas-go-to-market-consulting'];
+const slugs = ['competitive-analysis-consulting','ai-saas-go-to-market-consulting','open-source-growth-consulting','ai-brand-voice-system'];
 const sitemap = readFileSync(resolve(root,'sitemap.xml'),'utf8');
 for (const locale of ['en','zh']) for (const slug of slugs) {
   const path = `/${locale}/services/${slug}`;
@@ -31,3 +31,9 @@ for (const locale of ['en','zh']) for (const article of ['competitive-analysis-t
   assert.ok(html.includes(`href="/${locale}/services/${slug}"`));
 }
 console.log('PASS eight existing article routes link to the matching service intent');
+for (const locale of ['en','zh']) for (const article of ['open-source-launch-first-week','train-ai-brand-voice','solo-founder-ai-content-system']) {
+  const html=readFileSync(resolve(root,`${locale}/insights/${article}/index.html`),'utf8');
+  const target=article==='open-source-launch-first-week'?slugs[2]:slugs[3];
+  assert.ok(html.includes(`href="/${locale}/services/${target}"`));
+}
+console.log('PASS six batch-two article routes link to the matching service intent');

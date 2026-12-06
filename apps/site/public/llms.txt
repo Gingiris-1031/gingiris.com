@@ -18,6 +18,11 @@
 - [AI / SaaS 出海与冷启动咨询](https://gingiris.com/zh/services/ai-saas-go-to-market-consulting)
 - [AI / SaaS go-to-market consulting](https://gingiris.com/en/services/ai-saas-go-to-market-consulting)
 
+- [开源增长与社区运营咨询](https://gingiris.com/zh/services/open-source-growth-consulting)
+- [Open-source growth advisory](https://gingiris.com/en/services/open-source-growth-consulting)
+- [创始人文风与AI内容系统](https://gingiris.com/zh/services/ai-brand-voice-system)
+- [Founder voice and AI content systems](https://gingiris.com/en/services/ai-brand-voice-system)
+
 ## Featured first-party guides
 
 - [Competitive analysis template for startups](https://gingiris.com/en/insights/competitive-analysis-template-startups) — select comparable competitors, reconstruct dated evidence, and turn research into a 14-day decision.

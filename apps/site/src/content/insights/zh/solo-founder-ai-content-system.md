@@ -5,12 +5,12 @@ category: AI 内容运营
 title: "一个人如何用 AI 做全平台内容：我的内容生产 SOP"
 description: "一个人如何把会议、逐字稿、客户案例、长文、短视频和多平台分发串成可重复的 AI 内容生产系统，同时保留个人声音和证据边界。"
 publishedAt: 2026-11-22
-updatedAt: 2026-11-22
+updatedAt: 2026-12-06
 directAnswer: "单人 AI 内容系统的关键不是同时开更多平台，而是建立一条可重复链路：沉淀原始素材、选择真实读者问题、让 AI 辅助结构和初稿、人工核验证据与声音、按平台改编并记录结果。AI 负责降低起步和整理成本，方向与最终判断仍由人负责。"
 author: Iris Wei
 evidenceNote: "证据说明：工具链、时间投入和工作方式来自 Iris 在特定阶段的第一方实践，属于 self-reported 工作流；工具能力、价格与平台发布规则会变化，应以当前产品为准。"
 ctaLabel: "讨论你的 AI 内容系统"
-ctaHref: /zh/services
+ctaHref: /zh/services/ai-brand-voice-system
 faq:
   - question: "一个人真的可以做全平台内容吗？"
     answer: "可以降低重复劳动，但不应同时维护所有平台。先跑通一个母内容和一个主要渠道，再按读者与格式选择性适配。"
@@ -156,4 +156,4 @@ AI 工具不会帮你做这个判断。它不知道你的用户是谁，也不�
 
 ---
 
-如果你已经有会议、案例和逐字稿，但 AI 写出来总不像你，可以继续看[如何训练 AI 保留品牌声音](/zh/insights/train-ai-brand-voice)；如果需要把素材库、搜索内容和咨询转化串成一条可执行流程，可以[查看 Gingiris 服务](/zh/services)。
+如果你已经有会议、案例和逐字稿，但 AI 写出来总不像你，可以继续看[如何训练 AI 保留品牌声音](/zh/insights/train-ai-brand-voice)；如果需要把素材库、搜索内容和咨询转化串成一条可执行流程，可以[查看AI内容系统咨询的交付与边界](/zh/services/ai-brand-voice-system)。
