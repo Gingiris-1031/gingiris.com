@@ -1,0 +1,33 @@
+---
+const { locale = "zh" } = Astro.props;
+const zh = locale === "zh";
+---
+<div class="consultation-contact" data-consultation-contact data-locale={locale}>
+  <p class="consultation-id">{zh ? "预约咨询 · 微信" : "Book a consultation · WeChat"} <strong>15290810236</strong></p>
+  <button class="primary-button" type="button" data-copy-consultation>{zh ? "复制微信号，添加预约" : "Copy WeChat ID to book"}</button>
+  <p class="consultation-help">{zh ? "在微信搜索添加，留言「单次咨询」及你的核心问题。添加好友不代表预约已确认。" : "Search this ID in WeChat. Mention “Single consultation” and your core question. Adding a contact does not confirm a booking."}</p>
+  <p class="consultation-status" role="status" aria-live="polite" data-consultation-status></p>
+</div>
+<script>
+  document.querySelectorAll('[data-consultation-contact]').forEach((root) => {
+    const button = root.querySelector('button');
+    const status = root.querySelector('[data-consultation-status]');
+    button?.addEventListener('click', async () => {
+      const zh = root.getAttribute('data-locale') === 'zh';
+      try {
+        await navigator.clipboard.writeText('15290810236');
+        if (status) status.textContent = zh ? '已复制 15290810236，请打开微信搜索添加。' : 'Copied 15290810236. Open WeChat and search to add Iris.';
+      } catch {
+        if (status) status.textContent = zh ? '未能自动复制，请长按或选中微信号 15290810236 手动复制。' : 'Copy was unavailable. Select 15290810236 above and copy it manually.';
+      }
+    });
+  });
+</script>
+<style>
+  .consultation-contact { margin-block: 1.5rem; max-width: 38rem; }
+  .consultation-id { font-size: 1rem; line-height: 1.7; }
+  .consultation-id strong { display: inline-block; user-select: all; font-variant-numeric: tabular-nums; }
+  .consultation-contact .consultation-help, .consultation-contact .consultation-status { font-size: .875rem; line-height: 1.65; margin-block: .65rem; }
+  button { cursor: pointer; font: inherit; max-width: 100%; min-height: 44px; white-space: normal; }
+  button:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+</style>

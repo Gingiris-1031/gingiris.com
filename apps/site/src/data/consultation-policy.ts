@@ -20,7 +20,7 @@ export const consultationPolicy = {
     steps: ["私信确认时间和咨询时长，微信付款后锁定预约。", "在约定时间内，围绕提前提交的核心问题逐项进行口头诊断、分析与建议。", "剩余时间可自由提问；会后提供完整会议录屏与飞书自动生成的智能会议纪要。"],
     boundaries: "本页是单次咨询的场景入口，不是代执行或项目交付套餐。默认不包含完整材料审阅、登录分析数据后台、完整产品体验、竞品调研、数据分析或额外书面报告；完整项目诊断与团队战略需另行判断合作形式。深度诊断的范围和费用另行沟通。",
     faq: [["30分钟还是60分钟合适？", "单一明确问题适合30分钟（800元）；涉及产品定位、增长、商业化或多个关联问题，建议60分钟（1500元）。完整项目诊断、材料审阅或团队战略不建议使用单次咨询。"], ["可以提前发送PPT或长篇材料吗？", "单次咨询仅包含会前阅读核心问题，不默认完整审阅PPT、BP、产品文档或长篇材料。可以在会中共享屏幕讨论；如需会前系统审阅、诊断或书面反馈，请另行沟通深度诊断服务。"], ["咨询后会收到什么？", "完整会议录屏和飞书自动生成的智能会议纪要，方便回看和内部复盘。不额外提供人工书面总结，也不承诺具体增长、融资或经营结果。"]],
-    contact: "微信添加 staywildgrow，留言「单次咨询」，简单说明问题及希望预约的时长。先沟通双方方便的时间，再通过微信完成付款；付款后预约正式生效。不确定需求是否适合，也可以先发给我判断。",
+    contact: "微信添加 15290810236，留言「单次咨询」，简单说明问题及希望预约的时长。先沟通双方方便的时间，再通过微信完成付款；付款后预约正式生效。不确定需求是否适合，也可以先发给我判断。",
   },
   en: {
     heading: "Single-session consultation: process and scope",
@@ -42,6 +42,6 @@ export const consultationPolicy = {
     steps: ["Agree on a time and session length by message, then confirm the booking with WeChat payment.", "Work through the submitted questions with verbal diagnosis, analysis, and advice during the agreed time.", "Use remaining time for other questions; afterwards receive the full recording and Feishu's automatically generated meeting notes."],
     boundaries: "This is an entry point for a single consultation, not an execution or project-delivery package. Full material review, dashboard access and analysis, a complete product trial, competitor research, data analysis, and extra written reports are not included by default. Full project diagnosis and team strategy need a different format. In-depth diagnosis requires a separate scope and fee agreement.",
     faq: [["Should I choose 30 or 60 minutes?", "Choose 30 minutes (RMB 800) for one clear question, or 60 minutes (RMB 1,500) for positioning, growth, monetization, or several connected questions. Complete project diagnosis, extensive document review, or team strategy is not suited to a single consultation."], ["Can I send slides or long documents beforehand?", "Advance reading covers your core questions, not a full slide deck, business plan, product document, or long material. You can screen-share during the call. Systematic advance review, diagnosis, or written feedback requires separately scoped in-depth diagnostic work."], ["What will I receive afterwards?", "The full meeting recording and Feishu's automatically generated meeting notes for reference and internal review. No additional manually written summary is included. Growth, fundraising, and business results are not guaranteed."]],
-    contact: "Add staywildgrow on WeChat and mention “Single consultation”, your question, and preferred length. We agree on a mutually available time before payment; WeChat payment confirms the booking. If you are unsure which format fits, send a short description first.",
+    contact: "Add 15290810236 on WeChat and mention “Single consultation”, your question, and preferred length. We agree on a mutually available time before payment; WeChat payment confirms the booking. If you are unsure which format fits, send a short description first.",
   },
 };

@@ -4,6 +4,7 @@ import BaseLayout from "../../../layouts/BaseLayout.astro";
 import wechatQr from "../../../assets/qr/iris-wechat.png";
 import { servicePages } from "../../../data/service-pages";
 import ConsultationPolicy from "../../../components/ConsultationPolicy.astro";
+import ConsultationContact from "../../../components/ConsultationContact.astro";
 import { supportedLocales } from "@yipei/site-content";
 
 export function getStaticPaths() {
@@ -33,6 +34,7 @@ const schema = {
         <nav aria-label={zh ? "面包屑" : "Breadcrumb"} class="service-breadcrumb"><a href={`/${locale}`}>Gingiris</a> / <a href={`/${locale}/services`}>{zh ? "服务" : "Services"}</a> / {c.label}</nav>
         <p class="eyebrow">{c.label}</p><h1>{c.heading}</h1><p>{c.intro}</p>
         <div class="hero-actions"><a class="primary-button" href="#contact">{c.booking}</a><a class="ghost-button" href="#consultation-process">{zh ? "流程、价格与边界" : "Process, pricing and scope"}</a></div>
+        <ConsultationContact locale={locale} />
       </div>
     </div>
   </section>
@@ -57,7 +59,7 @@ const schema = {
   </section>
   <ConsultationPolicy locale={locale} />
   <section class="scene scene-proof scene-faq faq-section service-detail"><div class="section-heading"><h2>{zh ? "你可能还想确认" : "Questions before starting"}</h2></div><div class="faq-list">{c.faq.map(([q, a]) => <details><summary>{q}</summary><p>{a}</p></details>)}</div></section>
-  <section class="scene scene-closing service-detail" id="contact"><div class="closing-invitation stage-compact"><div class="closing-copy"><p class="eyebrow">{zh ? "联系 Iris" : "Talk with Iris"}</p><h2>{zh ? "先从一个具体问题聊起" : "Start with one specific question"}</h2><p>{c.contact}</p><p><strong>WeChat: staywildgrow</strong></p><p>{zh ? "如何加入出海社群：微信添加 staywildgrow，留言「加入社群」即可。" : "For the global-growth community, add staywildgrow on WeChat and mention “Join the community”."}</p><a class="ghost-button" href={`/${locale}/services`}>{zh ? "查看全部合作方式" : "View all engagements"}</a></div><Image src={wechatQr} width={220} alt={zh ? "Iris 微信联系二维码" : "Iris WeChat contact QR code"} loading="lazy" /></div></section>
+  <section class="scene scene-closing service-detail" id="contact"><div class="closing-invitation stage-compact"><div class="closing-copy"><p class="eyebrow">{zh ? "联系 Iris" : "Talk with Iris"}</p><h2>{zh ? "先从一个具体问题聊起" : "Start with one specific question"}</h2><p>{c.contact}</p><ConsultationContact locale={locale} /><p>{zh ? "如何加入出海社群：微信添加 staywildgrow，留言「加入社群」即可。" : "For the global-growth community, add staywildgrow on WeChat and mention “Join the community”."}</p><a class="ghost-button" href={`/${locale}/services`}>{zh ? "查看全部合作方式" : "View all engagements"}</a></div><Image src={wechatQr} width={220} alt={zh ? "Iris 原有微信联系二维码；咨询请使用左侧微信号" : "Existing Iris WeChat QR code; use the ID alongside for consultation bookings"} loading="lazy" /></div></section>
 </BaseLayout>
 <style>
   .service-detail p, .service-steps { line-height: 1.85; }
