@@ -253,7 +253,7 @@ export const homeContentByLocale: Record<SiteLocale, HomeLocaleContent> = {
         {
           title: "出海实战指南",
           edition: "全套知识库",
-          lines: ["22 份文档，获取完整步骤、模板与案例。", "永久更新 · VIP 同行群 · 专属闭门分享"],
+          lines: ["24 份文档，涵盖实操步骤、模板与案例。", "先核对目录与访问方式，再联系 Wild 购买。"],
           price: "¥599",
           href: "/zh/learning#bundle",
           external: false,
@@ -429,7 +429,7 @@ export const homeContentByLocale: Record<SiteLocale, HomeLocaleContent> = {
         {
           title: "Global Growth Playbook",
           edition: "Complete Knowledge Base",
-          lines: ["22 documents with complete steps, templates, and cases.", "Lifetime updates · VIP peer group · Private member sessions"],
+          lines: ["24 documents covering practical steps, templates, and cases.", "Review the contents and access details, then contact Wild to purchase."],
           price: "¥599",
           href: "/en/learning#bundle",
           external: false,
