@@ -5,10 +5,10 @@ const zh = locale === "zh";
 <section class="resource-pack-contact" data-resource-pack-contact data-locale={locale}>
   <p class="eyebrow">{zh ? "想把方法用起来？" : "Ready to put the ideas to work?"}</p>
   <h2>{zh ? "¥599 出海实战指南 · 全套知识库" : "RMB 599 · Complete Global Growth Field Guide"}</h2>
-  <p>{zh ? "先看资料目录，确认适合你，再找 Wild 购买。资料包和 Iris 的单次咨询是两项独立服务，不包含咨询时长。" : "Review the contents, then contact Wild to purchase. The resource collection and Iris’s consultations are separate purchases; consultation time is not included."}</p>
+  <p>{zh ? "资料包共 24 份文档，售价 ¥599。先看完整目录，确认适合你，再联系 Wild 购买。资料包和 Iris 的单次咨询是两项独立服务；资料包不包含咨询时长。" : "The resource pack contains 24 documents and costs RMB 599. Review the full contents and check that it meets your needs before contacting Wild to purchase. The resource pack and one-off consultations with Iris are separate services; the pack does not include consultation time."}</p>
   <p><strong>{zh ? "购买联系 Wild · 微信：" : "Purchase from Wild · WeChat: "}<span class="pack-wechat">staywildgrow</span></strong></p>
-  <div class="pack-actions"><button type="button" class="primary-button" data-copy-pack>{zh ? "复制 Wild 微信，购买 ¥599 资料包" : "Copy Wild’s WeChat · Buy for RMB 599"}</button><a class="ghost-button" href={`/${locale}/learning#bundle`}>{zh ? "先看完整目录" : "Explore the collection"}</a></div>
-  <p class="pack-help">{zh ? "添加时留言「599资料包」。需要单次咨询，请联系 Iris：15290810236。" : "Mention “599 resource pack” when adding Wild. For a consultation, contact Iris instead: 15290810236."}</p>
+  <div class="pack-actions"><button type="button" class="primary-button" data-copy-pack>{zh ? "复制 Wild 微信号" : "Copy Wild’s WeChat ID"}</button><a class="ghost-button" href={`/${locale}/learning#bundle`}>{zh ? "先看完整目录" : "View the full contents first"}</a></div>
+  <p class="pack-help">{zh ? "添加 Wild 时留言「599资料包」。需要单次咨询，请联系 Iris，微信：15290810236。" : "Mention “599资料包” (RMB 599 resource pack) when adding Wild. For a one-off consultation, contact Iris on WeChat: 15290810236."}</p>
   <p role="status" aria-live="polite" data-pack-status></p>
 </section>
 <script>
@@ -18,7 +18,7 @@ const zh = locale === "zh";
       const status=root.querySelector('[data-pack-status]');
       try {
         await navigator.clipboard.writeText('staywildgrow');
-        if(status) status.textContent=zh?'已复制 Wild 微信：staywildgrow。请打开微信添加，留言「599资料包」。':'Copied Wild’s WeChat: staywildgrow. Open WeChat and mention “599 resource pack”.';
+        if(status) status.textContent=zh?'已复制 Wild 微信：staywildgrow。请打开微信添加，留言「599资料包」。':'Copied Wild’s WeChat ID: staywildgrow. Open WeChat, add Wild, and mention “599资料包” (RMB 599 resource pack).';
       } catch {
         if(status) status.textContent=zh?'请手动复制 Wild 微信：staywildgrow。':'Please manually copy Wild’s WeChat: staywildgrow.';
       }

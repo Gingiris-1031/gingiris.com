@@ -3,9 +3,9 @@ const { locale = "zh" } = Astro.props;
 const zh = locale === "zh";
 ---
 <div class="consultation-contact" data-consultation-contact data-locale={locale}>
-  <p class="consultation-id">{zh ? "预约咨询找 Iris · 微信" : "Consultations with Iris · WeChat"} <strong>15290810236</strong></p>
-  <button class="primary-button" type="button" data-copy-consultation>{zh ? "复制微信号，添加预约" : "Copy WeChat ID to book"}</button>
-  <p class="consultation-help">{zh ? "在微信搜索添加，留言「单次咨询」及你的核心问题。添加好友不代表预约已确认。" : "Search this ID in WeChat. Mention “Single consultation” and your core question. Adding a contact does not confirm a booking."}</p>
+  <p class="consultation-id">{zh ? "预约单次咨询找 Iris · 微信" : "Contact Iris for a one-off consultation · WeChat"} <strong>15290810236</strong></p>
+  <button class="primary-button" type="button" data-copy-consultation>{zh ? "复制 Iris 微信号" : "Copy Iris’s WeChat ID"}</button>
+  <p class="consultation-help">{zh ? "在微信搜索并添加 Iris，留言「单次咨询」及你的核心问题。添加好友不代表预约已确认。" : "Search this ID in WeChat and add Iris. Include “单次咨询” (one-off consultation) and your main question in your message. Adding Iris on WeChat does not confirm a booking."}</p>
   <p class="consultation-status" role="status" aria-live="polite" data-consultation-status></p>
 </div>
 <script>
@@ -16,7 +16,7 @@ const zh = locale === "zh";
       const zh = root.getAttribute('data-locale') === 'zh';
       try {
         await navigator.clipboard.writeText('15290810236');
-        if (status) status.textContent = zh ? '已复制 15290810236，请打开微信搜索添加。' : 'Copied 15290810236. Open WeChat and search to add Iris.';
+        if (status) status.textContent = zh ? '已复制 Iris 微信号：15290810236，请打开微信搜索添加。' : 'Copied Iris’s WeChat ID: 15290810236. Open WeChat and search to add Iris.';
       } catch {
         if (status) status.textContent = zh ? '未能自动复制，请长按或选中微信号 15290810236 手动复制。' : 'Copy was unavailable. Select 15290810236 above and copy it manually.';
       }

@@ -72,9 +72,9 @@ const pageCopy =
         editorialEyebrow: "内容与资源",
         editorialTitle: "内容、资源与精选入口",
         insightsCta: "阅读全部文章",
-        invitationEyebrow: "开始合作",
-        invitationTitle: "用一次深度对话开启合作",
-        invitationBody: "从定位、增长到融资策略，把关键问题一次讲清楚。",
+        invitationEyebrow: "选择下一步",
+        invitationTitle: "自己动手，或带着问题来聊",
+        invitationBody: "想按指南实践，可以先了解资料包；需要讨论具体问题，可以另行预约 Iris 的单次咨询。",
         servicesCta: "查看服务方案",
       }
     : {
@@ -88,9 +88,9 @@ const pageCopy =
         editorialEyebrow: "Editorial Surface",
         editorialTitle: "Content, resources, and curated entry points",
         insightsCta: "Read all insights",
-        invitationEyebrow: "Invitation",
-        invitationTitle: "Start with a single, focused conversation",
-        invitationBody: "Clarify positioning, growth, and fundraising in one deliberate session.",
+        invitationEyebrow: "Your next step",
+        invitationTitle: "Work through the guides, or talk through a question",
+        invitationBody: "Explore the resource bundle if you want to put the guides into practice. For a focused discussion about your situation, book a separate consultation with Iris.",
         servicesCta: "View services",
       };
 ---
@@ -308,15 +308,24 @@ const pageCopy =
   </section>
 
   <section class="scene scene-closing" id="cooperation" data-chapter>
-    <div class="closing-invitation stage-compact" data-stage>
+    <div class="closing-invitation home-contact-layout stage-compact" data-stage>
       <div class="closing-copy">
       <p class="eyebrow">{pageCopy.invitationEyebrow}</p>
       <h2>{pageCopy.invitationTitle}</h2>
       <p>{pageCopy.invitationBody}</p>
     </div>
-      <div><ResourcePackContact locale={locale} /><ConsultationContact locale={locale} /></div>
+      <div class="home-contact-options"><ResourcePackContact locale={locale} /><ConsultationContact locale={locale} /></div>
     </div>
   </section>
 
   <WechatDialog locale={locale} />
 </BaseLayout>
+
+<style>
+  /* Both contact cards contain long bilingual copy, not the original short button. */
+  .home-contact-layout { grid-template-columns: minmax(0, 1fr); align-items: start; gap: 24px; }
+  .home-contact-layout > * { min-width: 0; max-width: 100%; }
+  .home-contact-layout .closing-copy { max-width: 48rem; }
+  .home-contact-layout :global(.resource-pack-contact) { margin-top: 0; }
+  .home-contact-options { overflow-wrap: anywhere; }
+</style>
