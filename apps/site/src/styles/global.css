@@ -2504,7 +2504,7 @@ p {
 
 .insight-topic-card {
   background: rgba(255, 255, 255, 0.9);
-  border: 1px solid rgba(15, 23, 42, 0.14);
+  border: 1px solid rgba(0, 0, 0, 0.16);
   border-radius: 22px;
   display: grid;
   gap: 14px;
@@ -6857,7 +6857,7 @@ h3 {
 }
 
 /* Brand-aligned open-source action, shared by both locale footers. */
-.brand-skills-cta { padding:24px; margin:20px 0 32px; background:#f5f8ef; color:#171c15; border:1px solid #c0d696; border-radius:16px; }
+.brand-skills-cta { padding:24px; margin:20px 0 32px; background:#fff; color:#000; border:1px solid #c0d696; border-radius:16px; }
 .brand-skills-cta p { font-size:clamp(22px,3vw,32px); margin:0 0 12px; }
 .brand-skills-cta span { display:block; line-height:1.7; }
 .brand-skills-cta div { display:flex; flex-wrap:wrap; gap:12px; margin-top:18px; }
@@ -6865,6 +6865,10 @@ h3 {
 .site-footer .brand-skills-cta p,
 .site-footer .brand-skills-cta span,
 .site-footer .brand-skills-cta a,
-.site-footer .brand-skills-cta a:hover { color:#171c15; }
-.site-footer .brand-skills-cta .primary-button { background:#c0d696; border-color:#91ad64; }
-.site-footer .brand-skills-cta .ghost-button { background:#ffffff; border-color:#7f8b72; }
+.site-footer .brand-skills-cta a:hover { color:#000; }
+.site-footer .brand-skills-cta .primary-button { background:#c0d696; border-color:#000; }
+.site-footer .brand-skills-cta .ghost-button { background:#ffffff; border-color:rgba(0,0,0,.2); }
+
+/* Brand visual system: neutral rules and code surfaces. */
+hr { border: 0; border-top: 1px solid rgba(0, 0, 0, 0.16); }
+.astro-code { background-color: #000 !important; }
