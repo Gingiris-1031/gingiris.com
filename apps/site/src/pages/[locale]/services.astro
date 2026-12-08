@@ -55,7 +55,9 @@ const serviceSchema = {
           "@type": "Offer",
           name: plan.title,
           description: plan.detail,
-          url: `https://gingiris.com/${locale}/services#engagements`,
+          price: plan.price.replace(/[^\d]/g, ""),
+          priceCurrency: "CNY",
+          url: plan.href ? `https://gingiris.com${plan.href}` : `https://gingiris.com/${locale}/services#engagements`,
         })),
       },
     },
@@ -160,6 +162,7 @@ const serviceSchema = {
           <strong>{plan.price}</strong>
           <p>{plan.detail}</p>
           <p class="service-delivery-note">{plan.deliveryNote}</p>
+          {plan.href ? <a class="inline-link" href={plan.href}>{plan.ctaLabel}</a> : null}
         </article>
       ))}
     </div>

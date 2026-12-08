@@ -17,6 +17,7 @@ export type ServicePlanCard = {
   preferredChannel?: PaymentChannelHint;
   detail: string;
   deliveryNote: string;
+  href?: string;
 };
 
 export type ServiceFaqItem = {
@@ -122,15 +123,16 @@ export const servicesContentByLocale: Record<SiteLocale, ServiceLocaleContent> =
         deliveryNote: "会前阅读核心问题，会中口头分析与建议；完整材料审阅、项目诊断和团队战略需另行沟通，不包含在单次咨询内。",
       },
       {
-        id: "growth-pack",
-        title: "出海 0-1 资料包",
-        subtitle: "包含方法论与初始工具包",
-        price: "99 RMB",
-        ctaLabel: "选择支付",
-        checkoutPlanCode: "growth-pack",
-        preferredChannel: "alipay",
-        detail: "适合先快速拿到方法论、模板与实战清单，再决定是否进入深度合作。",
-        deliveryNote: "适合想先理解方法论、范围和内容结构，再决定是否继续合作。",
+        id: "bundle",
+        title: "出海实战指南 · 全套知识库",
+        subtitle: "24 份文档，含三个资料包和 OPC 起步指南",
+        price: "599 RMB",
+        ctaLabel: "查看全套目录",
+        checkoutPlanCode: "bundle",
+        preferredChannel: "wechat",
+        detail: "适合先拿到需求验证、产品发布、渠道获客和企业成交的完整方法与模板，再决定是否进入深度合作。",
+        deliveryNote: "购买请加 Wild 微信 staywildgrow。",
+        href: "/zh/learning#bundle",
       },
       {
         id: "retainer",
@@ -245,15 +247,16 @@ export const servicesContentByLocale: Record<SiteLocale, ServiceLocaleContent> =
         deliveryNote: "Includes core-question preparation and verbal advice. Full document review, project diagnosis, and team strategy are not included.",
       },
       {
-        id: "growth-pack",
-        title: "0-1 Global Launch Pack",
-        subtitle: "Frameworks and a starter toolkit",
-        price: "99 RMB",
-        ctaLabel: "Choose payment",
-        checkoutPlanCode: "growth-pack",
-        preferredChannel: "alipay",
-        detail: "A lightweight entry for operators and founders who want the frameworks before a deeper engagement.",
-        deliveryNote: "A lighter entry point if you want to understand the frameworks and scope before a deeper engagement.",
+        id: "bundle",
+        title: "Global Launch Playbook · Full Library",
+        subtitle: "24 documents, including all three packs and the OPC starter guide",
+        price: "599 RMB",
+        ctaLabel: "View the full catalog",
+        checkoutPlanCode: "bundle",
+        preferredChannel: "wechat",
+        detail: "The complete methods and templates for validation, launch, acquisition, and B2B sales before a deeper engagement.",
+        deliveryNote: "To buy, add Wild on WeChat (staywildgrow).",
+        href: "/en/learning#bundle",
       },
       {
         id: "retainer",
