@@ -280,10 +280,10 @@ export const homeContentByLocale: Record<SiteLocale, HomeLocaleContent> = {
     name: "Iris Wei",
     rolePrefix: "Growth Advisor",
     roleStrong: "| Startup Coach | Ex-AFFiNE Co-founder & COO",
-    baseTag: "Base Kunshan",
+    baseTag: "Base Hangzhou",
     focusTag: "Global / Open Source / Ops Consulting",
     introLines: [
-      "Co-founder of AFFiNE (60k star open-source Notion/Miro alternative).",
+      "Co-founder of AFFiNE (open-source Notion/Miro alternative; 0 to 33K GitHub stars in 18 months).",
       "Former Edinburgh PhD. RTE Community Advisor. DKU Startup Mentor.",
       "Focused on open-source growth, global launch and operations coaching.",
     ],
