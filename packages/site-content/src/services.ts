@@ -17,6 +17,7 @@ export type ServicePlanCard = {
   preferredChannel?: PaymentChannelHint;
   detail: string;
   deliveryNote: string;
+  href?: string;
 };
 
 export type ServiceFaqItem = {
@@ -126,11 +127,12 @@ export const servicesContentByLocale: Record<SiteLocale, ServiceLocaleContent> =
         title: "出海实战指南 · 全套知识库",
         subtitle: "24 份文档，含三个资料包和 OPC 起步指南",
         price: "599 RMB",
-        ctaLabel: "咨询购买",
+        ctaLabel: "查看全套目录",
         checkoutPlanCode: "bundle",
         preferredChannel: "wechat",
         detail: "适合先拿到需求验证、产品发布、渠道获客和企业成交的完整方法与模板，再决定是否进入深度合作。",
-        deliveryNote: "购买请加 Wild 微信 staywildgrow；目录见学习页 /zh/learning#bundle。",
+        deliveryNote: "购买请加 Wild 微信 staywildgrow。",
+        href: "/zh/learning#bundle",
       },
       {
         id: "retainer",
@@ -249,11 +251,12 @@ export const servicesContentByLocale: Record<SiteLocale, ServiceLocaleContent> =
         title: "Global Launch Playbook · Full Library",
         subtitle: "24 documents, including all three packs and the OPC starter guide",
         price: "599 RMB",
-        ctaLabel: "Ask to buy",
+        ctaLabel: "View the full catalog",
         checkoutPlanCode: "bundle",
         preferredChannel: "wechat",
         detail: "The complete methods and templates for validation, launch, acquisition, and B2B sales before a deeper engagement.",
-        deliveryNote: "To buy, add Wild on WeChat (staywildgrow). See the catalog at /en/learning#bundle.",
+        deliveryNote: "To buy, add Wild on WeChat (staywildgrow).",
+        href: "/en/learning#bundle",
       },
       {
         id: "retainer",
