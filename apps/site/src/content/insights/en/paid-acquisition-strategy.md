@@ -2,8 +2,8 @@
 locale: en
 slug: paid-acquisition-strategy
 category: Growth Strategy
-title: "Paid Acquisition Strategy: Know When a Channel Is Ready"
-description: "A paid acquisition strategy for early-stage teams: define conversion, validate the segment and landing page, run bounded tests, calculate economics, and scale with stop rules."
+title: "Paid Acquisition Strategy: When to Start, What to Test, When to Scale"
+description: "What paid acquisition means for an early-stage startup and when to start: validate the segment and landing page, run a bounded channel test, check the economics, then scale with stop rules."
 publishedAt: 2026-11-21
 updatedAt: 2026-11-21
 directAnswer: "A paid acquisition channel is ready to scale only when the team can identify a qualified segment, measure a meaningful conversion, connect the ad to a matching landing page, estimate delivery and retention economics, and run a bounded test with explicit stop rules. Budget should amplify a working decision path, not compensate for unclear activation or monetization."

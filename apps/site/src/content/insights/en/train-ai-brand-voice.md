@@ -2,7 +2,7 @@
 locale: en
 slug: train-ai-brand-voice
 category: AI Content Operations
-title: "How to Train AI on Your Brand Voice: A Founder Guide"
+title: "How to Train AI on Your Brand Voice and Tone: A Founder Guide"
 description: "Build an evidence-based AI brand voice guide from founder material, positive and negative examples, privacy rules, test prompts, and a weekly feedback loop."
 publishedAt: 2026-11-10
 updatedAt: 2026-12-06
