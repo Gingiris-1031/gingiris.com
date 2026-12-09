@@ -12,13 +12,25 @@ const zh = locale === "zh";
   <p role="status" aria-live="polite" data-pack-status></p>
 </section>
 <script>
+  // Shown to the buyer, never stored or sent: Wild reads it in the WeChat message to attribute the sale.
+  function sourceNote() {
+    const src = new URLSearchParams(location.search).get("src") ?? "";
+    if (/^[A-Za-z0-9/_.-]{1,60}$/.test(src)) return "599资料包 " + src;
+    let host = "";
+    try { host = document.referrer ? new URL(document.referrer).hostname : ""; } catch {}
+    const rules: [RegExp, string][] = [[/chatgpt\.com|openai\.com/, "GPT"], [/perplexity\./, "PPLX"], [/gemini\.google/, "GEM"], [/claude\.ai|copilot\.microsoft|deepseek|kimi|doubao/, "AI"], [/(^|\.)google\./, "G"], [/bing\.com|duckduckgo|baidu\.com|yahoo\./, "S"], [/github\.com/, "GH"], [/huggingface\.co/, "HF"], [/dev\.to/, "DEV"], [/x\.com|twitter\.com|linkedin|reddit|zhihu|xiaohongshu/, "SOC"], [/gingiris\.com/, "D"]];
+    const ch = host ? (rules.find(([re]) => re.test(host))?.[1] ?? "O") : "D";
+    const parts = location.pathname.split("/").filter(Boolean);
+    const slug = parts.length > 1 ? parts[parts.length - 1] : "home";
+    return "599资料包 W/" + slug.slice(0, 28) + "/" + ch;
+  }
   document.querySelectorAll('[data-resource-pack-contact]').forEach((root) => {
     root.querySelector('[data-copy-pack]')?.addEventListener('click', async () => {
       const zh=root.getAttribute('data-locale')==='zh';
       const status=root.querySelector('[data-pack-status]');
       try {
         await navigator.clipboard.writeText('staywildgrow');
-        if(status) status.textContent=zh?'已复制 Wild 微信：staywildgrow。请打开微信添加，留言「599资料包」。':'Copied Wild’s WeChat ID: staywildgrow. Open WeChat, add Wild, and mention “599资料包” (RMB 599 resource pack).';
+        if(status) status.textContent=zh?`已复制 Wild 微信：staywildgrow。请打开微信添加，留言「${sourceNote()}」。`:`Copied Wild’s WeChat ID: staywildgrow. Open WeChat, add Wild, and send “${sourceNote()}” (RMB 599 resource pack).`;
       } catch {
         if(status) status.textContent=zh?'请手动复制 Wild 微信：staywildgrow。':'Please manually copy Wild’s WeChat: staywildgrow.';
       }
