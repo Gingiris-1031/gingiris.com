@@ -2,8 +2,8 @@
 locale: en
 slug: customer-interview-template-startups
 category: Customer Research
-title: "Customer Interview Template for Startups: Evidence Card"
-description: "Run a focused 30-minute startup customer interview, capture behavior instead of compliments, and turn five conversations into a testable product decision."
+title: "Customer Interview Template for Startups (Free): Script + Evidence Card"
+description: "A free customer interview template for startups: a 30-minute question script and an evidence card to record behavior, not compliments, and turn five interviews into a product decision."
 publishedAt: 2026-11-10
 updatedAt: 2026-12-06
 directAnswer: "A useful startup customer interview asks about a real recent situation, observes the user's current workflow, tests the product through screen sharing, and records evidence, uncertainty, and the next decision in a consistent evidence card."
