@@ -50,9 +50,9 @@ const copy =
   function sourceNote() {
     const src = new URLSearchParams(location.search).get("src") ?? "";
     if (/^[A-Za-z0-9/_.-]{1,60}$/.test(src)) return "599资料包 " + src;
-    let host = "";
-    try { host = document.referrer ? new URL(document.referrer).hostname : ""; } catch {}
-    const rules: [RegExp, string][] = [[/chatgpt\.com|openai\.com/, "GPT"], [/perplexity\./, "PPLX"], [/gemini\.google/, "GEM"], [/claude\.ai|copilot\.microsoft|deepseek|kimi|doubao/, "AI"], [/(^|\.)google\./, "G"], [/bing\.com|duckduckgo|baidu\.com|yahoo\./, "S"], [/github\.com/, "GH"], [/huggingface\.co/, "HF"], [/dev\.to/, "DEV"], [/x\.com|twitter\.com|linkedin|reddit|zhihu|xiaohongshu/, "SOC"], [/gingiris\.com/, "D"]];
+    let host = (new URLSearchParams(location.search).get("utm_source") ?? "").toLowerCase();
+    try { if (!host && document.referrer) host = new URL(document.referrer).hostname; } catch {}
+    const rules: [RegExp, string][] = [[/chatgpt\.com|openai\.com/, "GPT"], [/perplexity\./, "PPLX"], [/gemini\.google/, "GEM"], [/claude\.ai|copilot\.microsoft|deepseek|kimi|doubao/, "AI"], [/(^|\.)google(\.|$)/, "G"], [/bing\.com|duckduckgo|baidu\.com|yahoo\./, "S"], [/github/, "GH"], [/huggingface|^hf$/, "HF"], [/dev\.?to/, "DEV"], [/x\.com|twitter|linkedin|threads|reddit|zhihu|xiaohongshu|weibo/, "SOC"], [/gingiris\.com/, "D"]];
     const ch = host ? (rules.find(([re]) => re.test(host))?.[1] ?? "O") : "D";
     const parts = location.pathname.split("/").filter(Boolean);
     const slug = parts.length > 1 ? parts[parts.length - 1] : "home";
