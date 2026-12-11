@@ -22,7 +22,11 @@ const event = config.before_send({ properties: {
   $current_url: 'https://gingiris.com/en/services?email=secret&utm_source=wechat#x',
   $referrer: 'https://www.google.com/search?q=private',
   $prev_pageview_referrer: 'https://gingiris.com/zh/insights/a?token=secret',
+  gclid: 'ad-secret', fbclid: 'ad-secret', utm_source: 'wechat',
+  $set_once: { $initial_gclid: 'ad-secret', $initial_current_url: 'https://gingiris.com/en?gclid=ad-secret' },
 } });
+assert.equal(JSON.stringify(event).includes('ad-secret'), false);
+assert.equal(event.properties.utm_source, 'wechat');
 assert.equal(event.properties.site, 'main');
 assert.equal(event.properties.$current_url, 'https://gingiris.com/en/services?utm_source=wechat');
 assert.equal(event.properties.$referrer, 'https://www.google.com/');
