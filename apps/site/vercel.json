@@ -1,5 +1,10 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "proxy": {
+    "entrypoint": "proxy.js",
+    "matcher": "/((?!.*\\.(?:png|jpe?g|gif|svg|webp|avif|ico|css|js|mjs|map|woff2?|ttf|mp4|pdf)$).*)"
+  },
   "redirects": [
     {
       "source": "/",
