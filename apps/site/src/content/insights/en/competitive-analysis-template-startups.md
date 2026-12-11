@@ -161,7 +161,7 @@ Use tools according to the question, not because a dashboard is available.
 - [Product Hunt](https://www.producthunt.com/) for category discovery and launch artifacts.
 - [Show HN](https://news.ycombinator.com/showhn.html) for technical and developer-product launches.
 - [GitHub Trending](https://github.com/trending) for open-source discovery signals.
-- [Analook](https://www.analook.com/) for a consolidated competitor-research starting point.
+- [AnyRival](https://www.anyrival.com/) for a consolidated competitor-research starting point.
 - [Gingiris competitor-research skill](https://tools.gingiris.com/skills/competitor-research/) for an operational research checklist.
 
 Automated collection can accelerate the 0-to-60 work. It cannot decide whether two companies are truly comparable or whether an observed change caused a result.

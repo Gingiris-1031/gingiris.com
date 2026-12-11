@@ -84,4 +84,4 @@ Sometimes the right output is an example inside an existing guide. You do not ne
 
 
 
-Choose one competitor and one task, then complete your first evidence card. For a broader starting point, [explore Analook](https://www.analook.com/); a competitor overview does not replace checking reviews and product facts. For help turning research into a practical team plan, [see Gingiris competitive analysis consulting](/en/services/competitive-analysis-consulting).
+Choose one competitor and one task, then complete your first evidence card. For a broader starting point, [explore AnyRival](https://www.anyrival.com/); a competitor overview does not replace checking reviews and product facts. For help turning research into a practical team plan, [see Gingiris competitive analysis consulting](/en/services/competitive-analysis-consulting).
