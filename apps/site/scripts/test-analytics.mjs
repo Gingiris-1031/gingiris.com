@@ -76,3 +76,9 @@ for (const locale of ['zh','en']) for (const slug of ['open-source-growth-consul
   assert.equal(JSON.stringify(t.events()).includes('secret'),false);
 }
 console.log('PASS batch-two destination routing in both languages');
+t=setup();const tracked=[];t.window.gingirisTrack=(n,p)=>tracked.push([n,p]);
+t.click('https://gingiris.com/en/services?email=secret');
+assert.equal(t.events().length,0);assert.equal(tracked.length,1);assert.equal(tracked[0][0],'seo_cta_click');
+assert.equal(JSON.stringify(tracked).includes('secret'),false);
+t.click('https://gingiris.com/en/services',{},false);assert.equal(tracked.length,1);
+console.log('PASS cookieless CTA tracking without GA consent');

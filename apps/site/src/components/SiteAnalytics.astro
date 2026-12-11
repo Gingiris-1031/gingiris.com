@@ -5,8 +5,8 @@ const zh = locale === "zh";
 ---
 <section id="analytics-consent" hidden aria-label={zh ? "访问统计设置" : "Analytics preferences"}>
   <p>{zh
-    ? "允许使用 Google Analytics Cookie 统计页面访问和服务入口点击吗？仅在你同意后加载，不用于广告个性化，不采集表单内容。Google 会处理设备与访问数据；可随时在页底撤回。"
-    : "Allow Google Analytics cookies to measure page visits and service-link clicks? Analytics loads only with your permission, without ad personalization or form contents. Google processes device and visit data. You can withdraw below at any time."}
+    ? "允许使用 Google Analytics Cookie 统计页面访问和服务入口点击吗？仅在你同意后加载，不用于广告个性化，不采集表单内容。Google 会处理设备与访问数据；可随时在页底撤回。另有不使用 Cookie、不识别个人的匿名访问计数。"
+    : "Allow Google Analytics cookies to measure page visits and service-link clicks? Analytics loads only with your permission, without ad personalization or form contents. Google processes device and visit data. You can withdraw below at any time. Separately, we keep a cookieless, anonymous visit count that does not identify you."}
     <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">{zh ? "Google 隐私政策" : "Google privacy policy"}</a>
   </p>
   <button type="button" data-analytics-choice="granted">{zh ? "允许统计" : "Allow analytics"}</button>
@@ -16,6 +16,7 @@ const zh = locale === "zh";
   <button type="button" id="analytics-settings">{zh ? "访问统计设置" : "Analytics preferences"}</button>
   <button type="button" id="analytics-withdraw" hidden>{zh ? "撤回统计同意" : "Withdraw analytics consent"}</button>
 </div>
+<script is:inline type="module" src="/scripts/site-posthog.js"></script>
 <script is:inline type="module" src="/scripts/site-analytics.js"></script>
 <style>
   #analytics-consent { position: fixed; bottom: 1rem; left: 1rem; right: 1rem; max-width: 44rem; margin: auto; padding: 1rem; border: 1px solid rgba(0,0,0,.2); border-radius: 12px; background: #fff; color: #000; z-index: 100; }

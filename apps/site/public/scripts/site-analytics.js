@@ -69,7 +69,7 @@
     if (event.key === key && started) location.reload();
   });
   document.addEventListener('click', (event) => {
-    if (!started || choice !== 'granted' || !event.isTrusted) return;
+    if (!event.isTrusted) return;
     const target = event.target instanceof Element ? event.target.closest('a,button') : null;
     if (!target) return;
     const locale = location.pathname.split('/')[1];
@@ -91,7 +91,9 @@
     }
     if (!eventName) return;
     // No text, user input, query strings, identifiers, or full referrer URLs.
-    command('event', eventName, { ...pageFields(), send_to: id, surface, placement, locale, method, ...(destinationPath ? { destination_path: destinationPath } : {}), transport_type: 'beacon' });
+    const fields = { surface, placement, locale, method, ...(destinationPath ? { destination_path: destinationPath } : {}) };
+    if (typeof window.gingirisTrack === 'function') window.gingirisTrack(eventName, fields);
+    if (started && choice === 'granted') command('event', eventName, { ...pageFields(), send_to: id, ...fields, transport_type: 'beacon' });
   });
   render(); start();
 })();
