@@ -36,6 +36,22 @@ source page. Real inquiries must be reconciled separately with business evidence
 no synthetic verified_inquiry or generate_lead event is emitted. Do not mark these
 micro-actions as completed sales. Consent/blocked visitors are outside coverage.
 
+## Cookieless PostHog counting (added 2026-12-12)
+
+GA4 above only sees visitors who opt in. To measure every production visitor,
+`apps/site/public/scripts/site-posthog.js` sends cookieless PostHog events to the
+shared Gingiris project (same project as Analook and tools, `site=main`).
+
+- `cookieless_mode: 'always'`: no cookies or localStorage; PostHog derives a
+  daily-rotating visitor hash server-side (project setting
+  `cookieless_server_hash_mode` must be enabled). No person profiles.
+- Events: `$pageview`, `$pageleave`, and the same `seo_cta_click` /
+  `contact_intent` events as GA4 with the same fields. No autocapture or replay.
+- URLs keep path and `utm_*` only; external referrers are reduced to origin.
+- Production /en and /zh only; DNT/GPC disable it. The consent notice mentions it.
+- Test: `node apps/site/scripts/test-posthog.mjs`. Rollback: remove the
+  `site-posthog.js` script tag from SiteAnalytics.astro.
+
 ## Validation and rollback
 
 `node apps/site/scripts/test-analytics.mjs` runs offline with stubs and sends no
