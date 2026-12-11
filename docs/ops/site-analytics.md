@@ -1,6 +1,6 @@
 # Gingiris main-site analytics
 
-Authorized and created on 2026-12-06. Separate from Analook and Growth Tools.
+Authorized and created on 2026-12-06. Separate from AnyRival and Growth Tools.
 
 - Account: 238088381 (existing Yipei Wei account)
 - Property: 567526180, Gingiris Main Site (gingiris.com)
@@ -40,7 +40,7 @@ micro-actions as completed sales. Consent/blocked visitors are outside coverage.
 
 GA4 above only sees visitors who opt in. To measure every production visitor,
 `apps/site/public/scripts/site-posthog.js` sends cookieless PostHog events to the
-shared Gingiris project (same project as Analook and tools, `site=main`).
+shared Gingiris project (same project as AnyRival and tools, `site=main`).
 
 - `cookieless_mode: 'always'`: no cookies or localStorage; PostHog derives a
   daily-rotating visitor hash server-side (project setting

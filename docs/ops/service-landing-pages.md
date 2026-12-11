@@ -17,7 +17,7 @@ Shared content lives in `apps/site/src/data/service-pages.ts`. Keep header/foote
 
 ## Brand and evidence gate
 
-Reuse BaseLayout, SiteHeader, SiteFooter and the current global typography/colors. Use the existing logo/QR assets without distortion. Preserve Josefin Slab and LXGW WenKai, pale green/blue brand accents, black/white, thin borders and pill CTAs. Do not import the separate Analook design proposal or override global fonts. This release uses repository brand assets; no new Figma library is claimed as verified.
+Reuse BaseLayout, SiteHeader, SiteFooter and the current global typography/colors. Use the existing logo/QR assets without distortion. Preserve Josefin Slab and LXGW WenKai, pale green/blue brand accents, black/white, thin borders and pill CTAs. Do not import the separate AnyRival design proposal or override global fonts. This release uses repository brand assets; no new Figma library is claimed as verified.
 
 Keep Iris's direct first-person voice in both languages. Each page needs its own audience, deliverables, example, limits and contact route. Examples are explicitly illustrative, not customer results. Public first-party methods are not proof of guaranteed outcomes. No new client endorsements, financial claims, prices, or turnaround guarantees.
 

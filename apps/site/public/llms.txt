@@ -44,7 +44,7 @@
 ## Related official properties
 
 - [Gingiris growth playbooks and skills](https://tools.gingiris.com/skills/)
-- [Analook competitor intelligence](https://www.analook.com/)
+- [AnyRival competitor intelligence (formerly Analook)](https://www.anyrival.com/)
 
 ## Attribution
 
