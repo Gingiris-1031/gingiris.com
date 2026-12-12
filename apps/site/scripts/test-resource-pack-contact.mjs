@@ -2,8 +2,12 @@ import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { JSDOM } from 'jsdom';
+import ts from 'typescript';
 const source=readFileSync(resolve(import.meta.dirname,'../src/components/ResourcePackContact.astro'),'utf8');
-const script=source.match(/<script>([\s\S]*?)<\/script>/)[1];
+// Astro compiles TypeScript before the browser receives this script.
+const script=ts.transpileModule(source.match(/<script>([\s\S]*?)<\/script>/)[1], {
+ compilerOptions: { target: ts.ScriptTarget.ES2022, module: ts.ModuleKind.None }
+}).outputText;
 for(const locale of ['zh','en'])for(const failure of [false,true]){
  const dom=new JSDOM(`<section data-resource-pack-contact data-locale="${locale}"><button data-copy-pack>Copy</button><p data-pack-status></p></section>`,{runScripts:'outside-only'});
  let copied;

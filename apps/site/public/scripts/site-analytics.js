@@ -86,6 +86,11 @@
       if (url.origin !== location.origin) return;
       if (isServicePath(url.pathname) && url.pathname !== location.pathname) { eventName = 'seo_cta_click'; method = 'services_link'; }
       else if (url.pathname === location.pathname && url.hash === '#contact') { eventName = 'contact_intent'; method = 'contact_anchor'; }
+      else if (url.pathname === '/' + locale + '/learning' && ['', '#bundle', '#packs'].includes(url.hash)) {
+        eventName = 'seo_cta_click';
+        method = url.hash === '#bundle' ? 'bundle_link' : 'learning_link';
+        destinationPath = url.pathname;
+      }
       // Only public, known service routes; never arbitrary paths or query strings.
       if ([serviceRoot, serviceRoot + '/competitive-analysis-consulting', serviceRoot + '/ai-saas-go-to-market-consulting', serviceRoot + '/open-source-growth-consulting', serviceRoot + '/ai-brand-voice-system'].includes(url.pathname)) destinationPath = url.pathname;
     }

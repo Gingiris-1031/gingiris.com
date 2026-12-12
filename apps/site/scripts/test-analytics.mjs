@@ -82,3 +82,21 @@ assert.equal(t.events().length,0);assert.equal(tracked.length,1);assert.equal(tr
 assert.equal(JSON.stringify(tracked).includes('secret'),false);
 t.click('https://gingiris.com/en/services',{},false);assert.equal(tracked.length,1);
 console.log('PASS cookieless CTA tracking without GA consent');
+for (const locale of ['zh', 'en']) {
+  t=setup({saved:'granted'});t.location.pathname=`/${locale}/insights/test`;
+  for (const hash of ['', '#bundle', '#packs']) {
+    t.click(`https://gingiris.com/${locale}/learning?email=secret${hash}`);
+    const e=t.events().filter(e=>e[1]==='seo_cta_click').at(-1);
+    assert.equal(e[2].destination_path,`/${locale}/learning`);
+    assert.equal(e[2].method,hash==='#bundle'?'bundle_link':'learning_link');
+  }
+  assert.equal(t.events().filter(e=>e[1]==='seo_cta_click').length,3);
+  for (const href of [`https://other.com/${locale}/learning#bundle`, `https://gingiris.com/${locale}/learning-other`, `https://gingiris.com/${locale}/learning#unknown`]) t.click(href);
+  t.click(`https://gingiris.com/${locale}/learning#bundle`,{},false);
+  assert.equal(t.events().filter(e=>e[1]==='seo_cta_click').length,3);
+  assert.equal(JSON.stringify(t.events()).includes('secret'),false);
+  t.deny.click();const before=t.events().length;
+  t.click(`https://gingiris.com/${locale}/learning#bundle`);
+  assert.equal(t.events().length,before);
+}
+console.log('PASS bilingual learning/bundle routing, external/hash exclusions, query redaction, trusted clicks and GA withdrawal');
