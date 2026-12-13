@@ -22,8 +22,6 @@ faq:
     answer: "Track search discovery, engagement, CTA actions, qualified conversations, and reuse separately. Do not infer customers or revenue from impressions."
 ---
 
-# Solo Founder AI Content System: My Repeatable Workflow
-
 A few days ago, I filmed a short unboxing video, edited it through Codex and ChatCut, and distributed it across several Chinese platforms. The whole process took less than an hour.
 
 The video-channel cover failed to load. I published anyway, and the platform selected a screenshot that was far more casual than I intended.

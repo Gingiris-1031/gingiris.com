@@ -7,6 +7,11 @@
       "permanent": true
     },
     {
+      "source": "/:section(services|insights|learning)/:path*",
+      "destination": "/zh/:section/:path*",
+      "permanent": true
+    },
+    {
       "source": "/r/onboarding-li",
       "destination": "/en/insights/customer-onboarding-best-practices?utm_source=linkedin&utm_medium=organic_social&utm_campaign=gingiris_en_2026w48&utm_content=en10-d04",
       "permanent": false

@@ -40,6 +40,7 @@
 - [Referral fee agreement](https://gingiris.com/en/insights/referral-fee-agreement) — define qualified referrals, attribution, payment, adjustments, disclosure, data handling, and termination.
 - [Customer onboarding best practices](https://gingiris.com/en/insights/customer-onboarding-best-practices) — define activation, reduce uncertainty, design recovery, and measure time to first value.
 - [Paid acquisition strategy](https://gingiris.com/en/insights/paid-acquisition-strategy) — verify audience, offer, conversion, landing-page intent, economics, and stop rules before increasing budget.
+- [Fractional CMO: cost, role, and when startups need one](https://gingiris.com/en/insights/fractional-cmo) — seller-published monthly rates, fractional CMO vs advisor vs agency, and a three-question hiring test. Chinese version: https://gingiris.com/zh/insights/fractional-cmo
 
 ## Related official properties
 

@@ -2,10 +2,10 @@
 locale: en
 slug: customer-interview-template-startups
 category: Customer Research
-title: "Customer Interview Template for Startups (Free): Script + Evidence Card"
-description: "A free customer interview template for startups: a 30-minute question script and an evidence card to record behavior, not compliments, and turn five interviews into a product decision."
+title: "Free Customer Interview Template: Script + Evidence Card"
+description: "Free customer interview template for startups: a 30-minute question script and an evidence card that records behavior, not compliments, across five interviews."
 publishedAt: 2026-11-10
-updatedAt: 2026-12-06
+updatedAt: 2026-12-12
 directAnswer: "A useful startup customer interview asks about a real recent situation, observes the user's current workflow, tests the product through screen sharing, and records evidence, uncertainty, and the next decision in a consistent evidence card."
 author: Iris Wei
 evidenceNote: "Evidence note: this article draws on Iris Wei's first-party summary after more than 200 customer interviews and workshops on 2026-11-07 and 2026-11-08. Workshop examples and numbers are teaching samples or self-reported observations, not audited benchmarks. Teams should verify decisions with their own users and product data."
@@ -39,7 +39,7 @@ The users were not deliberately lying. The team had asked about future intention
 
 ## Copy the customer interview evidence card
 
-Prefer a spreadsheet? [Download the free customer interview evidence card (CSV)](/downloads/customer-interview-evidence-card-en.csv). No registration is required. Use one copy per interview, keep personal details out, and only link recordings or quotes with permission.
+Prefer a file? Download the [full customer interview template with the script and evidence card (Markdown)](/downloads/customer-interview-template-en.md) or the [evidence card for spreadsheets (CSV)](/downloads/customer-interview-evidence-card-en.csv). No registration is required. Use one copy per interview, keep personal details out, and only link recordings or quotes with permission.
 
 Copy this block into your notes before the call. Fill in observations during the interview and record your interpretation separately afterward.
 

@@ -3,7 +3,7 @@ locale: en
 slug: customer-onboarding-best-practices
 category: Product Growth
 title: "Customer Onboarding Best Practices: Design for First Value"
-description: "Customer onboarding best practices for reducing uncertainty, defining activation, shortening time to first value, recovering from errors, and learning from real behavior."
+description: "Customer onboarding best practices: define activation, shorten time to first value, recover from errors, and learn from real user behavior."
 publishedAt: 2026-11-21
 updatedAt: 2026-11-21
 directAnswer: "Effective customer onboarding helps a defined user reach a meaningful first outcome with minimal uncertainty. Define activation as observable value, remove unnecessary setup, show progress, provide safe examples and recovery, measure each step, and use interviews plus behavior data to improve the path."

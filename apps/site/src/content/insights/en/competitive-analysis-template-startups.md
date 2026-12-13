@@ -2,7 +2,7 @@
 locale: en
 slug: competitive-analysis-template-startups
 category: Competitive Research
-title: "Competitive Analysis Template for Startups: From Data to Decisions"
+title: "Competitive Analysis Template for Startups: Data to Decisions"
 description: "Use this startup competitive analysis template to choose relevant competitors, reconstruct their early decisions, and turn research into a 14-day action plan."
 publishedAt: 2026-11-10
 updatedAt: 2026-12-06
