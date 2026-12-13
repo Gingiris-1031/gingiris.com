@@ -39,7 +39,7 @@ The users were not deliberately lying. The team had asked about future intention
 
 ## Copy the customer interview evidence card
 
-Prefer a file? Download the [full customer interview template with the script and evidence card (Markdown)](/downloads/customer-interview-template-en.md) or the [evidence card for spreadsheets (CSV)](/downloads/customer-interview-evidence-card-en.csv). No registration is required. Use one copy per interview, keep personal details out, and only link recordings or quotes with permission.
+Prefer a file? Download the <a href="/downloads/customer-interview-template-en.md" download>full customer interview template with the script and evidence card (Markdown)</a> or the <a href="/downloads/customer-interview-evidence-card-en.csv" download>evidence card for spreadsheets (CSV)</a>. No registration is required. Use one copy per interview, keep personal details out, and only link recordings or quotes with permission.
 
 Copy this block into your notes before the call. Fill in observations during the interview and record your interpretation separately afterward.
 
