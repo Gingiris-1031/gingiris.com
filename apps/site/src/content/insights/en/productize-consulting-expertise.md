@@ -22,8 +22,6 @@ faq:
     answer: "Not necessarily. It can remove repetitive explanation and create shared language, while complex situations still require judgment. Verify the effect with actual source and conversion data."
 ---
 
-# Productize Consulting Expertise: From 80 Clients to 22 Playbooks
-
 A woman I had added on WeChat six or seven years earlier suddenly contacted me. She studies astrophysics and was trying to turn that expertise into an industry product. After reading my posts for a long time, she wanted a paid consultation.
 
 The message made me pause. We had barely spoken when we first connected. A dormant relationship had become relevant years later because the work I published made it clear what I could now help with.

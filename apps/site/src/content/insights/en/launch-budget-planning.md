@@ -22,8 +22,6 @@ faq:
     answer: "Usually not. Team members, partners, prior relationships, and genuine users can all contribute. Paid creators are one layer of a broader launch system."
 ---
 
-# Launch Budget Planning: How to Estimate KOL Costs
-
 After four years of global launch work, one of the questions I hear most often is: **How much did that launch cost?**
 
 You can often estimate the paid portion from the outside, but only if you stop counting mentions as if they were identical. A long thread, a standalone post, a quote post, and a simple repost are four different deliverables. YouTube, Instagram, and TikTok use different pricing logic again.

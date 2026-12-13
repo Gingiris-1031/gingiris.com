@@ -2,7 +2,7 @@
 locale: en
 slug: customer-support-knowledge-base
 category: Product Operations
-title: "Customer Support Knowledge Base: Turn Questions into Product Signals"
+title: "Customer Support Knowledge Base: Questions into Product Signals"
 description: "Build a customer support knowledge base from repeated questions, preserve context in AI-to-human handoffs, and turn support conversations into product signals."
 publishedAt: 2026-11-22
 updatedAt: 2026-11-22
@@ -21,8 +21,6 @@ faq:
   - question: "How do support conversations become product feedback?"
     answer: "Cluster different descriptions of the same problem, record frequency, user type, impact, and workaround, then let a product owner evaluate priority."
 ---
-
-# Customer Support Knowledge Base: Turn Questions into Product Signals
 
 The most expensive operating cost I see in early SaaS companies often never appears in the financial statements.
 

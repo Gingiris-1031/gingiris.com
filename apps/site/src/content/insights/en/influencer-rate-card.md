@@ -3,7 +3,7 @@ locale: en
 slug: influencer-rate-card
 category: Influencer Marketing
 title: "Influencer Rate Card: Evaluate and Negotiate Creator Pricing"
-description: "Use an influencer rate card framework to compare expected reach, audience fit, content rights, exclusivity, production, disclosure, and attribution before negotiating."
+description: "An influencer rate card framework to compare reach, audience fit, content rights, exclusivity, disclosure and attribution before you negotiate."
 publishedAt: 2026-11-21
 updatedAt: 2026-11-21
 directAnswer: "An influencer rate card is an opening proposal, not a universal market price. Compare audience fit, recent typical views, content format, production effort, usage rights, exclusivity, timing, disclosure, and attribution before negotiating. Change scope or bundle deliverables instead of applying an arbitrary discount to every creator."

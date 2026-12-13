@@ -22,8 +22,6 @@ faq:
     answer: "Track traffic sources, repository attention, installs or sign-ups, issues, useful feedback, contributors, community response, and qualified commercial conversations separately."
 ---
 
-# Open-Source Launch Week: From Zero to 6,000 Stars
-
 At 1:47 a.m. on August 3, 2022, I was sitting beside an engineer and asking him to change the font size on a website we had assembled the day before.
 
 We had decided to open-source AFFiNE on July 24. That gave us one week to prepare everything. When we finally clicked **Public**, none of us knew whether anyone would care.

@@ -3,7 +3,7 @@ locale: en
 slug: referral-fee-agreement
 category: Solo Business
 title: "Referral Fee Agreement: Terms to Define Before an Introduction"
-description: "A practical referral fee agreement checklist covering qualified referrals, attribution, fee basis, payment timing, refunds, disclosure, confidentiality, and conflicts."
+description: "A referral fee agreement checklist: qualified referrals, attribution, fee basis, payment timing, refunds, disclosure, confidentiality and conflicts."
 publishedAt: 2026-11-21
 updatedAt: 2026-11-21
 directAnswer: "A referral fee agreement should define the parties, qualified referral, excluded accounts, attribution window, fee basis, payment event, refund or clawback treatment, taxes, disclosure duties, confidentiality, conflicts, non-circumvention boundaries, term, termination, and recordkeeping. There is no universal referral percentage; the structure must match the work, risk, jurisdiction, and customer relationship."
