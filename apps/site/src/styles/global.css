@@ -4444,6 +4444,10 @@ h3 {
   line-height: 1.45;
 }
 
+.footer-qr-card .footer-qr-caption {
+  font-size: 14px;
+}
+
 .site-footer-column a {
   border-bottom: 1px solid rgba(255, 255, 255, 0.18);
   padding: 7px 0;

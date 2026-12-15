@@ -14,7 +14,11 @@ interface Props {
 
 const { locale, frame } = Astro.props;
 const socialQrCodes = [
-  { src: wechatOfficialQr.src, label: locale === "zh" ? "微信公众号" : "WeChat Official Account" },
+  {
+    src: wechatOfficialQr.src,
+    label: locale === "zh" ? "微信公众号" : "WeChat Official Account",
+    caption: locale === "zh" ? "扫码关注公众号" : "WeChat Official Account",
+  },
   { src: jikeQr.src, label: locale === "zh" ? "即刻" : "Jike" },
   { src: xiaohongshuQr.src, label: locale === "zh" ? "小红书" : "Xiaohongshu" },
 ];
@@ -153,6 +157,7 @@ const directoryGroups = locale === "zh"
               loading="lazy"
               decoding="async"
             />
+            {item.caption && <figcaption class="footer-qr-caption">{item.caption}</figcaption>}
           </figure>
         ))}
       </div>
