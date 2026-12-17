@@ -5,7 +5,7 @@ category: Early-Stage Growth
 title: "How to Get Your First 100 Users Without Paid Ads: A 14-Day Plan"
 description: "A practical 14-day plan for finding your first 100 users without paid ads: define activation, build a qualified list, run manual outreach, and learn from real usage."
 publishedAt: 2026-11-10
-updatedAt: 2026-12-06
+updatedAt: 2026-12-17
 directAnswer: "To get your first 100 users without paid ads, choose one narrow customer and one urgent job, recruit manually from places where those people already gather, measure activation rather than signups, and use each conversation to improve the offer and product."
 author: Iris Wei
 evidenceNote: "Evidence note: this plan adapts a 2026-11-08 workshop exercise that asked teams to design a path toward 100 early users and 10 paid conversions. Those numbers are an exercise target, not an industry benchmark or promised result. The 1-3-7-14 follow-up cadence is Iris Wei's operating heuristic, not a platform rule."
@@ -39,6 +39,12 @@ After several years of growth work and conversations with more than 150 AI start
 | Retention | Account count | Repeated use | Does the value persist? |
 
 This is a 14-day validation plan, not a promise that every startup will reach 100 users in two weeks.
+
+## How many visitors would 100 activated users take?
+
+For a developer tool, count a person once when they export their first usable file. In a hypothetical pilot, 50 qualified visitors produce 20 signups and 5 exports. That gives 40% signup and 25% activation among signups. At those rates you need 1,000 qualified visitors for 100 activations. A second week with 50 visitors can test an improvement, even if it cannot establish a stable conversion rate.
+
+For a $1,000 ceiling, hold $800 in reserve and cap five optional usability interviews at $40 each. If signups stall, change the promise on the page. If people sign up but never export, give them a working example before recruiting more. In the [README generator](https://tools.gingiris.com/tools/github-readme-generator/), try adapting the example to one repository and recording the first usable output.
 
 ## What counts as one of your first 100 users?
 
