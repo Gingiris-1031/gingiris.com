@@ -5,7 +5,7 @@ category: Consulting
 title: "Consulting Pricing Strategy: Price the Decision"
 description: "A consulting pricing strategy for solo advisors: define the decision, scope the artifact, choose hourly or monthly pricing, and protect delivery quality."
 publishedAt: 2026-11-05
-updatedAt: 2026-11-22
+updatedAt: 2026-12-17
 directAnswer: "A useful consulting pricing strategy starts by defining the decision the client needs, the artifact they receive, and the access required. Use a paid diagnostic for bounded questions and a retainer for recurring decisions; never let the billing unit become the offer."
 author: Iris Wei
 evidenceNote: "Evidence note: the prices and revenue mix below are historical, self-reported examples from Iris Wei's practice. They are not market benchmarks or guaranteed outcomes."
@@ -37,6 +37,12 @@ The answer did not begin with an hourly rate. It began with a complete loop: fin
 | Fixed implementation | Project fee | Deliverables and acceptance | Hidden dependencies |
 | Team alignment | Workshop package | Participants and outputs | Training without a decision |
 | Unclear problem | Discovery first | Evidence needed | Quoting before diagnosis |
+
+## Can a $600 diagnostic cover the work?
+
+Suppose a client asks which acquisition channel to test next. Budget 45 minutes to review their numbers, 60 minutes for the call, 45 minutes for a one-page decision memo and 30 minutes for one revision. A $600 fixed fee pays $200 per working hour before overhead. Two extra hours of implementation would cut that to $120.
+
+Write the boundary into the quote. “You receive a ranked shortlist of three channels, the calculation behind the first choice and a seven-day test brief. One revision is included. Campaign setup requires a separate estimate.” If the client needs weekly budget decisions after the test, quote that recurring work once you know the review cadence.
 
 ## Why does hourly pricing feel difficult at the beginning?
 

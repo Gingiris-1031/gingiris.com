@@ -5,7 +5,7 @@ category: Consulting
 title: "Fractional CMO: Cost, Role, and When Startups Need One"
 description: "What a fractional CMO does, what US firms publish as monthly rates, how it differs from an advisor or agency, and when an early-stage startup should hire one."
 publishedAt: 2026-12-12
-updatedAt: 2026-12-12
+updatedAt: 2026-12-17
 directAnswer: "A fractional CMO is a senior marketing leader who works part-time, usually 10 to 20 hours a week, and owns marketing strategy, the team and the results without a full-time hire. Rates published by US firms mostly fall between $5,000 and $20,000 a month. Hire one when you have early demand and people to execute; if you only need better decisions, a monthly advisor costs less."
 author: Iris Wei
 evidenceNote: "Evidence note: market rates are quoted from the named providers' own pages as read on 2026-12-12; they are what sellers publish, not survey data. Observations about startups come from Iris Wei's work with 150+ AI startup teams. The RMB 7,000/month advisory price is Iris's current public price, not a benchmark."
@@ -27,6 +27,12 @@ faq:
 Should an early-stage startup hire a fractional CMO? It depends less on the CMO than on whether there is anything to lead: a market signal, a budget and people who execute. Without those three, even a very good fractional CMO ends up as an expensive advisor.
 
 This page explains what a fractional CMO is, what providers charge, how the role differs from an advisor or an agency, and the test I use with founders to decide which one they need.
+
+## Who will run the first four experiments?
+
+A founder comparing two hypothetical 90-day proposals gets a $5,000 monthly leadership quote and a $7,500 one-time strategy quote. The first costs $15,000 over three months. The second leaves $7,500 for execution at the same budget, or $1,875 each for four experiments.
+
+Ask both candidates to name the person who will publish the landing page, instrument signups and review paid conversions on Friday. If an in-house marketer can do all three and needs weekly decisions, the leadership proposal fits. If the founder has a single channel decision and a team ready to execute, price the one-time brief first. If nobody can ship the work, request a separate delivery quote before signing either offer.
 
 ## What does a fractional CMO actually do?
 
