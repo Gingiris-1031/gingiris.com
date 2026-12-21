@@ -24,6 +24,8 @@ faq:
     answer: "It is a compact record of the user context, trigger, current workflow, observed friction, existing workaround, commitment signal, contradictory evidence, source link, confidence, and the product decision affected."
 ---
 
+<a href="/downloads/customer-interview-template-en.md" download>Download the free customer interview template</a> and make a copy for each conversation. If you only have time for one question, ask “Can you show me how you handled this last time?” Record the workaround before you show your product.
+
 A startup team once sent me three months of customer-interview notes—more than a dozen dense transcripts. I read them and asked one question: “Did any user tell you how they solved this problem the last time it happened?”
 
 There was a five-second silence. The answer was no. Every interview asked some version of “Do you like this feature?”, “Would you pay for it?”, or “Would you use the product more often if we added X?” Two months later, nobody bought the paid feature they built from those answers.
