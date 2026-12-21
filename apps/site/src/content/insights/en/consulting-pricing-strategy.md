@@ -2,11 +2,11 @@
 locale: en
 slug: consulting-pricing-strategy
 category: Consulting
-title: "Consulting Pricing Strategy: Price the Decision"
-description: "A consulting pricing strategy for solo advisors: define the decision, scope the artifact, choose hourly or monthly pricing, and protect delivery quality."
+title: "Consulting Pricing: Hourly Rates, Project Fees or Retainers?"
+description: "Compare hourly rates, fixed project fees and retainers. See how two extra hours cut the effective hourly rate on a $600 diagnostic from $200 to $120."
 publishedAt: 2026-11-05
-updatedAt: 2026-12-17
-directAnswer: "A useful consulting pricing strategy starts by defining the decision the client needs, the artifact they receive, and the access required. Use a paid diagnostic for bounded questions and a retainer for recurring decisions; never let the billing unit become the offer."
+updatedAt: 2026-12-21
+directAnswer: "Bill hourly for a bounded call, quote a project fee for a defined deliverable, and use a retainer for recurring decisions. In the example below, a $600 diagnostic pays $200 per hour for three hours of work. Two extra hours cut that to $120."
 author: Iris Wei
 evidenceNote: "Evidence note: the prices and revenue mix below are historical, self-reported examples from Iris Wei's practice. They are not market benchmarks or guaranteed outcomes."
 ctaLabel: "Explore engagement options"
@@ -24,19 +24,17 @@ faq:
     answer: "No. RMB 800/hour, RMB 1,500/hour, and RMB 7,000/month are historical, self-reported examples from Iris Wei's practice."
 ---
 
+| Client request | Pricing model | Include in the quote | Quote separately |
+|---|---|---|---|
+| Review a campaign together | Hourly rate | Call length and billable preparation | A written audit |
+| Pick the next acquisition channel | Fixed project fee | Channel shortlist, test brief and one revision | Campaign setup |
+| Review channel budgets every week | Monthly retainer | Review cadence, response time and decision notes | Day-to-day campaign management |
+
 Meiji once asked me, “After you left the platform, how did you decide what you were worth?” I paused.
 
 At AFFiNE, the CEO priced my work. At ByteDance, the leveling system did. I had learned how to price other people, but never how to put a price on myself. Becoming an independent consultant—an OPC, or one-person company—forced me to answer the question for the first time in seven years.
 
 The answer did not begin with an hourly rate. It began with a complete loop: find someone with a specific problem, offer something I could actually deliver, get paid, deliver it, agree that it was complete, and collect the money. My historical pricing later moved from roughly RMB 800 per hour to RMB 1,500, with a monthly advisory option around RMB 7,000. Those are self-reported steps in one practice, not instructions for what another consultant should charge.
-
-| Situation | Better starting model | Define before quoting | Main risk |
-|---|---|---|---|
-| One bounded question | Paid diagnostic | Preparation, call, memo | Scope expands after the call |
-| Repeated founder decisions | Monthly advisory | Cadence, response time, topics | Unlimited access expectation |
-| Fixed implementation | Project fee | Deliverables and acceptance | Hidden dependencies |
-| Team alignment | Workshop package | Participants and outputs | Training without a decision |
-| Unclear problem | Discovery first | Evidence needed | Quoting before diagnosis |
 
 ## Can a $600 diagnostic cover the work?
 
