@@ -32,6 +32,17 @@ function setup({ saved, host = 'gingiris.com', privacy = false, storageFails = f
   };
   return {elements,allow,deny,scripts,window,location,events,click,cookies,context};
 }
+{
+  const page = setup({saved: 'granted'});
+  page.click('/downloads/customer-interview-template-en.md?private=redacted');
+  page.click('/downloads/customer-interview-evidence-card-zh.csv');
+  page.click('/downloads/customer-interview-evidence-card-en.csv');
+  page.click('/downloads/unknown.csv');
+  page.click('https://example.org/downloads/customer-interview-template-en.md');
+  const clicks = page.events().filter(event => event[1] === 'interview_download_click');
+  assert.deepEqual(Array.from(clicks, event => event[2].method), ['interview_script', 'evidence_card', 'evidence_card']);
+  assert.equal(clicks[0][2].destination_path, '/downloads/customer-interview-template-en.md');
+}
 let t = setup();
 assert.equal(t.scripts.length,0); assert.equal(t.elements['analytics-consent'].hidden,false);
 t.click('https://gingiris.com/en/services'); assert.equal(t.events().length,0);
@@ -100,3 +111,12 @@ for (const locale of ['zh', 'en']) {
   assert.equal(t.events().length,before);
 }
 console.log('PASS bilingual learning/bundle routing, external/hash exclusions, query redaction, trusted clicks and GA withdrawal');
+
+for (const locale of ['en', 'zh']) {
+  const page = setup({ saved: 'granted' });
+  page.location.pathname = '/' + locale + '/learning';
+  page.click('', { '.launch-outline:not([open]) > summary': true });
+  page.click('', { '[data-open="bundle"]': true });
+  const events = page.events().filter(event => event[1] === 'learning_outline_click');
+  assert.deepEqual(Array.from(events, event => event[2].method), ['launch_guide', 'full_catalog']);
+}
