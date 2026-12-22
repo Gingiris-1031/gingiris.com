@@ -70,7 +70,7 @@
   });
   document.addEventListener('click', (event) => {
     if (!event.isTrusted) return;
-    const target = event.target instanceof Element ? event.target.closest('a,button') : null;
+    const target = event.target instanceof Element ? event.target.closest('a,button,.launch-outline > summary') : null;
     if (!target) return;
     const locale = location.pathname.split('/')[1];
     const serviceRoot = '/' + locale + '/services';
@@ -80,11 +80,24 @@
     let eventName, method, destinationPath;
     if (target.matches('[data-copy-wechat]')) { eventName = 'contact_intent'; method = 'copy_request'; }
     else if (target.matches('[data-open="contact"]')) { eventName = 'contact_intent'; method = 'open_contact'; }
+    else if (target.matches('.launch-outline:not([open]) > summary')) {
+      eventName = 'learning_outline_click';
+      method = 'launch_guide';
+    }
+    else if (target.matches('[data-open="bundle"]')) {
+      eventName = 'learning_outline_click';
+      method = 'full_catalog';
+    }
     else if (target.tagName === 'A') {
       let url;
       try { url = new URL(target.href, location.origin); } catch { return; }
       if (url.origin !== location.origin) return;
-      if (isServicePath(url.pathname) && url.pathname !== location.pathname) { eventName = 'seo_cta_click'; method = 'services_link'; }
+      if (['/downloads/customer-interview-template-en.md', '/downloads/customer-interview-evidence-card-en.csv', '/downloads/customer-interview-evidence-card-zh.csv'].includes(url.pathname)) {
+        eventName = 'interview_download_click';
+        method = url.pathname.endsWith('.csv') ? 'evidence_card' : 'interview_script';
+        destinationPath = url.pathname;
+      }
+      else if (isServicePath(url.pathname) && url.pathname !== location.pathname) { eventName = 'seo_cta_click'; method = 'services_link'; }
       else if (url.pathname === location.pathname && url.hash === '#contact') { eventName = 'contact_intent'; method = 'contact_anchor'; }
       else if (url.pathname === '/' + locale + '/learning' && ['', '#bundle', '#packs'].includes(url.hash)) {
         eventName = 'seo_cta_click';

@@ -27,6 +27,7 @@ const packCards = pageContent.packs.cards.map((card, index) => {
     open: `pack-${index}`,
   };
 });
+const launchGuide = catalog.docs[0];
 const opcPack = catalog.taskPacks[3];
 const learningSchema = {
   "@context": "https://schema.org",
@@ -62,6 +63,15 @@ const learningSchema = {
           <p class="eyebrow">{pageContent.hero.eyebrow}</p>
           <h1>{pageContent.hero.title[0]}<br />{pageContent.hero.title[1]}</h1>
           <p>{pageContent.hero.intro}</p>
+          <details class="launch-outline">
+            <summary>{locale === "zh" ? "预览目录" : "Preview the outline"} · {launchGuide.title}</summary>
+            <ul>
+              {launchGuide.lines.slice(3, 7).map((line) => <li>{line.text}</li>)}
+            </ul>
+            <p>{locale === "zh"
+              ? "以上为发布前四周的目录节选。全套可预览 22 份目录，正文需购买。"
+              : "These four sections cover the month before launch. You can preview 22 outlines. Full texts require purchase."}</p>
+          </details>
           <div class="learning-hero-actions">
             <a class="primary-button" href="#bundle">{pageContent.hero.actionLabel}</a>
           </div>
@@ -386,3 +396,18 @@ const learningSchema = {
     });
   </script>
 </BaseLayout>
+
+<style>
+  .launch-outline {
+    margin: 1rem 0;
+    line-height: 1.6;
+  }
+  .launch-outline summary {
+    cursor: pointer;
+    font-weight: 600;
+  }
+  .launch-outline ul {
+    margin: 0.75rem 0;
+    padding-left: 1.25rem;
+  }
+</style>

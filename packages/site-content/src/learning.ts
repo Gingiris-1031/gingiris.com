@@ -214,12 +214,12 @@ export type LearningPageContent = {
 export const learningPageContentByLocale: Record<SiteLocale, LearningPageContent> = {
   zh: {
     title: "出海实战指南｜Gingiris 学习资源",
-    description: "出海增长知识库与系统课程，提供产品发布、渠道获客、企业成交等一线增长方法、模板与案例。",
+    description: "生姜与 Iris 的《出海实战指南 · 全套知识库》售价 ¥599，含 24 份文档。可预览 22 份目录，按需选择单独资料包或系统课。",
     hero: {
       eyebrow: "THE GROWTH FIELD GUIDE / 出海增长指南",
-      title: ["从产品发布到获客，", "每一步都有实战参考。"],
-      intro: "生姜与 Iris 辅导 80+ 家公司的实战积累，整理成你做项目时用得上的步骤、模板与案例。",
-      actionLabel: "了解出海增长知识库 ↓",
+      title: ["出海实战指南", "全套知识库"],
+      intro: "生姜与 Iris 为正在做出海项目的团队整理了这套 ¥599 资料包。24 份文档覆盖需求验证、产品发布、渠道获客和企业成交。出海增长系统课单独出售。",
+      actionLabel: "查看全套权益与购买方式 ↓",
       bookLabel: "GINGIRIS / 01",
       bookTitle: ["出海增长", "从这里开始"],
       bookFooter: ["LEARN →", "BUILD →", "GROW"],
@@ -332,12 +332,12 @@ export const learningPageContentByLocale: Record<SiteLocale, LearningPageContent
   },
   en: {
     title: "Global Growth Field Guide | Gingiris Learning Resources",
-    description: "A global growth knowledge base and course with practical methods, templates, and cases for product launches, customer acquisition, and B2B sales.",
+    description: "Explore Ginger and Iris’s Global Growth Field Guide. The ¥599 collection includes 24 documents on demand validation, launches, acquisition and B2B sales. Browse 22 outlines.",
     hero: {
       eyebrow: "THE GROWTH FIELD GUIDE / GLOBAL GROWTH",
-      title: ["From product launch to acquisition,", "practical guidance for every step."],
-      intro: "Built on Ginger & Iris's hands-on experience advising 80+ companies, this guide turns real project work into practical steps, templates, and examples.",
-      actionLabel: "Explore the knowledge base ↓",
+      title: ["Global Growth Field Guide", "Complete Knowledge Base"],
+      intro: "Ginger and Iris created this ¥599 collection for teams taking a product abroad. Its 24 documents cover demand validation, launches, acquisition and B2B sales. The Global Growth System Course is sold separately.",
+      actionLabel: "See benefits and how to buy ↓",
       bookLabel: "GINGIRIS / 01",
       bookTitle: ["GLOBAL GROWTH", "START HERE"],
       bookFooter: ["LEARN →", "BUILD →", "GROW"],
