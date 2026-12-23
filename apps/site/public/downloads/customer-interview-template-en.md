@@ -53,3 +53,15 @@ Evidence reference (with permission):
 Interpretation and confidence:
 Contradiction or missing evidence:
 Next action, owner, and date:
+
+## Filled evidence card · fictional example
+
+- Interview ID / date: R03, 2026-12-18.
+- Customer segment and role: operations lead at a small agency.
+- Last real trigger: the Friday client report was due at noon.
+- Observed steps and workaround: the lead exported three CSVs and joined them by account ID in a spreadsheet.
+- Friction and consequence: the lead reported spending 40 minutes merging files. We observed the steps but did not time the full task.
+- Evidence reference: mock screen-share note R03, minute 12. In a real study, link a recording only with permission.
+- Interpretation and confidence: automatic matching might save time. Confidence is low after one observation.
+- Contradiction or missing evidence: the lead still needs a manual review for accounts with different IDs.
+- Next action, owner, and date: on December 22, the researcher will test a sample merge with mismatched IDs and record the time spent correcting rows.

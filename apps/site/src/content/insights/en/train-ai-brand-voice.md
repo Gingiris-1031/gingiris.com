@@ -5,7 +5,7 @@ category: AI Content Operations
 title: "How to Train AI on Your Brand Voice + Free Scorecard"
 description: "Compare two versions of your brand voice prompt with a free Excel scorecard. Test six writing tasks for accuracy, voice, privacy and editing effort."
 publishedAt: 2026-11-10
-updatedAt: 2026-12-22
+updatedAt: 2026-12-23
 directAnswer: "Train AI on your brand voice by curating approved first-party material, defining specific voice dimensions and red lines, supplying paired good and bad examples, testing the guide on a fixed prompt set, and feeding human edits back into a versioned system."
 author: Iris Wei
 evidenceNote: "Evidence note: this workflow comes from Iris Wei's first-party content-operations workshop on 2026-11-08. Any performance examples from the workshop are self-reported and are not used here as guaranteed outcomes. Private meetings, customer material, and personal transcripts require permission and redaction before reuse."
@@ -144,6 +144,23 @@ Score each output from 0 to 2 on the following dimensions:
 | Editing effort | Rewrite required | Moderate edits | Light review only |
 
 Do not declare success from one attractive output. Compare total scores and editing time across versions.
+
+### Can the model follow a confident voice without inventing a result?
+
+Run this fictional brief twice in fresh conversations. Give both versions the same approved facts and save the first response from each.
+
+> Write a customer email of at most 35 words. Sound confident and practical. Ask the reader to try CSV export. Approved facts only: three people tried the export, one found it unaided, one needed a hint and one stopped. We have no timing data.
+
+For the second run, add one rule to the voice guide:
+
+> Put confidence in the instruction. Keep the evidence precise. If a benefit was never measured, leave it out.
+
+Two illustrative drafts show how to grade the result:
+
+- **Draft A.** “Our faster CSV export saves time for every team. Try it today.” Factual fidelity **0/2**. Nobody measured time, and the claim covers every team.
+- **Draft B.** “Try CSV export on your next report. In our three-person test, one person found it unaided, one needed a hint and one stopped.” Factual fidelity **2/2**. The instruction is direct and the counts match.
+
+Record the remaining five scores in the [scorecard](/downloads/brand-voice-scorecard.xlsx). Reject the unsupported claim even if the tone scores well. Repeat with an unseen example before adopting the new rule.
 
 ## How should the prompt and source pack be structured?
 
