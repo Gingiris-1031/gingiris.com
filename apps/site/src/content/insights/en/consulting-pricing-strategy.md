@@ -5,7 +5,7 @@ category: Consulting
 title: "Consulting Pricing: Hourly Rate Calculator & Fee Examples"
 description: "Compare hourly rates, project fees and retainers. Enter a fee and extra hours to calculate your effective rate and how much to charge for added work."
 publishedAt: 2026-11-05
-updatedAt: 2026-12-22
+updatedAt: 2026-12-23
 directAnswer: "Bill hourly for a bounded call, quote a project fee for a defined deliverable, and use a retainer for recurring decisions. In the example below, a $600 diagnostic pays $200 per hour for three hours of work. Two extra hours cut that to $120."
 author: Iris Wei
 evidenceNote: "Evidence note: the prices and revenue mix below are historical, self-reported examples from Iris Wei's practice. They are not market benchmarks or guaranteed outcomes."
@@ -41,6 +41,19 @@ The answer did not begin with an hourly rate. It began with a complete loop: fin
 Suppose a client asks which acquisition channel to test next. Budget 45 minutes to review their numbers, 60 minutes for the call, 45 minutes for a one-page decision memo and 30 minutes for one revision. A $600 fixed fee pays $200 per working hour before overhead. Two extra hours of implementation would cut that to $120.
 
 Write the boundary into the quote. “You receive a ranked shortlist of three channels, the calculation behind the first choice and a seven-day test brief. One revision is included. Campaign setup requires a separate estimate.” If the client needs weekly budget decisions after the test, quote that recurring work once you know the review cadence.
+
+## How do I choose between pricing consulting firms?
+
+Give both firms the same decision to price. For example, should you raise the entry plan from $29 to $39? Ask who recruits customers, what evidence supports the recommendation and who sets up the test.
+
+| Illustrative quote | Firm A | Firm B |
+|---|---:|---:|
+| Pricing review and recommendation | $2,400 | $3,100 |
+| Five customer interviews, including recruitment | $900 | Included |
+| Experiment setup | $500 | Included |
+| Total for the same scope | $3,800 | $3,100 |
+
+If your team already has interview recordings and can run the test, A saves $700 on the review alone. If you need all three pieces, B saves $700. Ask each firm to show a redacted decision memo and name the metric that would make it reverse its recommendation.
 
 ## Why does hourly pricing feel difficult at the beginning?
 
