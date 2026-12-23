@@ -101,7 +101,8 @@ const copy =
     }
   });
 
-  dialog?.querySelector("[data-copy-wechat]")?.addEventListener("click", async () => {
+  dialog?.querySelector("[data-copy-wechat]")?.addEventListener("click", async (event) => {
+    const button = event.currentTarget;
     let copied = false;
 
     try {
@@ -121,9 +122,16 @@ const copy =
       field.style.opacity = "0";
       document.body.append(field);
       field.select();
-      copied = document.execCommand("copy");
-      field.remove();
+      try {
+        copied = document.execCommand("copy");
+      } catch {
+        copied = false;
+      } finally {
+        field.remove();
+      }
     }
+
+    if (event.isTrusted) button?.dispatchEvent(new CustomEvent('wechat:copy-result', { bubbles: true, detail: copied }));
 
     if (toast) {
       const zh = document.documentElement.lang.startsWith("zh");

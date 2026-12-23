@@ -2,10 +2,10 @@
 locale: zh
 slug: referral-fee-agreement
 category: 一人公司
-title: "介绍费协议怎么写：Referral Fee Agreement 清单"
-description: "一份介绍费协议检查表，覆盖有效推荐、归因窗口、费用基数、付款、退款、披露、保密、冲突和终止规则。"
+title: "介绍费英文怎么说？Referral Fee 用法、协议与退款算例"
+description: "介绍费英文常用 referral fee。用一笔有退款的订单，算清按签约额和扣除退款后的实收净额计费的差别，再逐项核对介绍费协议。"
 publishedAt: 2026-11-21
-updatedAt: 2026-12-18
+updatedAt: 2026-12-22
 directAnswer: "介绍费英文常用 referral fee，介绍费协议可写 Referral Fee Agreement。谈比例前，先约定按签约额、实收额还是扣除退款后的净额计算。协议还应写清双方、什么算有效推荐、排除客户、归因窗口、费用基数、付款触发点、退款与撤销、税务、披露、保密、利益冲突、防绕过边界、期限、终止与记录方式。不存在通用介绍费比例，结构必须匹配实际工作、风险、地区法规和客户关系。"
 author: Iris Wei
 evidenceNote: "Iris 历史上在部分合作中使用 10% 介绍费，这是 self-reported 运营案例，不是行业基准。本文是教育材料，不构成法律、税务、雇佣、经纪、采购或监管意见，应由当地专业人士审核。"

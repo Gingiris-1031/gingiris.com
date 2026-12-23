@@ -2,10 +2,10 @@
 locale: en
 slug: consulting-pricing-strategy
 category: Consulting
-title: "Consulting Pricing: Hourly Rates, Project Fees or Retainers?"
-description: "Compare hourly rates, fixed project fees and retainers. See how two extra hours cut the effective hourly rate on a $600 diagnostic from $200 to $120."
+title: "Consulting Pricing: Hourly Rate Calculator & Fee Examples"
+description: "Compare hourly rates, project fees and retainers. Enter a fee and extra hours to calculate your effective rate and how much to charge for added work."
 publishedAt: 2026-11-05
-updatedAt: 2026-12-21
+updatedAt: 2026-12-22
 directAnswer: "Bill hourly for a bounded call, quote a project fee for a defined deliverable, and use a retainer for recurring decisions. In the example below, a $600 diagnostic pays $200 per hour for three hours of work. Two extra hours cut that to $120."
 author: Iris Wei
 evidenceNote: "Evidence note: the prices and revenue mix below are historical, self-reported examples from Iris Wei's practice. They are not market benchmarks or guaranteed outcomes."

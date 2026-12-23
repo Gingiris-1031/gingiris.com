@@ -2,10 +2,10 @@
 locale: zh
 slug: train-ai-brand-voice
 category: AI 内容运营
-title: "如何训练 AI 学会品牌文风：Founder Voice Guide"
-description: "从创始人第一方素材、正反例、隐私红线、固定测试集和每周反馈闭环，建立可持续迭代的 AI 品牌文风系统。"
+title: "如何训练 AI 写出品牌文风？附免费 Excel 评分表"
+description: "用同一份素材测试两版提示词。下载中英双语评分表，按六项标准比较文风、事实、隐私和修改时间。"
 publishedAt: 2026-11-10
-updatedAt: 2026-12-06
+updatedAt: 2026-12-22
 directAnswer: "训练 AI 学会品牌文风，需要先整理获准使用的第一方素材，定义可观察的文风维度与红线，提供同任务的正反例，用固定测试集评估，再把人工修改持续回写到带版本的指南中。"
 author: Iris Wei
 evidenceNote: "证据说明：本文流程来自 Iris Wei 在 2026-11-08 的第一方内容运营 workshop。课堂中的效果案例属于 self-reported，不作为结果保证。私人会议、客户材料和个人逐字稿必须先获得权限并脱敏，才能复用。"
@@ -23,6 +23,12 @@ faq:
   - question: "如何判断 AI 是否学会了文风？"
     answer: "用相同测试题比较不同版本，并评估事实准确、文风匹配、具体程度、隐私合规、渠道适配和人工修改成本。降低修改负担比主观判断“像真人”更可验收。"
 ---
+
+[下载中英双语品牌文风评分表（Excel）](/downloads/brand-voice-scorecard.xlsx)。用同一份获准使用的素材试跑两版提示词，记录六项得分和编辑时间。发布前先复核表中提示的事实与隐私问题。
+
+[查看填写示例（Excel）](/downloads/brand-voice-example.xlsx)。第一版把当天 1,086 次加星全归给一条帖子，第二版指出其中 362 次发生在发帖前。对照第 8、9 行，看看这个细节怎么影响事实评分。
+
+[看三版文案对照，了解作者为什么删掉「彻底重塑」](https://tools.gingiris.com/zh/skills/examples/gr-brand-voice-calibration/)。
 
 AI 内容之所以容易千篇一律，通常不是模型不会写，而是系统没有证据说明“谁在说话”。“大胆、温暖、有洞察”这类形容词不够。模型需要经过批准的真实素材、清晰边界、同任务正反例，以及能把人工修改变成规则的反馈闭环。
 

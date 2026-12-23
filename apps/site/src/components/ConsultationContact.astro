@@ -12,14 +12,18 @@ const zh = locale === "zh";
   document.querySelectorAll('[data-consultation-contact]').forEach((root) => {
     const button = root.querySelector('button');
     const status = root.querySelector('[data-consultation-status]');
-    button?.addEventListener('click', async () => {
+    button?.addEventListener('click', async (event) => {
       const zh = root.getAttribute('data-locale') === 'zh';
+      const trigger = event.currentTarget;
+      let copied = false;
       try {
         await navigator.clipboard.writeText('15290810236');
+        copied = true;
         if (status) status.textContent = zh ? '已复制 Iris 微信号：15290810236，请打开微信搜索添加。' : 'Copied Iris’s WeChat ID: 15290810236. Open WeChat and search to add Iris.';
       } catch {
         if (status) status.textContent = zh ? '未能自动复制，请长按或选中微信号 15290810236 手动复制。' : 'Copy was unavailable. Select 15290810236 above and copy it manually.';
       }
+      if (event.isTrusted) trigger?.dispatchEvent(new CustomEvent('wechat:copy-result', { bubbles: true, detail: copied }));
     });
   });
 </script>

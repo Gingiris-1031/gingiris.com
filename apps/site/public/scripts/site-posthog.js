@@ -4,7 +4,8 @@
 (() => {
   if (window.__gingirisPosthog) return;
   window.__gingirisPosthog = true;
-  const production = location.hostname === 'gingiris.com' && /^\/(en|zh)(\/|$)/.test(location.pathname);
+  const validation = /(?:^|[?&])(?:qa|test|internal|devin|acceptance)=(?:1|true)(?:&|$)/i.test(location.search);
+  const production = !validation && location.hostname === 'gingiris.com' && /^\/(en|zh)(\/|$)/.test(location.pathname);
   if (!production || navigator.globalPrivacyControl === true || navigator.doNotTrack === '1') return;
   // Keep path and utm_* only; external referrers are reduced to their origin.
   const safe = (value, referrer) => {

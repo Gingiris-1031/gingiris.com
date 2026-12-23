@@ -31,15 +31,19 @@ const zh = locale === "zh";
       url.searchParams.set('src', sourceNote().replace('599资料包 ', ''));
       catalog.href = url.toString();
     });
-    root.querySelector('[data-copy-pack]')?.addEventListener('click', async () => {
+    root.querySelector('[data-copy-pack]')?.addEventListener('click', async (event) => {
       const zh=root.getAttribute('data-locale')==='zh';
       const status=root.querySelector('[data-pack-status]');
+      const trigger = event.currentTarget;
+      let copied = false;
       try {
         await navigator.clipboard.writeText('staywildgrow');
+        copied = true;
         if(status) status.textContent=zh?`已复制 Wild 微信：staywildgrow。请打开微信添加，留言「${sourceNote()}」。`:`Copied Wild’s WeChat ID: staywildgrow. Open WeChat, add Wild, and send “${sourceNote()}” (RMB 599 resource pack).`;
       } catch {
         if(status) status.textContent=zh?'请手动复制 Wild 微信：staywildgrow。':'Please manually copy Wild’s WeChat: staywildgrow.';
       }
+      if (event.isTrusted) trigger?.dispatchEvent(new CustomEvent('wechat:copy-result', { bubbles: true, detail: copied }));
     });
   });
 </script>
