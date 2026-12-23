@@ -2,10 +2,10 @@
 locale: en
 slug: train-ai-brand-voice
 category: AI Content Operations
-title: "How to Train AI on Your Brand Voice and Tone: A Founder Guide"
-description: "Build an evidence-based AI brand voice guide from founder material, positive and negative examples, privacy rules, test prompts, and a weekly feedback loop."
+title: "How to Train AI on Your Brand Voice + Free Scorecard"
+description: "Compare two versions of your brand voice prompt with a free Excel scorecard. Test six writing tasks for accuracy, voice, privacy and editing effort."
 publishedAt: 2026-11-10
-updatedAt: 2026-12-06
+updatedAt: 2026-12-22
 directAnswer: "Train AI on your brand voice by curating approved first-party material, defining specific voice dimensions and red lines, supplying paired good and bad examples, testing the guide on a fixed prompt set, and feeding human edits back into a versioned system."
 author: Iris Wei
 evidenceNote: "Evidence note: this workflow comes from Iris Wei's first-party content-operations workshop on 2026-11-08. Any performance examples from the workshop are self-reported and are not used here as guaranteed outcomes. Private meetings, customer material, and personal transcripts require permission and redaction before reuse."
@@ -23,6 +23,12 @@ faq:
   - question: "How do I know whether the AI has learned the voice?"
     answer: "Run the same test prompts across versions and score factual fidelity, voice match, specificity, privacy compliance, channel fit, and editing effort. A lower revision burden is more useful than a subjective claim that the output sounds human."
 ---
+
+[Download the bilingual brand voice scorecard (Excel)](/downloads/brand-voice-scorecard.xlsx). Give both versions the same approved source. Score each draft on six criteria and record your editing time. Review flagged claims and privacy issues before publishing.
+
+[See a completed example (Excel)](/downloads/brand-voice-example.xlsx). One draft credits a post for all 1,086 star events that day. The other points out that 362 happened before publication. Compare rows 8 and 9 to see how that changes the accuracy score.
+
+[See a three-draft editing example](https://tools.gingiris.com/skills/examples/gr-brand-voice-calibration/) to see why the author rejected “completely transform” and what survived the edit.
 
 AI content becomes generic when the system has no evidence about who is speaking. A list of adjectives such as “bold, warm, and insightful” is not enough. The model needs approved material, explicit boundaries, contrasting examples, and a feedback loop that turns human edits into rules.
 

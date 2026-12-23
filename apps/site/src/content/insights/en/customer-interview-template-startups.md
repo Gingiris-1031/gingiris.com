@@ -2,10 +2,10 @@
 locale: en
 slug: customer-interview-template-startups
 category: Customer Research
-title: "Free Customer Interview Template: Script + Evidence Card"
+title: "Free Customer Interview Template – 30-Minute Script & CSV"
 description: "Free customer interview template for startups: a 30-minute question script and an evidence card that records behavior, not compliments, across five interviews."
 publishedAt: 2026-11-10
-updatedAt: 2026-12-12
+updatedAt: 2026-12-22
 directAnswer: "A useful startup customer interview asks about a real recent situation, observes the user's current workflow, tests the product through screen sharing, and records evidence, uncertainty, and the next decision in a consistent evidence card."
 author: Iris Wei
 evidenceNote: "Evidence note: this article draws on Iris Wei's first-party summary after more than 200 customer interviews and workshops on 2026-11-07 and 2026-11-08. Workshop examples and numbers are teaching samples or self-reported observations, not audited benchmarks. Teams should verify decisions with their own users and product data."
@@ -25,6 +25,12 @@ faq:
 ---
 
 <a href="/downloads/customer-interview-template-en.md" download>Download the free customer interview template</a> and make a copy for each conversation. If you only have time for one question, ask “Can you show me how you handled this last time?” Record the workaround before you show your product.
+
+[Download the CSV evidence card](/downloads/customer-interview-evidence-card-en.csv) or [get the Chinese version](/zh/insights/customer-interview-template-startups).
+
+One participant finds Export alone, one needs a hint and one gives up. [See how to record all three observations and design a retest](https://tools.gingiris.com/skills/examples/gr-user-interview/).
+
+**Example entry.** Friday reporting triggered the task. The customer exported data from three dashboards and spent 40 minutes merging the files. At the next interview, ask them to show which step took longest.
 
 A startup team once sent me three months of customer-interview notes—more than a dozen dense transcripts. I read them and asked one question: “Did any user tell you how they solved this problem the last time it happened?”
 

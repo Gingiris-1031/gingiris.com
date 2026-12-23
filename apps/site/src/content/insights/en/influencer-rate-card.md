@@ -5,7 +5,7 @@ category: Influencer Marketing
 title: "Influencer Rate Card: Evaluate and Negotiate Creator Pricing"
 description: "An influencer rate card framework to compare reach, audience fit, content rights, exclusivity, disclosure and attribution before you negotiate."
 publishedAt: 2026-11-21
-updatedAt: 2026-11-21
+updatedAt: 2026-12-22
 directAnswer: "An influencer rate card is an opening proposal, not a universal market price. Compare audience fit, recent typical views, content format, production effort, usage rights, exclusivity, timing, disclosure, and attribution before negotiating. Change scope or bundle deliverables instead of applying an arbitrary discount to every creator."
 author: Iris Wei
 evidenceNote: "Evidence note: historical price ranges and negotiation examples are Iris Wei's self-reported observations from work with more than 20 go-global teams. They are time-specific examples, not current market benchmarks or guaranteed performance."
@@ -50,6 +50,10 @@ Across work with more than 20 go-global teams, Iris observed historical X/Twitte
 Creator rates can change with audience geography, category, production, rights, demand, season, agency representation, and platform economics. Publish your assumptions and request current evidence instead of presenting an old range as “the price.”
 
 ## Calculate value before sending a counteroffer
+
+Suppose creator A quotes $300 for 10,000 expected views and B quotes $180 for 4,000. A costs $30 per thousand views and B costs $45. If you need paid usage rights and only A charges an extra $200 for the same term, A now costs $50 per thousand views. B becomes the cheaper option for comparable audiences.
+
+[Open both quotes in the calculator](https://tools.gingiris.com/tools/cpm-calculator/?via=rate_card_en#tab-creators). Change A’s price from 300 to 500 and click **Compare quotes** to see the ranking change. Use median views from similar posts when trying your own numbers.
 
 Start with the campaign outcome: awareness in a relevant audience, qualified traffic, content production, direct response, product education, or reusable creative. Then decide what evidence would make the fee reasonable.
 

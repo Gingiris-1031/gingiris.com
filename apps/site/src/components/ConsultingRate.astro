@@ -1,0 +1,57 @@
+---
+import type { SiteLocale } from "@yipei/site-content";
+interface Props { locale: SiteLocale }
+const { locale } = Astro.props;
+const zh = locale === "zh";
+---
+
+<section class="rate-check" aria-labelledby="rate-heading" data-rate-check>
+  <h2 id="rate-heading">{zh ? "算算这份报价的实际时薪" : "Consulting rate calculator"}</h2>
+  <p>{zh
+    ? "把准备、沟通和修改都计入工时。用你的报价替换示例，结果与报价使用同一币种，未扣除成本和税费。"
+    : "Include prep, meetings and revisions. Replace the example with your fee in any currency. Rates are before expenses and tax."}</p>
+  <div class="rate-inputs">
+    <label>{zh ? "项目报价" : "Project fee"}<input type="number" max="1000000000000" value="600" min="0" step="any" required inputmode="decimal" data-fee /></label>
+    <label>{zh ? "预计工时" : "Planned hours"}<input type="number" max="1000000000000" value="3" min="0.01" step="any" required inputmode="decimal" data-planned /></label>
+    <label>{zh ? "额外工时" : "Extra hours"}<input type="number" max="1000000000000" value="2" min="0" step="any" required inputmode="decimal" data-extra /></label>
+  </div>
+  <output aria-live="polite" data-rate-output>{zh ? "预计时薪 200，增加工时后 120，维持原时薪需加收 400。" : "Planned rate 200/hr · Effective rate 120/hr · Extra fee to keep your rate 400"}</output>
+  <p>{zh ? "实际时薪 = 项目报价 ÷（预计工时 + 额外工时）。" : "Effective rate = project fee ÷ (planned hours + extra hours)."}</p>
+</section>
+
+<script>
+  const calculator = document.querySelector<HTMLElement>('[data-rate-check]');
+  if (calculator) {
+    const fee = calculator.querySelector<HTMLInputElement>('[data-fee]')!;
+    const planned = calculator.querySelector<HTMLInputElement>('[data-planned]')!;
+    const extra = calculator.querySelector<HTMLInputElement>('[data-extra]')!;
+    const output = calculator.querySelector<HTMLOutputElement>('[data-rate-output]')!;
+    const zh = document.documentElement.lang.startsWith('zh');
+    const format = new Intl.NumberFormat(zh ? 'zh-CN' : 'en-US', { maximumFractionDigits: 2 });
+    const valid = () => [fee, planned, extra].every(field => field.validity.valid);
+    calculator.addEventListener('input', () => {
+      if (!valid()) {
+        output.value = zh ? '请检查各项数值。预计工时至少 0.01 小时，其他两项不能为负。' :
+          'Check all three values. Use at least 0.01 planned hours and a nonnegative fee and extra hours.';
+        return;
+      }
+      const rate = fee.valueAsNumber / planned.valueAsNumber;
+      const effective = fee.valueAsNumber / (planned.valueAsNumber + extra.valueAsNumber);
+      const additional = rate * extra.valueAsNumber;
+      const [before, after, adjustment] = [rate, effective, additional].map(value => format.format(value));
+      output.value = zh
+        ? `预计时薪 ${before}，增加工时后 ${after}，维持原时薪需加收 ${adjustment}。`
+        : `Planned rate ${before}/hr · Effective rate ${after}/hr · Extra fee to keep your rate ${adjustment}`;
+    });
+  }
+</script>
+
+<style>
+  .rate-check { margin: 1.5rem 0; padding: 1.25rem; border: 1px solid var(--line-strong); border-radius: var(--radius-lg); background: var(--surface); }
+  .rate-check h2 { margin: 0; font-size: 1.35rem; }
+  .rate-check p { margin: .65rem 0; line-height: 1.6; font-size: .95rem; }
+  .rate-inputs { display: grid; gap: .8rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr)); }
+  label { font-weight: 600; }
+  input { display: block; width: 100%; min-height: 44px; padding: .6rem; margin-top: .35rem; border: 1px solid var(--muted); border-radius: .5rem; background: var(--surface-strong); color: var(--text); font: inherit; }
+  output { display: block; margin-top: 1rem; line-height: 1.6; font-weight: 700; font-variant-numeric: tabular-nums; }
+</style>

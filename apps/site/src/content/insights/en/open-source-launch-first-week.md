@@ -5,7 +5,7 @@ category: Open-Source Growth
 title: "Open-Source Launch Week: From Zero to 6,000 Stars"
 description: "A first-person open-source launch checklist covering positioning, README, launch content, distribution, community response, and what GitHub stars cannot prove."
 publishedAt: 2026-11-22
-updatedAt: 2026-12-06
+updatedAt: 2026-12-22
 directAnswer: "An open-source launch week is not a single announcement. It is a coordinated sequence: make the positioning understandable in seconds, publish one reusable source story, reach the communities where relevant users already gather, respond to feedback, and measure adoption beyond GitHub stars. The launch only works if the product and team can absorb the attention."
 author: Iris Wei
 evidenceNote: "Evidence note: AFFiNE dates, star counts, and operating details are Iris Wei's first-party, self-reported account. Other projects, platform rules, and time periods may behave differently. GitHub does not publish a single stable formula for Trending."
@@ -26,7 +26,9 @@ At 1:47 a.m. on August 3, 2022, I was sitting beside an engineer and asking him 
 
 We had decided to open-source AFFiNE on July 24. That gave us one week to prepare everything. When we finally clicked **Public**, none of us knew whether anyone would care.
 
-The repository received about 200 stars on day one, 800 on day two, and another thousand on day three. By the end of the first week, it had reached roughly 6,000 stars.
+I remember seeing roughly 6,000 stars by the end of launch week. A separate check of public GitHub events for August 3–9, 2022 (UTC) found 4,719 recorded stars, peaking at 1,086 on August 8. These events include stars later removed. The archive cannot confirm the total I remember.
+
+[See the daily counts and reproduce the query](https://tools.gingiris.com/tools/github-star-tracker/?via=launch_en#launch-week). Compare your own launch dates with trial signups to see whether the attention translated into use.
 
 That is a useful story, but it is not a universal launch formula. It is a first-party account from one product, one team, and one moment in the open-source ecosystem. The part worth reusing is not the number. It is the sequence of decisions behind it.
 

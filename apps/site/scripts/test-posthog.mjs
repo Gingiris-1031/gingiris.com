@@ -2,11 +2,11 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import vm from 'node:vm';
 const source = readFileSync(new URL('../public/scripts/site-posthog.js', import.meta.url), 'utf8');
-function setup({ host = 'gingiris.com', path = '/en/insights/test', dnt = '0', gpc = false } = {}) {
+function setup({ search = "", host = 'gingiris.com', path = '/en/insights/test', dnt = '0', gpc = false } = {}) {
   const scripts = [];
   const document = { createElement: () => ({}), getElementsByTagName: () => [{ parentNode: { insertBefore: (s) => scripts.push(s) } }] };
   const window = {};
-  const context = vm.createContext({ window, document, location: { hostname: host, pathname: path, origin: 'https://' + host }, navigator: { doNotTrack: dnt, globalPrivacyControl: gpc }, URL, URLSearchParams });
+  const context = vm.createContext({ window, document, location: { search, hostname: host, pathname: path, origin: 'https://' + host }, navigator: { doNotTrack: dnt, globalPrivacyControl: gpc }, URL, URLSearchParams });
   window.window = window;
   vm.runInContext(source, context);
   return { window, scripts };
@@ -37,3 +37,5 @@ for (const opts of [{ host: 'preview.vercel.app' }, { path: '/' }, { dnt: '1' },
   const x = setup(opts); assert.equal(x.scripts.length, 0); assert.equal(x.window.gingirisTrack, undefined);
 }
 console.log('PASS cookieless PostHog: production-only, DNT/GPC, URL redaction, CTA bridge');
+
+assert.equal(setup({search:'?qa=1'}).scripts.length, 0);

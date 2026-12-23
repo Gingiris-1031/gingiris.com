@@ -2,14 +2,32 @@
 import { getCollection, render } from "astro:content";
 import { isSiteLocale, type SiteLocale } from "@yipei/site-content";
 import BaseLayout from "../../../layouts/BaseLayout.astro";
+import ConsultingRate from "../../../components/ConsultingRate.astro";
 import ResourcePackContact from "../../../components/ResourcePackContact.astro";
 
 export async function getStaticPaths() {
   const entries = await getCollection("insights");
-  return entries.map((entry) => ({
-    params: { locale: entry.data.locale, slug: entry.data.slug },
-    props: { entry },
-  }));
+  const pairs = [
+    ["consulting-pricing-strategy", "statement-of-work-template"],
+    ["client-onboarding-checklist", "one-person-consulting-business"],
+    ["customer-onboarding-best-practices", "customer-support-knowledge-base"],
+    ["competitive-analysis-template-startups", "competitor-review-evidence-cards"],
+    ["customer-interview-template-startups", "monetization-strategy"],
+    ["brand-ambassador-program", "influencer-rate-card"],
+    ["b2b-content-marketing-strategy", "first-100-users-without-paid-ads"],
+    ["train-ai-brand-voice", "solo-founder-ai-content-system"],
+    ["launch-budget-planning", "paid-acquisition-strategy"],
+    ["fractional-cmo", "productize-consulting-expertise"],
+  ];
+  return entries.map((entry) => {
+    const pair = pairs.find((slugs) => slugs.includes(entry.data.slug));
+    const relatedSlug = pair?.find((slug) => slug !== entry.data.slug);
+    const related = entries.find(({ data }) => data.locale === entry.data.locale && data.slug === relatedSlug);
+    return {
+      params: { locale: entry.data.locale, slug: entry.data.slug },
+      props: { entry, related: related?.data },
+    };
+  });
 }
 
 const localeParam = Astro.params.locale;
@@ -18,7 +36,7 @@ if (!localeParam || !isSiteLocale(localeParam)) {
 }
 
 const locale = localeParam as SiteLocale;
-const { entry } = Astro.props;
+const { entry, related } = Astro.props;
 if (!entry || entry.data.locale !== locale) {
   throw new Error("Insight not found");
 }
@@ -87,6 +105,7 @@ const articleSchema = {
         </div>
         <p class="insight-direct-answer">{entry.data.directAnswer}</p>
         <div class="insight-evidence-note">{entry.data.evidenceNote}</div>
+        {entry.data.slug === "consulting-pricing-strategy" && <ConsultingRate locale={locale} />}
         <div class="insight-prose"><Content /></div>
         <section class="insight-faq" aria-labelledby="faq-heading">
           <h2 id="faq-heading">{locale === "zh" ? "常见问题" : "Frequently asked questions"}</h2>
@@ -102,7 +121,12 @@ const articleSchema = {
       <aside class="article-aside-card insight-article-aside" data-reveal>
         <p class="editorial-card-kicker">{locale === "zh" ? "下一步" : "Next step"}</p>
         <h2>{locale === "zh" ? "把问题收敛成可执行决定" : "Turn the problem into a decision"}</h2>
-        <p class="insight-aside-copy">{entry.data.directAnswer}</p>
+        {related && (
+          <p class="insight-aside-copy">
+            {locale === "zh" ? "配套阅读 " : "Related guide "}
+            <a data-related-insight href={`/${locale}/insights/${related.slug}`}>{related.title}</a>
+          </p>
+        )}
         <div class="insight-article-aside-actions">
           <a class="primary-button" href={entry.data.ctaHref}>{entry.data.ctaLabel}</a>
           <a class="insight-inline-link" href={`/${locale}/insights`}>{locale === "zh" ? "返回洞察列表" : "Back to insights"}</a>
@@ -111,3 +135,7 @@ const articleSchema = {
     </div>
   </section>
 </BaseLayout>
+
+<style>
+  [data-related-insight] { text-decoration: underline; text-underline-offset: 0.18em; }
+</style>
