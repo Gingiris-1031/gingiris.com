@@ -21,7 +21,11 @@ const zh = locale === "zh";
 <style>
   #analytics-consent { position: fixed; bottom: 1rem; left: 1rem; right: 1rem; max-width: 44rem; margin: auto; padding: 1rem; border: 1px solid rgba(0,0,0,.2); border-radius: 12px; background: #fff; color: #000; z-index: 100; }
   #analytics-consent[hidden], [hidden] { display: none; }
-  p { font-size: .875rem; line-height: 1.6; margin: 0 0 .75rem; }
+  #analytics-consent { box-sizing: border-box; max-height: 38vh; overflow-y: auto; }
+  :global(html:has(#analytics-consent:not([hidden]))) {
+    scroll-padding-bottom: calc(38vh + 1.5rem);
+  }
+  p { font-size: .875rem; line-height: 1.6; margin: 0 0 .75rem; max-height: max(5rem, calc(38vh - 10rem)); overflow-y: auto; }
   button { cursor: pointer; padding: .5rem .75rem; margin: .2rem; border: 1px solid rgba(0,0,0,.2); border-radius: 12px; background: #fff; color: #000; font: inherit; }
   a { text-decoration: underline; margin-left: .4rem; }
   .analytics-preferences { text-align: center; padding: .5rem; font-size: .8rem; }

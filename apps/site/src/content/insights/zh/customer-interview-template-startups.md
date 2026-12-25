@@ -5,7 +5,7 @@ category: 用户研究
 title: "用户访谈模板免费下载｜30 分钟提纲与 CSV 证据卡"
 description: "用 30 分钟用户访谈还原真实行为、观察现有工作流，并通过证据卡把每 5 场访谈转化为可验证的产品决策。"
 publishedAt: 2026-11-10
-updatedAt: 2026-12-22
+updatedAt: 2026-12-25
 directAnswer: "用 30 分钟还原用户最近一次真实经历。先问「上次遇到这个问题时，你是怎么处理的？」再看实际操作，用 CSV 证据卡记录行为、反证和下一步。"
 author: Iris Wei
 evidenceNote: "证据说明：本文来自 Iris 进行 200 多次用户访谈后的第一方总结，并结合 2026-11-07 与 2026-11-08 workshop 复盘。课堂案例和数字属于教学样本或 self-reported 观察，不是经审计的行业基准；团队仍需用自己的用户和产品数据验证。"
@@ -24,7 +24,7 @@ faq:
     answer: "它是一张结构化记录，包含用户场景、触发点、现有流程、观察到的阻力、替代方案、承诺信号、反证、来源、置信度和受影响的产品决策。"
 ---
 
-[下载中文用户访谈证据卡（CSV）](/downloads/customer-interview-evidence-card-zh.csv)，每次访谈用一份。需要英文提纲和表格，可用[英文访谈模板](/en/insights/customer-interview-template-startups)。
+[下载 30 分钟中文访谈提纲和填好的示例（Markdown）](/downloads/customer-interview-template-zh.md)，或[下载空白证据卡（CSV）](/downloads/customer-interview-evidence-card-zh.csv)，每次访谈用一份。需要英文提纲和表格，可用[英文访谈模板](/en/insights/customer-interview-template-startups)。
 
 三人执行同一个导出任务，一人自己找到入口，一人需要提示，一人放弃。[看示例如何保留反例并设计复测](https://tools.gingiris.com/zh/skills/examples/gr-user-interview/)。
 

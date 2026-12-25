@@ -2,16 +2,18 @@
 locale: en
 slug: monetization-strategy
 category: Startup Monetization
-title: "Monetization Strategy: Validate Willingness to Pay Early"
-description: "A practical monetization strategy for early-stage products: identify a costly job, run a paid pilot, choose a value metric, and learn before scaling acquisition."
+title: "Monetization Strategy: Paid Pilots and AI Pricing Examples"
+description: "Compare per-seat, per-task and outcome pricing with three sample AI invoices. Test willingness to pay in a paid pilot before expanding acquisition."
 publishedAt: 2026-11-21
-updatedAt: 2026-11-21
+updatedAt: 2026-12-24
 directAnswer: "An early-stage monetization strategy should test who will pay, for which outcome, under what conditions, and how value grows before the team scales acquisition. Start with a narrow paid pilot, record objections and usage, choose a price and value metric that match the customer outcome, and expand only after delivery, retention, and payment evidence agree."
 author: Iris Wei
 evidenceNote: "This guide combines public pricing guidance with Iris Wei's self-reported startup and consulting experience. Examples are operating cases, not universal conversion benchmarks or revenue guarantees."
 ctaLabel: "Review your monetization decision"
 ctaHref: /en/services
 faq:
+  - question: "How should an AI startup choose between per-seat, per-task and outcome pricing?"
+    answer: "Prepare three invoices from one usage log. Compare the totals, decide who bears the cost of retries and verify that the buyer can independently count the billable events."
   - question: "What is a monetization strategy?"
     answer: "A monetization strategy defines who pays, what outcome or access they pay for, how price relates to value, how payment is collected, and what evidence justifies expansion."
   - question: "When should a startup begin charging?"
@@ -69,6 +71,22 @@ Stripe's public guide to [SaaS pricing and packaging](https://stripe.com/resourc
 A useful value metric should be understandable, measurable, correlated with customer value, and compatible with healthy product behavior. Seats may fit collaboration; transactions may fit payments; usage may fit infrastructure; a fixed project fee may fit a defined advisory artifact.
 
 Do not copy a competitor's unit before understanding why it fits their economics.
+
+## AI pricing example: should you charge per seat, task or outcome?
+
+Start with an invoice the buyer can reproduce. In this fictional month, five support agents ask an AI assistant for 1,000 drafts. They send 600 replies and initially mark 400 tickets resolved. The contract allows seven days for a ticket to reopen.
+
+| Billing unit | Illustrative rate | Monthly invoice |
+|---|---:|---:|
+| Active agent | $30 per seat | 5 × $30 = $150 |
+| Draft generated | $0.20 per draft | 1,000 × $0.20 = $200 |
+| Ticket resolved | $0.45 per resolution | 400 × $0.45 = $180 |
+
+Before offering outcome pricing, agree on how to count reopened tickets, human edits and duplicate requests. If 40 of those 400 tickets reopen inside that window, the final bill falls by $18 to $162. If the buyer cannot audit that count, test a seat price with a stated allowance instead.
+
+For a first paid pilot, give the buyer a sample invoice and the event log. Ask them to calculate the total independently. Investigate any difference before collecting payment.
+
+For buyer interview prompts and an outcome pricing checklist, see [AI Pricing and Monetization Tests · 15-page English PDF · $39 on Gumroad](https://gingiris.gumroad.com/l/gingiris-ai-pricing?utm_source=gingiris.com&utm_medium=referral&utm_campaign=english_library&utm_content=monetization-strategy).
 
 ## 4. Document every exception
 

@@ -5,13 +5,15 @@ category: Customer Research
 title: "Free Customer Interview Template – 30-Minute Script & CSV"
 description: "Free customer interview template for startups: download a 30-minute script, a blank CSV and a filled example showing how to turn observations into a follow-up test."
 publishedAt: 2026-11-10
-updatedAt: 2026-12-23
+updatedAt: 2026-12-24
 directAnswer: "A useful startup customer interview asks about a real recent situation, observes the user's current workflow, tests the product through screen sharing, and records evidence, uncertainty, and the next decision in a consistent evidence card."
 author: Iris Wei
 evidenceNote: "Evidence note: this article draws on Iris Wei's first-party summary after more than 200 customer interviews and workshops on 2026-11-07 and 2026-11-08. Workshop examples and numbers are teaching samples or self-reported observations, not audited benchmarks. Teams should verify decisions with their own users and product data."
 ctaLabel: "Book a focused customer research consultation"
 ctaHref: /en/services/ai-saas-go-to-market-consulting
 faq:
+  - question: "How do you test willingness to pay in a customer interview?"
+    answer: "Ask about the last purchase, the person who approved it and the next paid test. Record observed work, introductions, payment and renewal separately."
   - question: "What questions should a startup ask in a customer interview?"
     answer: "Ask about the user's last real attempt, current workflow, alternatives, trigger, desired outcome, friction, switching cost, and what they have already spent in time or money. Avoid asking whether they like an imagined feature."
   - question: "How long should a customer interview be?"
@@ -31,6 +33,23 @@ faq:
 One participant finds Export alone, one needs a hint and one gives up. [See how to record all three observations and design a retest](https://tools.gingiris.com/skills/examples/gr-user-interview/).
 
 **Example entry.** Friday reporting triggered the task. The customer exported data from three dashboards and spent 40 minutes merging the files. At the next interview, ask them to show which step took longest.
+
+## How can you tell whether “I’d pay for that” is genuine?
+
+Ask the customer to walk you through the last time they paid to solve the problem. Then ask who could approve a small paid test and what would make the test worth renewing.
+
+Here’s how the same fictional Friday reporting example changes as you collect evidence.
+
+| What the customer says or does | What you can record | Next question |
+|---|---|---|
+| “I’d pay for automatic reports.” | Interest, with no spending decision yet | “What did you try last Friday?” |
+| Shows a spreadsheet and a 40-minute merge | An observed workaround | “Who else reviews this file?” |
+| Introduces the manager who approves tools | Access to a buyer | “What would the pilot need to deliver?” |
+| Pays for one month | One paid trial | “What would make you renew?” |
+
+Keep the contradictory evidence too. If the spreadsheet is being retired next week, the 40 minutes may disappear without your product.
+
+Use the free script above for your next call. For a question bank, review template and user profile template, see [User Interviews · 14-page English PDF · $29 on Gumroad](https://gingiris.gumroad.com/l/gingiris-user-interviews?utm_source=gingiris.com&utm_medium=referral&utm_campaign=english_library&utm_content=customer-interview-template-startups).
 
 A startup team once sent me three months of customer-interview notes—more than a dozen dense transcripts. I read them and asked one question: “Did any user tell you how they solved this problem the last time it happened?”
 

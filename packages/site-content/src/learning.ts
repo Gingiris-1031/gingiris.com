@@ -331,8 +331,8 @@ export const learningPageContentByLocale: Record<SiteLocale, LearningPageContent
     },
   },
   en: {
-    title: "Global Growth Field Guide | Gingiris Learning Resources",
-    description: "Explore Ginger and Iris’s Global Growth Field Guide. The ¥599 collection includes 24 documents on demand validation, launches, acquisition and B2B sales. Browse 22 outlines.",
+    title: "25 English Growth Guides for Founders | Gingiris",
+    description: "Browse 25 English PDF guides to user interviews, product launches, AI pricing and B2B sales. Choose a single guide from $29 or the complete $299 library on Gumroad.",
     hero: {
       eyebrow: "THE GROWTH FIELD GUIDE / GLOBAL GROWTH",
       title: ["Global Growth Field Guide", "Complete Knowledge Base"],
@@ -346,7 +346,7 @@ export const learningPageContentByLocale: Record<SiteLocale, LearningPageContent
     },
     bundle: {
       eyebrow: "THE COMPLETE COLLECTION",
-      title: "Global Growth Field Guide · Complete Knowledge Base",
+      title: "Separate collection · Global Growth Field Guide (RMB 599)",
       subtitle: "From your first global project to steady progress",
       description: "Explore demand validation, product launches, customer acquisition, B2B sales, and service business fundamentals as your project needs them.",
       documentCount: "24",

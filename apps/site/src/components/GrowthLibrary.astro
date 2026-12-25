@@ -1,0 +1,85 @@
+---
+const guides = [
+  "Launching an Open-Source Project",
+  "Global AI Product Launches",
+  "Global AI Launches with Manus and Devin",
+  "The Product Hunt Launch Plan",
+  "B2B AI Growth Across the Customer Lifecycle",
+  "Creator Partnerships and KOL Outreach",
+  "Running a UGC Creator Network",
+  "User Interviews",
+  "Beta Testing and Early Adoption",
+  "Competitive Research",
+  "Community and Ambassador Programs",
+  "Product, Engineering and Operations",
+  "Reddit Community Operations",
+  "Team Motivation and Meeting Rhythms",
+  "Building Decision Dashboards",
+  "Building Trust in Developer Tools",
+  "Distributing Content in Communities",
+  "Analyzing Open-Source Competitors",
+  "B2B Sales, Delivery and Payment",
+  "Building a Solo Services Business",
+  "AI Pricing and Monetization Tests",
+  "In-House UGC Production",
+  "AI Content Operations",
+  "Monetizing Open-Source Software",
+  "Automating Content Publishing"
+];
+const singles = [
+  { number: 8, slug: "user-interviews", article: "customer-interview-template-startups", price: 29, pages: 14, sample: "Ask about the last time the problem came up. Record the workaround, what it cost and one direct quote. Keep feature requests separate." },
+  { number: 21, slug: "ai-pricing", article: "monetization-strategy", price: 39, pages: 15, sample: "Compare charging per seat, task or outcome. Before you change the pricing page, check whether both sides can measure the unit." },
+  { number: 6, slug: "creator-partnerships", article: "influencer-rate-card", price: 49, pages: 31, sample: "Compare two creators by putting a relevant post, evidence about their audience, the fee and the proposed deliverable side by side." },
+];
+const productUrl = (slug: string) => `https://gingiris.gumroad.com/l/gingiris-${slug}?utm_source=gingiris.com&utm_medium=referral&utm_campaign=english_library`;
+---
+<section id="english-library" class="scene learning-hero" aria-labelledby="library-title">
+  <div class="learning-hero-inner">
+    <div class="learning-hero-copy">
+      <p class="eyebrow">ENGLISH EDITION · 25 PDFS · 569 PAGES</p>
+      <h1 id="library-title">Gingiris Growth Library</h1>
+      <p>Planning a product launch? Start with the four weeks before release. Pick your first audience, test the quick start with a new developer and assign launch-day roles. Then use the interview and pricing guides to learn what customers will pay for.</p>
+      <small>One ZIP download. Machine-translated from the Gingiris collection. Verify figures, quotes and platform rules before use.</small>
+      <div class="learning-hero-actions">
+        <a class="primary-button" href={productUrl("growth-library")}>Get all 25 on Gumroad · $299</a>
+        <a class="ghost-button" href="#single-guides">Single PDFs from $29</a>
+      </div>
+      <details class="launch-outline">
+        <summary>View all 25 guide titles</summary>
+        <ol>{guides.map(title => <li>{title}</li>)}</ol>
+      </details>
+    </div>
+    <img src="/growth-library.webp" width="1600" height="900" alt="First pages of the open-source launch, Product Hunt and AI pricing guides" />
+  </div>
+</section>
+<section class="scene learning-section" id="single-guides" aria-labelledby="single-heading">
+  <div class="learning-section-inner">
+    <div class="section-heading">
+      <h2 id="single-heading">Choose one guide for this week’s work</h2>
+      <p>Each English PDF below is also in the $299 library. If you own the library, you already have all three.</p>
+    </div>
+    <div class="singles">
+      {singles.map(guide => (
+        <article>
+          <p class="eyebrow">GUIDE {String(guide.number).padStart(2, "0")} · {guide.pages} PAGES</p>
+          <h3>{guides[guide.number - 1]}</h3>
+          <p>{guide.sample}</p>
+          <a href={`/en/insights/${guide.article}`}>Read the free {guides[guide.number - 1]} example</a>
+          <a class="primary-button" href={productUrl(guide.slug)} aria-label={`Buy ${guides[guide.number - 1]} on Gumroad for $${guide.price}`}>Buy PDF · ${guide.price}</a>
+        </article>
+      ))}
+    </div>
+    <p class="note">Prices are in US dollars. Gumroad handles payment and file delivery. These downloads are separate from the RMB 599 collection below and from consulting sessions.</p>
+  </div>
+</section>
+<style>
+  img { width: 100%; height: auto; border-radius: 12px; }
+  small, .note { line-height: 1.55; }
+  .singles { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 265px), 1fr)); }
+  article { display: flex; flex-direction: column; align-items: flex-start; gap: 1rem; padding: 1.25rem 0; border-top: 1px solid currentColor; }
+  h3 { font-size: 1.5rem; line-height: 1.2; }
+  article p { line-height: 1.6; }
+  article .primary-button { margin-top: auto; }
+  .note { margin-top: 1.5rem; }
+  #english-library, #single-guides { scroll-margin-top: 6rem; }
+</style>
