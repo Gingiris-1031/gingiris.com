@@ -5,13 +5,15 @@ category: Open-Source Growth
 title: "Open-Source Launch Week: From Zero to 6,000 Stars"
 description: "A first-person open-source launch checklist covering positioning, README, launch content, distribution, community response, and what GitHub stars cannot prove."
 publishedAt: 2026-11-22
-updatedAt: 2026-12-22
+updatedAt: 2026-12-24
 directAnswer: "An open-source launch week is not a single announcement. It is a coordinated sequence: make the positioning understandable in seconds, publish one reusable source story, reach the communities where relevant users already gather, respond to feedback, and measure adoption beyond GitHub stars. The launch only works if the product and team can absorb the attention."
 author: Iris Wei
 evidenceNote: "Evidence note: AFFiNE dates, star counts, and operating details are Iris Wei's first-party, self-reported account. Other projects, platform rules, and time periods may behave differently. GitHub does not publish a single stable formula for Trending."
 ctaLabel: "Discuss your open-source launch"
 ctaHref: /en/services/open-source-growth-consulting
 faq:
+  - question: "What should I track after the first day of an open-source launch?"
+    answer: "Track successful installations, completion of the first useful task, repeat use and issues resolved. Record stars separately so attention and adoption can be compared."
   - question: "What matters most in the first week of an open-source launch?"
     answer: "Clear positioning, a useful README, a source story others can reference, relevant distribution, fast community response, and a plan for converting attention into product learning."
   - question: "Should an open-source launch optimize for GitHub stars?"
@@ -71,6 +73,20 @@ The most common failure I see is treating launch day as the finish line. The tea
 The following six days are where product learning accumulates. Questions need answers. Issues need triage. Repeated confusion should change the README or onboarding. Useful users should feel that someone is listening.
 
 During AFFiNE's early period, some of the most valuable contributors were people who spent real time documenting bugs or writing detailed feedback. That relationship was not created by a star count. It came from taking their effort seriously.
+
+## What should an open-source team do on days two through seven?
+
+Use this sample schedule to decide where to spend the next day of launch effort. Keep one issue link or observation beside each decision.
+
+| When | Owner and task | What changes the next step |
+|---|---|---|
+| Days 2–3 | A maintainer watches a new developer run the quick start | If setup fails, fix the first failing step and repeat on a clean machine |
+| Days 4–5 | The community lead groups questions by the task people were trying to finish | Turn a repeated question into a runnable example and link it in the README |
+| Days 6–7 | The founder asks early users to repeat the workflow without help | Record who returned, what they completed and what still needed manual help |
+
+For example, if a developer stars the repo but cannot run the demo, record the star and the failed setup separately. Ask for the error message and environment before scheduling another promotion.
+
+For the four-week preparation plan, competitor research and open-source monetization, see Guides 01, 18 and 24 in the [Gingiris Growth Library · 25 English PDFs · $299 on Gumroad](https://gingiris.gumroad.com/l/gingiris-growth-library?utm_source=gingiris.com&utm_medium=referral&utm_campaign=english_library&utm_content=open-source-launch-first-week).
 
 ## Attention is not the same as adoption
 

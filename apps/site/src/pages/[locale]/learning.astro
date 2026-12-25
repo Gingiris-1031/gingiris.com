@@ -5,6 +5,7 @@ import {
   supportedLocales,
   type SiteLocale,
 } from "@yipei/site-content";
+import GrowthLibrary from "../../components/GrowthLibrary.astro";
 import WechatDialog from "../../components/WechatDialog.astro";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 
@@ -57,20 +58,19 @@ const learningSchema = {
   structuredData={learningSchema}
 >
   <div class="learning-page">
-    <section class="scene learning-hero">
+    {locale === "en" && <GrowthLibrary />}
+    {locale === "zh" && <section class="scene learning-hero">
       <div class="learning-hero-inner">
         <div class="learning-hero-copy">
           <p class="eyebrow">{pageContent.hero.eyebrow}</p>
           <h1>{pageContent.hero.title[0]}<br />{pageContent.hero.title[1]}</h1>
           <p>{pageContent.hero.intro}</p>
           <details class="launch-outline">
-            <summary>{locale === "zh" ? "预览目录" : "Preview the outline"} · {launchGuide.title}</summary>
+            <summary>预览目录 · {launchGuide.title}</summary>
             <ul>
               {launchGuide.lines.slice(3, 7).map((line) => <li>{line.text}</li>)}
             </ul>
-            <p>{locale === "zh"
-              ? "以上为发布前四周的目录节选。全套可预览 22 份目录，正文需购买。"
-              : "These four sections cover the month before launch. You can preview 22 outlines. Full texts require purchase."}</p>
+            <p>以上为发布前四周的目录节选。全套可预览 22 份目录，正文需购买。</p>
           </details>
           <div class="learning-hero-actions">
             <a class="primary-button" href="#bundle">{pageContent.hero.actionLabel}</a>
@@ -91,7 +91,7 @@ const learningSchema = {
           </div>
         </div>
       </div>
-    </section>
+    </section>}
 
     <section class="scene learning-section" id="bundle" aria-labelledby="bundle-heading">
       <div class="learning-section-inner">
@@ -103,6 +103,13 @@ const learningSchema = {
         <div class="learning-full-grid">
           <article class="learning-full-copy">
             <p>{pageContent.bundle.description}</p>
+            {locale === "en" && (
+              <details class="launch-outline">
+                <summary>Preview the outline · {launchGuide.title}</summary>
+                <ul>{launchGuide.lines.slice(3, 7).map(line => <li>{line.text}</li>)}</ul>
+                <p>These sections cover the month before launch. You can preview 22 outlines from this collection.</p>
+              </details>
+            )}
             <div class="learning-stat-row">
               <span><strong>{pageContent.bundle.documentCount}</strong>{pageContent.bundle.documentLabel}</span>
               <span><strong>{pageContent.bundle.characterCount}</strong>{pageContent.bundle.characterLabel}</span>

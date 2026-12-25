@@ -114,8 +114,13 @@
         method = 'cpm_calculator';
         destinationPath = url.pathname;
       }
+      else if (url.origin === 'https://gingiris.gumroad.com' && /^\/l\/gingiris-(growth-library|user-interviews|ai-pricing|creator-partnerships)$/.test(url.pathname)) {
+        eventName = 'seo_cta_click';
+        method = 'gumroad';
+        destinationPath = url.pathname;
+      }
       else if (url.origin !== location.origin) return;
-      if (['/downloads/customer-interview-template-en.md', '/downloads/customer-interview-evidence-card-en.csv', '/downloads/customer-interview-evidence-card-zh.csv'].includes(url.pathname)) {
+      if (['/downloads/customer-interview-template-en.md', '/downloads/customer-interview-template-zh.md', '/downloads/customer-interview-evidence-card-en.csv', '/downloads/customer-interview-evidence-card-zh.csv'].includes(url.pathname)) {
         eventName = 'interview_download_click';
         method = url.pathname.endsWith('.csv') ? 'evidence_card' : 'interview_script';
         destinationPath = url.pathname;
@@ -132,7 +137,7 @@
       }
       else if (isServicePath(url.pathname) && url.pathname !== location.pathname) { eventName = 'seo_cta_click'; method = 'services_link'; }
       else if (url.pathname === location.pathname && url.hash === '#contact') { eventName = 'contact_intent'; method = 'contact_anchor'; }
-      else if (url.pathname === '/' + locale + '/learning' && ['', '#bundle', '#packs'].includes(url.hash)) {
+      else if (url.pathname === '/' + locale + '/learning' && ['', '#bundle', '#packs', '#english-library'].includes(url.hash)) {
         eventName = 'seo_cta_click';
         method = url.hash === '#bundle' ? 'bundle_link' : 'learning_link';
         destinationPath = url.pathname;
@@ -178,7 +183,10 @@
     if (!event.isTrusted || !(event.target instanceof Element)) return;
     const target = event.target.closest(selector);
     const action = target && describeTarget(target);
-    if (action) send(action.eventName, action.fields);
+    if (action) {
+      send(action.eventName, action.fields);
+      if (action.fields.method === 'gumroad') send('gumroad_click', action.fields);
+    }
   });
 
   document.addEventListener('wechat:copy-result', (event) => {

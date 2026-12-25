@@ -49,12 +49,13 @@ function setup({ calculator, visibleButton, search = "", saved, host = 'gingiris
 {
   const page = setup({saved: 'granted'});
   page.click('/downloads/customer-interview-template-en.md?private=redacted');
+  page.click('/downloads/customer-interview-template-zh.md');
   page.click('/downloads/customer-interview-evidence-card-zh.csv');
   page.click('/downloads/customer-interview-evidence-card-en.csv');
   page.click('/downloads/unknown.csv');
   page.click('https://example.org/downloads/customer-interview-template-en.md');
   const clicks = page.events().filter(event => event[1] === 'interview_download_click');
-  assert.deepEqual(Array.from(clicks, event => event[2].method), ['interview_script', 'evidence_card', 'evidence_card']);
+  assert.deepEqual(Array.from(clicks, event => event[2].method), ['interview_script', 'interview_script', 'evidence_card', 'evidence_card']);
   assert.equal(clicks[0][2].destination_path, '/downloads/customer-interview-template-en.md');
 }
 let t = setup();
@@ -235,4 +236,18 @@ for (const prefix of ['', '/zh']) {
   const clicks = page.events().filter(event => event[1] === 'seo_cta_click');
   assert.equal(clicks[0][2].method, 'cpm_calculator');
   assert.equal(clicks[0][2].destination_path, '/tools/cpm-calculator/');
+}
+
+{
+  const page = setup({ saved: 'granted' });
+  page.location.pathname = '/en/learning';
+  page.click('https://gingiris.gumroad.com/l/gingiris-growth-library?utm_source=secret');
+  page.click('https://example.com/l/gingiris-growth-library');
+  page.click('https://gingiris.gumroad.com/l/another-product');
+  const clicks = page.events().filter(event => event[1] === 'seo_cta_click');
+  assert.equal(clicks.length, 1);
+  assert.equal(page.events().filter(event => event[1] === 'gumroad_click').length, 1);
+  assert.equal(clicks[0][2].method, 'gumroad');
+  assert.equal(clicks[0][2].destination_path, '/l/gingiris-growth-library');
+  assert.equal(JSON.stringify(clicks).includes('secret'), false);
 }

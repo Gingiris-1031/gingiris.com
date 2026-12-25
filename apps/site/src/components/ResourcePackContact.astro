@@ -3,6 +3,13 @@ const { locale = "zh" } = Astro.props;
 const zh = locale === "zh";
 ---
 <section class="resource-pack-contact" data-resource-pack-contact data-locale={locale}>
+  {locale === "en" && (
+    <div class="english-library">
+      <h2>English growth guides</h2>
+      <p>Choose a PDF on user interviews, AI pricing or creator outreach from $29, or get all 25 guides for $299.</p>
+      <a class="primary-button" href="/en/learning#english-library">Browse the English PDFs</a>
+    </div>
+  )}
   <p class="eyebrow">{zh ? "想把方法用起来？" : "Ready to put the ideas to work?"}</p>
   <h2>{zh ? "¥599 出海实战指南 · 全套知识库" : "RMB 599 · Complete Global Growth Field Guide"}</h2>
   <p>{zh ? "资料包共 24 份文档，售价 ¥599。先看完整目录，确认适合你，再联系 Wild 购买。资料包和 Iris 的单次咨询是两项独立服务；资料包不包含咨询时长。" : "The resource pack contains 24 documents and costs RMB 599. Review the full contents and check that it meets your needs before contacting Wild to purchase. The resource pack and one-off consultations with Iris are separate services; the pack does not include consultation time."}</p>
@@ -48,6 +55,7 @@ const zh = locale === "zh";
   });
 </script>
 <style>
+  .english-library { padding-bottom: 1.5rem; margin-bottom: 1.5rem; border-bottom: 1px solid currentColor; }
   .resource-pack-contact { margin-block: 2rem; padding: clamp(1rem, 3vw, 2rem); border: 1px solid currentColor; border-radius: var(--radius-lg); }
   h2 { font-size: clamp(1.25rem, 2.5vw, 1.75rem); line-height: 1.4; }
   p { line-height: 1.75; }
