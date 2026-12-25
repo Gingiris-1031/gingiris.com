@@ -24,7 +24,7 @@ faq:
     answer: "它是一张结构化记录，包含用户场景、触发点、现有流程、观察到的阻力、替代方案、承诺信号、反证、来源、置信度和受影响的产品决策。"
 ---
 
-[下载 30 分钟中文访谈提纲和填好的示例（Markdown）](/downloads/customer-interview-template-zh.md)，或[下载空白证据卡（CSV）](/downloads/customer-interview-evidence-card-zh.csv)，每次访谈用一份。需要英文提纲和表格，可用[英文访谈模板](/en/insights/customer-interview-template-startups)。
+<a href="/downloads/customer-interview-template-zh.md" download>下载 30 分钟中文访谈提纲和填好的示例（Markdown）</a>，或<a href="/downloads/customer-interview-evidence-card-zh.csv" download>下载空白证据卡（CSV）</a>，每次访谈用一份。需要英文提纲和表格，可用[英文访谈模板](/en/insights/customer-interview-template-startups)。
 
 三人执行同一个导出任务，一人自己找到入口，一人需要提示，一人放弃。[看示例如何保留反例并设计复测](https://tools.gingiris.com/zh/skills/examples/gr-user-interview/)。
 

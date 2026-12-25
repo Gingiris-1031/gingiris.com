@@ -65,7 +65,7 @@ const productUrl = (slug: string) => `https://gingiris.gumroad.com/l/gingiris-${
           <h3>{guides[guide.number - 1]}</h3>
           <p>{guide.sample}</p>
           <a href={`/en/insights/${guide.article}`}>Read the free {guides[guide.number - 1]} example</a>
-          <a class="primary-button" href={productUrl(guide.slug)} aria-label={`Buy ${guides[guide.number - 1]} on Gumroad for $${guide.price}`}>Buy PDF · ${guide.price}</a>
+          <a class="primary-button" href={productUrl(guide.slug)} aria-label={`Buy PDF · $${guide.price} — ${guides[guide.number - 1]} on Gumroad`}>Buy PDF · ${guide.price}</a>
         </article>
       ))}
     </div>
