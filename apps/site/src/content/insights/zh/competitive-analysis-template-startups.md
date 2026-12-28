@@ -58,6 +58,8 @@ faq:
 
 这里的工具数据是线索，不是对方的第一方后台。把数据源、日期、地区和指标口径一起记下来；样本不足或工具没返回数据，就写「未知」，不要当成零流量。渠道占比也不能单独证明收入来自哪里。
 
+可以先用[免费网站流量查询](https://www.anyrival.com/tools/website-traffic-checker?utm_source=gingiris.com&utm_medium=referral&utm_campaign=article_links)记录域名的自然搜索流量估算。要比较更广泛的流量研究工具，可参考 [Similarweb alternatives](https://www.anyrival.com/alternatives/similarweb.html?utm_source=gingiris.com&utm_medium=referral&utm_campaign=article_links)。如果重点是付费搜索和关键词研究，也可以查看 [SpyFu alternatives](https://www.anyrival.com/alternatives/spyfu.html?utm_source=gingiris.com&utm_medium=referral&utm_campaign=article_links)。
+
 **步骤一：拆竞品官网的演变路径**
 
 用 Wayback Machine（web.archive.org）查对方官网历史快照，找三个关键版本节点：产品刚上线时的第一版、封闭测试期的 Beta 版、公开上市的 Launch 版。

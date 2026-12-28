@@ -140,6 +140,8 @@ Use a three-column evidence rule:
 
 For traffic and channel estimates, preserve the provider, capture date, geography, and definition. Do not present a Similarweb estimate or SEO-tool estimate as first-party analytics. When the decision is expensive, cross-check with another source.
 
+Use the [free website traffic checker](https://www.anyrival.com/tools/website-traffic-checker?utm_source=gingiris.com&utm_medium=referral&utm_campaign=article_links) to note a domain's estimated organic traffic. Compare broader traffic-research options in [Similarweb alternatives](https://www.anyrival.com/alternatives/similarweb.html?utm_source=gingiris.com&utm_medium=referral&utm_campaign=article_links). For a shortlist focused on paid-search and keyword research, see [SpyFu alternatives](https://www.anyrival.com/alternatives/spyfu.html?utm_source=gingiris.com&utm_medium=referral&utm_campaign=article_links).
+
 ## How do you turn competitor research into a 14-day experiment?
 
 A competitive analysis is finished only when it changes a decision. Convert each recommendation into a bounded experiment:

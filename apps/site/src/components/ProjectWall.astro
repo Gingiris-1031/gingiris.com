@@ -7,7 +7,7 @@ interface Props {
   locale?: SiteLocale;
 }
 
-// Every file in assets/clients has the card's 408.23 x 150.25 canvas and no background of its own.
+// Every file in assets/clients uses the card's 408.23 x 150.25 canvas with its logo contained within it.
 const vectorLogos = import.meta.glob<string>("../assets/clients/*.svg", {
   eager: true,
   import: "default",
@@ -22,8 +22,8 @@ const { groups, locale = "en" } = Astro.props;
 const wallAriaLabel = locale === "zh" ? "辅导项目案例" : "Coached projects";
 const wallNote =
   locale === "zh"
-    ? "部分服务企业名单 / 名单持续更新中（排名不分先后）"
-    : "Selected clients / Continuously updated (in no particular order)";
+    ? "辅导过的创业项目与合作机构 / 名单持续更新中（排名不分先后）"
+    : "Startups I've coached & institutions I've worked with / Continuously updated (in no particular order)";
 
 const logos = groups
   .flatMap((group) => group.logos)

@@ -94,4 +94,4 @@ G2 的方法说明也提醒，评论反映的是用户主观体验，可能不�
 
 
 
-**先挑一个竞品、一种任务，做完第一张证据卡。** 如果你需要先建立产品与渠道的整体视图，可以[查看 AnyRival](https://www.anyrival.com/)；它不替代对原评论和当前产品事实的核验。需要把研究转成团队能执行的动作，可以[了解竞品分析单次咨询的范围](/zh/services/competitive-analysis-consulting)。
+**先挑一个竞品、一种任务，做完第一张证据卡。** 如果流量估算属于你要核对的证据，可以使用[免费网站流量查询](https://www.anyrival.com/tools/website-traffic-checker?utm_source=gingiris.com&utm_medium=referral&utm_campaign=article_links)。比较工具时，可以参考 [Similarweb alternatives](https://www.anyrival.com/alternatives/similarweb.html?utm_source=gingiris.com&utm_medium=referral&utm_campaign=article_links) 和 [SpyFu alternatives](https://www.anyrival.com/alternatives/spyfu.html?utm_source=gingiris.com&utm_medium=referral&utm_campaign=article_links)。如果你需要先建立产品与渠道的整体视图，可以[查看 AnyRival](https://www.anyrival.com/)；它不替代对原评论和当前产品事实的核验。需要把研究转成团队能执行的动作，可以[了解竞品分析单次咨询的范围](/zh/services/competitive-analysis-consulting)。
