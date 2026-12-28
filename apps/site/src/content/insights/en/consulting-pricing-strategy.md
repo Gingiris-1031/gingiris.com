@@ -16,6 +16,8 @@ faq:
     answer: "There is no universal number. Price the preparation, responsibility, decision value, artifact, access, and delivery cost for a specific buyer and problem."
   - question: "Is hourly or project pricing better for consulting?"
     answer: "Hourly pricing suits bounded diagnosis; project pricing suits defined implementation. Use a monthly retainer when continuity and repeated decisions create value."
+  - question: "How do I choose between pricing consulting firms?"
+    answer: "Ask each firm for a recent comparable project, the pricing decision it changed and who will do the work. Prefer a fixed-fee diagnostic with a defined deliverable before committing to a long retainer, and agree how the new price will be tested with real buyers before rollout."
   - question: "What should a consulting retainer include?"
     answer: "Specify session cadence, response time, in-scope topics, client inputs, artifacts, and exclusions. A retainer should not imply unlimited availability."
   - question: "How do I raise consulting prices?"

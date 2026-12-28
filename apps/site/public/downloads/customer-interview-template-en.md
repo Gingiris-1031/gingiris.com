@@ -65,3 +65,13 @@ Next action, owner, and date:
 - Interpretation and confidence: automatic matching might save time. Confidence is low after one observation.
 - Contradiction or missing evidence: the lead still needs a manual review for accounts with different IDs.
 - Next action, owner, and date: on December 22, the researcher will test a sample merge with mismatched IDs and record the time spent correcting rows.
+
+## Decide what to test next · continued fictional example
+
+Give the lead two comparable sets of sample files with known ID mismatches. Time the usual spreadsheet workflow and the proposed merge, including review and corrections. Check both outputs against the expected account totals.
+
+- If the proposed merge silently assigns even one row to the wrong client, pause the pilot and test an exception queue.
+- If every total matches and the lead finishes faster, repeat with another operator before expanding the pilot.
+- If the times are similar, ask the lead to show which review step still takes the longest.
+
+For more interview questions, a review template and a user profile template, see [User Interviews, the $29 English field guide on Gumroad](https://gingiris.gumroad.com/l/gingiris-user-interviews?utm_source=gingiris.com&utm_medium=referral&utm_campaign=english_library&utm_content=interview_template_download).
