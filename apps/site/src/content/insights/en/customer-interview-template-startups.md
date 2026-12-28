@@ -6,7 +6,7 @@ title: "Free Customer Interview Template – 30-Minute Script & CSV"
 description: "Free customer interview template for startups: download a 30-minute script, a blank CSV and a filled example showing how to turn observations into a follow-up test."
 publishedAt: 2026-11-10
 updatedAt: 2026-12-24
-directAnswer: "A useful startup customer interview asks about a real recent situation, observes the user's current workflow, tests the product through screen sharing, and records evidence, uncertainty, and the next decision in a consistent evidence card."
+directAnswer: "This free customer interview template gives startups a 30-minute script, a blank CSV and a filled example. A useful interview asks about a real recent situation, observes the user's current workflow, tests the product through screen sharing, and records evidence, uncertainty and the next decision in a consistent evidence card."
 author: Iris Wei
 evidenceNote: "Evidence note: this article draws on Iris Wei's first-party summary after more than 200 customer interviews and workshops on 2026-11-07 and 2026-11-08. Workshop examples and numbers are teaching samples or self-reported observations, not audited benchmarks. Teams should verify decisions with their own users and product data."
 ctaLabel: "Book a focused customer research consultation"
