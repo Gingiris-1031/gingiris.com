@@ -69,7 +69,7 @@ const clientLogos: Array<Pick<ProjectLogo, "name" | "href"> & { number: number; 
   { number: 53, name: "昆山杜克大学创新创业中心", sortKey: "kunshan duke", href: "https://ine.dukekunshan.edu.cn/" },
   { number: 54, name: "TraceRoot", href: "https://traceroot.ai/" },
   { number: 55, name: "Actionbook", href: "https://actionbook.app/" },
-  { number: 56, name: "万象有灵", sortKey: "wanxiang youling", href: "https://noonwake.com/" },
+  { number: 56, name: "万象有灵", sortKey: "wanxiang youling", href: "https://noonwake.com/#wanxiang" },
   { number: 57, name: "Questflow", href: "https://questflow.ai/" },
   { number: 58, name: "Astorie", href: "https://astorie.ai/" },
   { number: 59, name: "Eigent", href: "https://www.eigent.ai/" },
