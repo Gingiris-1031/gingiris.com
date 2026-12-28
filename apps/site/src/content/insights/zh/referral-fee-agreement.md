@@ -32,6 +32,12 @@ faq:
 
 > 每月按已确认推荐客户的当月实收款扣除当月退款后计提 10% 介绍费。双方于次月 5 日前核对明细，确认后 5 个工作日内付款。已结算订单后续发生退款的，对应介绍费从下一期抵扣。若合作终止且无下一期，推荐方在双方确认退款后 10 个工作日内退回差额。
 
+对应的英文条款可以这样写（Referral Fee Agreement）：
+
+> The monthly referral fee equals 10% of net receipts from confirmed referred customers. Net receipts equal payments collected during the month minus refunds issued during the same month. The parties will reconcile the statement by the fifth day of the following month. The company will pay the fee within five business days after both parties confirm the statement. A refund issued after settlement reduces the next payout by 10% of the refund. Each refund is counted only once. If the agreement has ended and no further payout is due, the referrer will repay the difference within ten business days after both parties confirm the refund.
+
+如果退款发生在结算后，先前已付 1,000 元，下期就扣回 2,000 × 10% = 200 元。同一笔退款只扣一次。
+
 这是一段结算示例。回到我自己那通谈合作的电话，当时双方先得搞清楚，介绍人究竟参与到哪一步。
 
 7 月 9 日下午四点半，一个朋友的介绍，我和一个从没见过的人通了个电话。

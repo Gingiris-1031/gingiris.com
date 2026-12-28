@@ -4772,18 +4772,18 @@ h3 {
 
 @media (max-width: 980px) {
   .project-logo-grid {
-    grid-template-columns: repeat(5, minmax(0, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
 
 @media (max-width: 560px) {
   .project-logo-grid {
     gap: 8px;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  /* 8 rows of 3 until the visitor asks for the rest */
-  .project-wall:not(.is-expanded) .project-logo-grid .project-card:nth-child(n + 25) {
+  /* 8 rows of 2 until the visitor asks for the rest */
+  .project-wall:not(.is-expanded) .project-logo-grid .project-card:nth-child(n + 17) {
     display: none;
   }
 
